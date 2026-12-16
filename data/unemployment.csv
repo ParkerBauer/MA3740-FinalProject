@@ -1,0 +1,2479 @@
+"Date","Year","Month","Grouping","Level","UnempRate"
+1992-01-01,1992,1,"Age","Ages 20 to 24",11.3
+1992-02-01,1992,2,"Age","Ages 20 to 24",11.3
+1992-03-01,1992,3,"Age","Ages 20 to 24",11.1
+1992-04-01,1992,4,"Age","Ages 20 to 24",11.2
+1992-05-01,1992,5,"Age","Ages 20 to 24",11.6
+1992-06-01,1992,6,"Age","Ages 20 to 24",11.4
+1992-07-01,1992,7,"Age","Ages 20 to 24",11.5
+1992-08-01,1992,8,"Age","Ages 20 to 24",11.3
+1992-09-01,1992,9,"Age","Ages 20 to 24",11.3
+1992-10-01,1992,10,"Age","Ages 20 to 24",11.2
+1992-11-01,1992,11,"Age","Ages 20 to 24",11.2
+1992-12-01,1992,12,"Age","Ages 20 to 24",11.4
+1993-01-01,1993,1,"Age","Ages 20 to 24",11.1
+1993-02-01,1993,2,"Age","Ages 20 to 24",11.3
+1993-03-01,1993,3,"Age","Ages 20 to 24",10.7
+1993-04-01,1993,4,"Age","Ages 20 to 24",10.9
+1993-05-01,1993,5,"Age","Ages 20 to 24",11.4
+1993-06-01,1993,6,"Age","Ages 20 to 24",10.6
+1993-07-01,1993,7,"Age","Ages 20 to 24",10.4
+1993-08-01,1993,8,"Age","Ages 20 to 24",10.3
+1993-09-01,1993,9,"Age","Ages 20 to 24",9.7
+1993-10-01,1993,10,"Age","Ages 20 to 24",10.1
+1993-11-01,1993,11,"Age","Ages 20 to 24",10
+1993-12-01,1993,12,"Age","Ages 20 to 24",9.8
+1994-01-01,1994,1,"Age","Ages 20 to 24",10.9
+1994-02-01,1994,2,"Age","Ages 20 to 24",10.2
+1994-03-01,1994,3,"Age","Ages 20 to 24",10.5
+1994-04-01,1994,4,"Age","Ages 20 to 24",10.1
+1994-05-01,1994,5,"Age","Ages 20 to 24",9.6
+1994-06-01,1994,6,"Age","Ages 20 to 24",9.6
+1994-07-01,1994,7,"Age","Ages 20 to 24",9.7
+1994-08-01,1994,8,"Age","Ages 20 to 24",9.9
+1994-09-01,1994,9,"Age","Ages 20 to 24",9.2
+1994-10-01,1994,10,"Age","Ages 20 to 24",9
+1994-11-01,1994,11,"Age","Ages 20 to 24",9.2
+1994-12-01,1994,12,"Age","Ages 20 to 24",8.6
+1995-01-01,1995,1,"Age","Ages 20 to 24",8.6
+1995-02-01,1995,2,"Age","Ages 20 to 24",8.5
+1995-03-01,1995,3,"Age","Ages 20 to 24",9.1
+1995-04-01,1995,4,"Age","Ages 20 to 24",8.9
+1995-05-01,1995,5,"Age","Ages 20 to 24",8.7
+1995-06-01,1995,6,"Age","Ages 20 to 24",9
+1995-07-01,1995,7,"Age","Ages 20 to 24",9.2
+1995-08-01,1995,8,"Age","Ages 20 to 24",9.8
+1995-09-01,1995,9,"Age","Ages 20 to 24",9.9
+1995-10-01,1995,10,"Age","Ages 20 to 24",9.5
+1995-11-01,1995,11,"Age","Ages 20 to 24",8.8
+1995-12-01,1995,12,"Age","Ages 20 to 24",9.2
+1996-01-01,1996,1,"Age","Ages 20 to 24",10
+1996-02-01,1996,2,"Age","Ages 20 to 24",9.6
+1996-03-01,1996,3,"Age","Ages 20 to 24",9.4
+1996-04-01,1996,4,"Age","Ages 20 to 24",9.1
+1996-05-01,1996,5,"Age","Ages 20 to 24",9.6
+1996-06-01,1996,6,"Age","Ages 20 to 24",9.2
+1996-07-01,1996,7,"Age","Ages 20 to 24",9.6
+1996-08-01,1996,8,"Age","Ages 20 to 24",8.5
+1996-09-01,1996,9,"Age","Ages 20 to 24",8.9
+1996-10-01,1996,10,"Age","Ages 20 to 24",8.9
+1996-11-01,1996,11,"Age","Ages 20 to 24",9.1
+1996-12-01,1996,12,"Age","Ages 20 to 24",9.1
+1997-01-01,1997,1,"Age","Ages 20 to 24",9.5
+1997-02-01,1997,2,"Age","Ages 20 to 24",8.6
+1997-03-01,1997,3,"Age","Ages 20 to 24",8.9
+1997-04-01,1997,4,"Age","Ages 20 to 24",9
+1997-05-01,1997,5,"Age","Ages 20 to 24",8.2
+1997-06-01,1997,6,"Age","Ages 20 to 24",8.3
+1997-07-01,1997,7,"Age","Ages 20 to 24",7.7
+1997-08-01,1997,8,"Age","Ages 20 to 24",8.1
+1997-09-01,1997,9,"Age","Ages 20 to 24",8.3
+1997-10-01,1997,10,"Age","Ages 20 to 24",8.6
+1997-11-01,1997,11,"Age","Ages 20 to 24",8.5
+1997-12-01,1997,12,"Age","Ages 20 to 24",8.5
+1998-01-01,1998,1,"Age","Ages 20 to 24",9.1
+1998-02-01,1998,2,"Age","Ages 20 to 24",8.4
+1998-03-01,1998,3,"Age","Ages 20 to 24",7.9
+1998-04-01,1998,4,"Age","Ages 20 to 24",7.5
+1998-05-01,1998,5,"Age","Ages 20 to 24",7.6
+1998-06-01,1998,6,"Age","Ages 20 to 24",8
+1998-07-01,1998,7,"Age","Ages 20 to 24",8.1
+1998-08-01,1998,8,"Age","Ages 20 to 24",8.4
+1998-09-01,1998,9,"Age","Ages 20 to 24",8.4
+1998-10-01,1998,10,"Age","Ages 20 to 24",7.3
+1998-11-01,1998,11,"Age","Ages 20 to 24",6.8
+1998-12-01,1998,12,"Age","Ages 20 to 24",7.2
+1999-01-01,1999,1,"Age","Ages 20 to 24",7.1
+1999-02-01,1999,2,"Age","Ages 20 to 24",7.7
+1999-03-01,1999,3,"Age","Ages 20 to 24",7.2
+1999-04-01,1999,4,"Age","Ages 20 to 24",7.5
+1999-05-01,1999,5,"Age","Ages 20 to 24",7.4
+1999-06-01,1999,6,"Age","Ages 20 to 24",7.6
+1999-07-01,1999,7,"Age","Ages 20 to 24",7.8
+1999-08-01,1999,8,"Age","Ages 20 to 24",7.4
+1999-09-01,1999,9,"Age","Ages 20 to 24",7.4
+1999-10-01,1999,10,"Age","Ages 20 to 24",7.7
+1999-11-01,1999,11,"Age","Ages 20 to 24",7.6
+1999-12-01,1999,12,"Age","Ages 20 to 24",7.3
+2000-01-01,2000,1,"Age","Ages 20 to 24",7.5
+2000-02-01,2000,2,"Age","Ages 20 to 24",7.6
+2000-03-01,2000,3,"Age","Ages 20 to 24",7.4
+2000-04-01,2000,4,"Age","Ages 20 to 24",7.2
+2000-05-01,2000,5,"Age","Ages 20 to 24",8
+2000-06-01,2000,6,"Age","Ages 20 to 24",7.5
+2000-07-01,2000,7,"Age","Ages 20 to 24",7
+2000-08-01,2000,8,"Age","Ages 20 to 24",6.6
+2000-09-01,2000,9,"Age","Ages 20 to 24",6.5
+2000-10-01,2000,10,"Age","Ages 20 to 24",6.7
+2000-11-01,2000,11,"Age","Ages 20 to 24",6.8
+2000-12-01,2000,12,"Age","Ages 20 to 24",7
+2001-01-01,2001,1,"Age","Ages 20 to 24",7.3
+2001-02-01,2001,2,"Age","Ages 20 to 24",7.4
+2001-03-01,2001,3,"Age","Ages 20 to 24",7.6
+2001-04-01,2001,4,"Age","Ages 20 to 24",8.1
+2001-05-01,2001,5,"Age","Ages 20 to 24",8.1
+2001-06-01,2001,6,"Age","Ages 20 to 24",8.2
+2001-07-01,2001,7,"Age","Ages 20 to 24",7.9
+2001-08-01,2001,8,"Age","Ages 20 to 24",8.9
+2001-09-01,2001,9,"Age","Ages 20 to 24",8.4
+2001-10-01,2001,10,"Age","Ages 20 to 24",9.1
+2001-11-01,2001,11,"Age","Ages 20 to 24",9.3
+2001-12-01,2001,12,"Age","Ages 20 to 24",9.7
+2002-01-01,2002,1,"Age","Ages 20 to 24",9.8
+2002-02-01,2002,2,"Age","Ages 20 to 24",9.7
+2002-03-01,2002,3,"Age","Ages 20 to 24",10.3
+2002-04-01,2002,4,"Age","Ages 20 to 24",10
+2002-05-01,2002,5,"Age","Ages 20 to 24",9
+2002-06-01,2002,6,"Age","Ages 20 to 24",9.3
+2002-07-01,2002,7,"Age","Ages 20 to 24",9.7
+2002-08-01,2002,8,"Age","Ages 20 to 24",9.5
+2002-09-01,2002,9,"Age","Ages 20 to 24",9.4
+2002-10-01,2002,10,"Age","Ages 20 to 24",10
+2002-11-01,2002,11,"Age","Ages 20 to 24",9.6
+2002-12-01,2002,12,"Age","Ages 20 to 24",9.8
+2003-01-01,2003,1,"Age","Ages 20 to 24",9.4
+2003-02-01,2003,2,"Age","Ages 20 to 24",9.5
+2003-03-01,2003,3,"Age","Ages 20 to 24",9.1
+2003-04-01,2003,4,"Age","Ages 20 to 24",10.2
+2003-05-01,2003,5,"Age","Ages 20 to 24",10.4
+2003-06-01,2003,6,"Age","Ages 20 to 24",10.4
+2003-07-01,2003,7,"Age","Ages 20 to 24",10.6
+2003-08-01,2003,8,"Age","Ages 20 to 24",10.3
+2003-09-01,2003,9,"Age","Ages 20 to 24",10.5
+2003-10-01,2003,10,"Age","Ages 20 to 24",9.8
+2003-11-01,2003,11,"Age","Ages 20 to 24",10.3
+2003-12-01,2003,12,"Age","Ages 20 to 24",9.5
+2004-01-01,2004,1,"Age","Ages 20 to 24",9.7
+2004-02-01,2004,2,"Age","Ages 20 to 24",9.5
+2004-03-01,2004,3,"Age","Ages 20 to 24",9.8
+2004-04-01,2004,4,"Age","Ages 20 to 24",9.3
+2004-05-01,2004,5,"Age","Ages 20 to 24",9.7
+2004-06-01,2004,6,"Age","Ages 20 to 24",9.7
+2004-07-01,2004,7,"Age","Ages 20 to 24",9.3
+2004-08-01,2004,8,"Age","Ages 20 to 24",9
+2004-09-01,2004,9,"Age","Ages 20 to 24",9.4
+2004-10-01,2004,10,"Age","Ages 20 to 24",9.7
+2004-11-01,2004,11,"Age","Ages 20 to 24",9.1
+2004-12-01,2004,12,"Age","Ages 20 to 24",8.8
+2005-01-01,2005,1,"Age","Ages 20 to 24",9.5
+2005-02-01,2005,2,"Age","Ages 20 to 24",10
+2005-03-01,2005,3,"Age","Ages 20 to 24",9.2
+2005-04-01,2005,4,"Age","Ages 20 to 24",8.9
+2005-05-01,2005,5,"Age","Ages 20 to 24",8.8
+2005-06-01,2005,6,"Age","Ages 20 to 24",8.7
+2005-07-01,2005,7,"Age","Ages 20 to 24",8.2
+2005-08-01,2005,8,"Age","Ages 20 to 24",8.7
+2005-09-01,2005,9,"Age","Ages 20 to 24",8.6
+2005-10-01,2005,10,"Age","Ages 20 to 24",8.3
+2005-11-01,2005,11,"Age","Ages 20 to 24",8.3
+2005-12-01,2005,12,"Age","Ages 20 to 24",8.4
+2006-01-01,2006,1,"Age","Ages 20 to 24",8.2
+2006-02-01,2006,2,"Age","Ages 20 to 24",8.6
+2006-03-01,2006,3,"Age","Ages 20 to 24",7.8
+2006-04-01,2006,4,"Age","Ages 20 to 24",8.2
+2006-05-01,2006,5,"Age","Ages 20 to 24",8.1
+2006-06-01,2006,6,"Age","Ages 20 to 24",7.8
+2006-07-01,2006,7,"Age","Ages 20 to 24",8.4
+2006-08-01,2006,8,"Age","Ages 20 to 24",8.2
+2006-09-01,2006,9,"Age","Ages 20 to 24",7.9
+2006-10-01,2006,10,"Age","Ages 20 to 24",8.4
+2006-11-01,2006,11,"Age","Ages 20 to 24",8.5
+2006-12-01,2006,12,"Age","Ages 20 to 24",7.8
+2007-01-01,2007,1,"Age","Ages 20 to 24",8.1
+2007-02-01,2007,2,"Age","Ages 20 to 24",7.6
+2007-03-01,2007,3,"Age","Ages 20 to 24",7.7
+2007-04-01,2007,4,"Age","Ages 20 to 24",7.8
+2007-05-01,2007,5,"Age","Ages 20 to 24",7.2
+2007-06-01,2007,6,"Age","Ages 20 to 24",8
+2007-07-01,2007,7,"Age","Ages 20 to 24",8.3
+2007-08-01,2007,8,"Age","Ages 20 to 24",8.4
+2007-09-01,2007,9,"Age","Ages 20 to 24",9
+2007-10-01,2007,10,"Age","Ages 20 to 24",8.6
+2007-11-01,2007,11,"Age","Ages 20 to 24",8.3
+2007-12-01,2007,12,"Age","Ages 20 to 24",9.4
+2008-01-01,2008,1,"Age","Ages 20 to 24",8.9
+2008-02-01,2008,2,"Age","Ages 20 to 24",9
+2008-03-01,2008,3,"Age","Ages 20 to 24",9.4
+2008-04-01,2008,4,"Age","Ages 20 to 24",8.7
+2008-05-01,2008,5,"Age","Ages 20 to 24",10.2
+2008-06-01,2008,6,"Age","Ages 20 to 24",10
+2008-07-01,2008,7,"Age","Ages 20 to 24",10.2
+2008-08-01,2008,8,"Age","Ages 20 to 24",10.7
+2008-09-01,2008,9,"Age","Ages 20 to 24",11
+2008-10-01,2008,10,"Age","Ages 20 to 24",10.8
+2008-11-01,2008,11,"Age","Ages 20 to 24",11.2
+2008-12-01,2008,12,"Age","Ages 20 to 24",12.3
+2009-01-01,2009,1,"Age","Ages 20 to 24",12.5
+2009-02-01,2009,2,"Age","Ages 20 to 24",13.2
+2009-03-01,2009,3,"Age","Ages 20 to 24",14
+2009-04-01,2009,4,"Age","Ages 20 to 24",14.4
+2009-05-01,2009,5,"Age","Ages 20 to 24",15
+2009-06-01,2009,6,"Age","Ages 20 to 24",15.1
+2009-07-01,2009,7,"Age","Ages 20 to 24",15.1
+2009-08-01,2009,8,"Age","Ages 20 to 24",15.2
+2009-09-01,2009,9,"Age","Ages 20 to 24",15.3
+2009-10-01,2009,10,"Age","Ages 20 to 24",15.8
+2009-11-01,2009,11,"Age","Ages 20 to 24",16
+2009-12-01,2009,12,"Age","Ages 20 to 24",15.5
+2010-01-01,2010,1,"Age","Ages 20 to 24",15.9
+2010-02-01,2010,2,"Age","Ages 20 to 24",15.8
+2010-03-01,2010,3,"Age","Ages 20 to 24",15.8
+2010-04-01,2010,4,"Age","Ages 20 to 24",17.2
+2010-05-01,2010,5,"Age","Ages 20 to 24",14.7
+2010-06-01,2010,6,"Age","Ages 20 to 24",15.2
+2010-07-01,2010,7,"Age","Ages 20 to 24",15.5
+2010-08-01,2010,8,"Age","Ages 20 to 24",14.7
+2010-09-01,2010,9,"Age","Ages 20 to 24",14.8
+2010-10-01,2010,10,"Age","Ages 20 to 24",15.3
+2010-11-01,2010,11,"Age","Ages 20 to 24",16.1
+2010-12-01,2010,12,"Age","Ages 20 to 24",15.1
+2011-01-01,2011,1,"Age","Ages 20 to 24",15.2
+2011-02-01,2011,2,"Age","Ages 20 to 24",15.3
+2011-03-01,2011,3,"Age","Ages 20 to 24",15
+2011-04-01,2011,4,"Age","Ages 20 to 24",14.9
+2011-05-01,2011,5,"Age","Ages 20 to 24",14.8
+2011-06-01,2011,6,"Age","Ages 20 to 24",14.3
+2011-07-01,2011,7,"Age","Ages 20 to 24",14.5
+2011-08-01,2011,8,"Age","Ages 20 to 24",14.5
+2011-09-01,2011,9,"Age","Ages 20 to 24",14.6
+2011-10-01,2011,10,"Age","Ages 20 to 24",13.9
+2011-11-01,2011,11,"Age","Ages 20 to 24",14.3
+2011-12-01,2011,12,"Age","Ages 20 to 24",14.3
+2012-01-01,2012,1,"Age","Ages 20 to 24",13.3
+2012-02-01,2012,2,"Age","Ages 20 to 24",13.8
+2012-03-01,2012,3,"Age","Ages 20 to 24",13
+2012-04-01,2012,4,"Age","Ages 20 to 24",13.3
+2012-05-01,2012,5,"Age","Ages 20 to 24",13
+2012-06-01,2012,6,"Age","Ages 20 to 24",13.6
+2012-07-01,2012,7,"Age","Ages 20 to 24",13.4
+2012-08-01,2012,8,"Age","Ages 20 to 24",13.9
+2012-09-01,2012,9,"Age","Ages 20 to 24",12.3
+2012-10-01,2012,10,"Age","Ages 20 to 24",13.1
+2012-11-01,2012,11,"Age","Ages 20 to 24",12.9
+2012-12-01,2012,12,"Age","Ages 20 to 24",13.8
+2013-01-01,2013,1,"Age","Ages 20 to 24",14.2
+2013-02-01,2013,2,"Age","Ages 20 to 24",12.9
+2013-03-01,2013,3,"Age","Ages 20 to 24",13.1
+2013-04-01,2013,4,"Age","Ages 20 to 24",13.4
+2013-05-01,2013,5,"Age","Ages 20 to 24",13.3
+2013-06-01,2013,6,"Age","Ages 20 to 24",13.5
+2013-07-01,2013,7,"Age","Ages 20 to 24",12.4
+2013-08-01,2013,8,"Age","Ages 20 to 24",13.2
+2013-09-01,2013,9,"Age","Ages 20 to 24",12.8
+2013-10-01,2013,10,"Age","Ages 20 to 24",12.2
+2013-11-01,2013,11,"Age","Ages 20 to 24",11.6
+2013-12-01,2013,12,"Age","Ages 20 to 24",10.8
+2014-01-01,2014,1,"Age","Ages 20 to 24",11.9
+2014-02-01,2014,2,"Age","Ages 20 to 24",12
+2014-03-01,2014,3,"Age","Ages 20 to 24",12.4
+2014-04-01,2014,4,"Age","Ages 20 to 24",10.8
+2014-05-01,2014,5,"Age","Ages 20 to 24",11.1
+2014-06-01,2014,6,"Age","Ages 20 to 24",10.5
+2014-07-01,2014,7,"Age","Ages 20 to 24",11
+2014-08-01,2014,8,"Age","Ages 20 to 24",11
+2014-09-01,2014,9,"Age","Ages 20 to 24",11.6
+2014-10-01,2014,10,"Age","Ages 20 to 24",10.3
+2014-11-01,2014,11,"Age","Ages 20 to 24",10.8
+2014-12-01,2014,12,"Age","Ages 20 to 24",10.5
+2015-01-01,2015,1,"Age","Ages 20 to 24",9.6
+2015-02-01,2015,2,"Age","Ages 20 to 24",10
+2015-03-01,2015,3,"Age","Ages 20 to 24",10.7
+2015-04-01,2015,4,"Age","Ages 20 to 24",9.7
+2015-05-01,2015,5,"Age","Ages 20 to 24",10.3
+2015-06-01,2015,6,"Age","Ages 20 to 24",9.7
+2015-07-01,2015,7,"Age","Ages 20 to 24",9.7
+2015-08-01,2015,8,"Age","Ages 20 to 24",9.1
+2015-09-01,2015,9,"Age","Ages 20 to 24",9.2
+2015-10-01,2015,10,"Age","Ages 20 to 24",9.2
+2015-11-01,2015,11,"Age","Ages 20 to 24",9.7
+2015-12-01,2015,12,"Age","Ages 20 to 24",9.2
+2016-01-01,2016,1,"Age","Ages 20 to 24",7.8
+2016-02-01,2016,2,"Age","Ages 20 to 24",8.6
+2016-03-01,2016,3,"Age","Ages 20 to 24",8.6
+2016-04-01,2016,4,"Age","Ages 20 to 24",9.1
+2016-05-01,2016,5,"Age","Ages 20 to 24",8.3
+2016-06-01,2016,6,"Age","Ages 20 to 24",8.4
+2016-07-01,2016,7,"Age","Ages 20 to 24",8.8
+2016-08-01,2016,8,"Age","Ages 20 to 24",8.1
+2016-09-01,2016,9,"Age","Ages 20 to 24",8.2
+2016-10-01,2016,10,"Age","Ages 20 to 24",8.6
+2016-11-01,2016,11,"Age","Ages 20 to 24",8.3
+2016-12-01,2016,12,"Age","Ages 20 to 24",8.2
+2017-01-01,2017,1,"Age","Ages 20 to 24",7.9
+2017-02-01,2017,2,"Age","Ages 20 to 24",8
+2017-03-01,2017,3,"Age","Ages 20 to 24",7.3
+2017-04-01,2017,4,"Age","Ages 20 to 24",7.5
+2017-05-01,2017,5,"Age","Ages 20 to 24",6.5
+2017-06-01,2017,6,"Age","Ages 20 to 24",7.2
+2017-07-01,2017,7,"Age","Ages 20 to 24",7.2
+2017-08-01,2017,8,"Age","Ages 20 to 24",7.1
+2017-09-01,2017,9,"Age","Ages 20 to 24",7.6
+2017-10-01,2017,10,"Age","Ages 20 to 24",7.4
+2017-11-01,2017,11,"Age","Ages 20 to 24",7.5
+2017-12-01,2017,12,"Age","Ages 20 to 24",7.3
+2018-01-01,2018,1,"Age","Ages 20 to 24",7.1
+2018-02-01,2018,2,"Age","Ages 20 to 24",6.8
+2018-03-01,2018,3,"Age","Ages 20 to 24",6.5
+2018-04-01,2018,4,"Age","Ages 20 to 24",6.9
+2018-05-01,2018,5,"Age","Ages 20 to 24",6.9
+2018-06-01,2018,6,"Age","Ages 20 to 24",7.3
+2018-07-01,2018,7,"Age","Ages 20 to 24",6.7
+2018-08-01,2018,8,"Age","Ages 20 to 24",6.8
+2018-09-01,2018,9,"Age","Ages 20 to 24",7
+2018-10-01,2018,10,"Age","Ages 20 to 24",7
+2018-11-01,2018,11,"Age","Ages 20 to 24",6.9
+2018-12-01,2018,12,"Age","Ages 20 to 24",7.4
+2019-01-01,2019,1,"Age","Ages 20 to 24",7.5
+2019-02-01,2019,2,"Age","Ages 20 to 24",7.1
+2019-03-01,2019,3,"Age","Ages 20 to 24",7.1
+2019-04-01,2019,4,"Age","Ages 20 to 24",6.6
+2019-05-01,2019,5,"Age","Ages 20 to 24",6.9
+2019-06-01,2019,6,"Age","Ages 20 to 24",5.9
+2019-07-01,2019,7,"Age","Ages 20 to 24",6.5
+2019-08-01,2019,8,"Age","Ages 20 to 24",7.1
+2019-09-01,2019,9,"Age","Ages 20 to 24",6.4
+2019-10-01,2019,10,"Age","Ages 20 to 24",6.4
+2019-11-01,2019,11,"Age","Ages 20 to 24",6.7
+2019-12-01,2019,12,"Age","Ages 20 to 24",6.6
+2020-01-01,2020,1,"Age","Ages 20 to 24",6.6
+2020-02-01,2020,2,"Age","Ages 20 to 24",6.3
+2020-03-01,2020,3,"Age","Ages 20 to 24",8.6
+2020-04-01,2020,4,"Age","Ages 20 to 24",25.6
+2020-05-01,2020,5,"Age","Ages 20 to 24",23.1
+2020-06-01,2020,6,"Age","Ages 20 to 24",19.6
+2020-07-01,2020,7,"Age","Ages 20 to 24",18.1
+2020-08-01,2020,8,"Age","Ages 20 to 24",14.1
+2020-09-01,2020,9,"Age","Ages 20 to 24",12.5
+2020-10-01,2020,10,"Age","Ages 20 to 24",10.9
+2020-11-01,2020,11,"Age","Ages 20 to 24",10.7
+2020-12-01,2020,12,"Age","Ages 20 to 24",11.2
+2021-01-01,2021,1,"Age","Ages 20 to 24",9.7
+2021-02-01,2021,2,"Age","Ages 20 to 24",9.6
+2021-03-01,2021,3,"Age","Ages 20 to 24",10.3
+2021-04-01,2021,4,"Age","Ages 20 to 24",10.5
+2021-05-01,2021,5,"Age","Ages 20 to 24",10.1
+2021-06-01,2021,6,"Age","Ages 20 to 24",9.1
+1992-01-01,1992,1,"Education","Bachelor's degree or higher",3.1
+1992-02-01,1992,2,"Education","Bachelor's degree or higher",3.2
+1992-03-01,1992,3,"Education","Bachelor's degree or higher",2.9
+1992-04-01,1992,4,"Education","Bachelor's degree or higher",3.2
+1992-05-01,1992,5,"Education","Bachelor's degree or higher",3.2
+1992-06-01,1992,6,"Education","Bachelor's degree or higher",3.2
+1992-07-01,1992,7,"Education","Bachelor's degree or higher",3.1
+1992-08-01,1992,8,"Education","Bachelor's degree or higher",3
+1992-09-01,1992,9,"Education","Bachelor's degree or higher",3.2
+1992-10-01,1992,10,"Education","Bachelor's degree or higher",3.3
+1992-11-01,1992,11,"Education","Bachelor's degree or higher",3.4
+1992-12-01,1992,12,"Education","Bachelor's degree or higher",3.3
+1993-01-01,1993,1,"Education","Bachelor's degree or higher",3.1
+1993-02-01,1993,2,"Education","Bachelor's degree or higher",3.2
+1993-03-01,1993,3,"Education","Bachelor's degree or higher",3.2
+1993-04-01,1993,4,"Education","Bachelor's degree or higher",3.2
+1993-05-01,1993,5,"Education","Bachelor's degree or higher",3
+1993-06-01,1993,6,"Education","Bachelor's degree or higher",2.9
+1993-07-01,1993,7,"Education","Bachelor's degree or higher",2.8
+1993-08-01,1993,8,"Education","Bachelor's degree or higher",2.6
+1993-09-01,1993,9,"Education","Bachelor's degree or higher",2.8
+1993-10-01,1993,10,"Education","Bachelor's degree or higher",2.9
+1993-11-01,1993,11,"Education","Bachelor's degree or higher",2.9
+1993-12-01,1993,12,"Education","Bachelor's degree or higher",2.8
+1994-01-01,1994,1,"Education","Bachelor's degree or higher",2.9
+1994-02-01,1994,2,"Education","Bachelor's degree or higher",2.8
+1994-03-01,1994,3,"Education","Bachelor's degree or higher",2.8
+1994-04-01,1994,4,"Education","Bachelor's degree or higher",2.5
+1994-05-01,1994,5,"Education","Bachelor's degree or higher",2.5
+1994-06-01,1994,6,"Education","Bachelor's degree or higher",2.6
+1994-07-01,1994,7,"Education","Bachelor's degree or higher",2.7
+1994-08-01,1994,8,"Education","Bachelor's degree or higher",2.5
+1994-09-01,1994,9,"Education","Bachelor's degree or higher",2.5
+1994-10-01,1994,10,"Education","Bachelor's degree or higher",2.4
+1994-11-01,1994,11,"Education","Bachelor's degree or higher",2.3
+1994-12-01,1994,12,"Education","Bachelor's degree or higher",2.3
+1995-01-01,1995,1,"Education","Bachelor's degree or higher",2.4
+1995-02-01,1995,2,"Education","Bachelor's degree or higher",2.3
+1995-03-01,1995,3,"Education","Bachelor's degree or higher",2.5
+1995-04-01,1995,4,"Education","Bachelor's degree or higher",2.7
+1995-05-01,1995,5,"Education","Bachelor's degree or higher",2.5
+1995-06-01,1995,6,"Education","Bachelor's degree or higher",2.6
+1995-07-01,1995,7,"Education","Bachelor's degree or higher",2.5
+1995-08-01,1995,8,"Education","Bachelor's degree or higher",2.5
+1995-09-01,1995,9,"Education","Bachelor's degree or higher",2.4
+1995-10-01,1995,10,"Education","Bachelor's degree or higher",2.4
+1995-11-01,1995,11,"Education","Bachelor's degree or higher",2.3
+1995-12-01,1995,12,"Education","Bachelor's degree or higher",2.4
+1996-01-01,1996,1,"Education","Bachelor's degree or higher",2.4
+1996-02-01,1996,2,"Education","Bachelor's degree or higher",2.3
+1996-03-01,1996,3,"Education","Bachelor's degree or higher",2.2
+1996-04-01,1996,4,"Education","Bachelor's degree or higher",2.3
+1996-05-01,1996,5,"Education","Bachelor's degree or higher",2.3
+1996-06-01,1996,6,"Education","Bachelor's degree or higher",2.2
+1996-07-01,1996,7,"Education","Bachelor's degree or higher",2.2
+1996-08-01,1996,8,"Education","Bachelor's degree or higher",2.1
+1996-09-01,1996,9,"Education","Bachelor's degree or higher",2.2
+1996-10-01,1996,10,"Education","Bachelor's degree or higher",2.2
+1996-11-01,1996,11,"Education","Bachelor's degree or higher",2.3
+1996-12-01,1996,12,"Education","Bachelor's degree or higher",2.3
+1997-01-01,1997,1,"Education","Bachelor's degree or higher",2.1
+1997-02-01,1997,2,"Education","Bachelor's degree or higher",2.1
+1997-03-01,1997,3,"Education","Bachelor's degree or higher",2
+1997-04-01,1997,4,"Education","Bachelor's degree or higher",2
+1997-05-01,1997,5,"Education","Bachelor's degree or higher",2.2
+1997-06-01,1997,6,"Education","Bachelor's degree or higher",2
+1997-07-01,1997,7,"Education","Bachelor's degree or higher",2.1
+1997-08-01,1997,8,"Education","Bachelor's degree or higher",2.1
+1997-09-01,1997,9,"Education","Bachelor's degree or higher",2.1
+1997-10-01,1997,10,"Education","Bachelor's degree or higher",1.9
+1997-11-01,1997,11,"Education","Bachelor's degree or higher",1.7
+1997-12-01,1997,12,"Education","Bachelor's degree or higher",1.8
+1998-01-01,1998,1,"Education","Bachelor's degree or higher",1.9
+1998-02-01,1998,2,"Education","Bachelor's degree or higher",1.9
+1998-03-01,1998,3,"Education","Bachelor's degree or higher",1.8
+1998-04-01,1998,4,"Education","Bachelor's degree or higher",1.7
+1998-05-01,1998,5,"Education","Bachelor's degree or higher",1.7
+1998-06-01,1998,6,"Education","Bachelor's degree or higher",1.7
+1998-07-01,1998,7,"Education","Bachelor's degree or higher",1.7
+1998-08-01,1998,8,"Education","Bachelor's degree or higher",1.8
+1998-09-01,1998,9,"Education","Bachelor's degree or higher",1.7
+1998-10-01,1998,10,"Education","Bachelor's degree or higher",1.9
+1998-11-01,1998,11,"Education","Bachelor's degree or higher",1.9
+1998-12-01,1998,12,"Education","Bachelor's degree or higher",1.8
+1999-01-01,1999,1,"Education","Bachelor's degree or higher",1.8
+1999-02-01,1999,2,"Education","Bachelor's degree or higher",1.9
+1999-03-01,1999,3,"Education","Bachelor's degree or higher",1.9
+1999-04-01,1999,4,"Education","Bachelor's degree or higher",2
+1999-05-01,1999,5,"Education","Bachelor's degree or higher",1.9
+1999-06-01,1999,6,"Education","Bachelor's degree or higher",2
+1999-07-01,1999,7,"Education","Bachelor's degree or higher",1.8
+1999-08-01,1999,8,"Education","Bachelor's degree or higher",1.6
+1999-09-01,1999,9,"Education","Bachelor's degree or higher",1.7
+1999-10-01,1999,10,"Education","Bachelor's degree or higher",1.7
+1999-11-01,1999,11,"Education","Bachelor's degree or higher",1.7
+1999-12-01,1999,12,"Education","Bachelor's degree or higher",1.7
+2000-01-01,2000,1,"Education","Bachelor's degree or higher",1.8
+2000-02-01,2000,2,"Education","Bachelor's degree or higher",1.6
+2000-03-01,2000,3,"Education","Bachelor's degree or higher",1.7
+2000-04-01,2000,4,"Education","Bachelor's degree or higher",1.5
+2000-05-01,2000,5,"Education","Bachelor's degree or higher",1.6
+2000-06-01,2000,6,"Education","Bachelor's degree or higher",1.6
+2000-07-01,2000,7,"Education","Bachelor's degree or higher",1.7
+2000-08-01,2000,8,"Education","Bachelor's degree or higher",1.9
+2000-09-01,2000,9,"Education","Bachelor's degree or higher",1.9
+2000-10-01,2000,10,"Education","Bachelor's degree or higher",1.6
+2000-11-01,2000,11,"Education","Bachelor's degree or higher",1.5
+2000-12-01,2000,12,"Education","Bachelor's degree or higher",1.5
+2001-01-01,2001,1,"Education","Bachelor's degree or higher",1.6
+2001-02-01,2001,2,"Education","Bachelor's degree or higher",1.6
+2001-03-01,2001,3,"Education","Bachelor's degree or higher",2
+2001-04-01,2001,4,"Education","Bachelor's degree or higher",2.1
+2001-05-01,2001,5,"Education","Bachelor's degree or higher",2.1
+2001-06-01,2001,6,"Education","Bachelor's degree or higher",2.2
+2001-07-01,2001,7,"Education","Bachelor's degree or higher",2.2
+2001-08-01,2001,8,"Education","Bachelor's degree or higher",2.3
+2001-09-01,2001,9,"Education","Bachelor's degree or higher",2.5
+2001-10-01,2001,10,"Education","Bachelor's degree or higher",2.6
+2001-11-01,2001,11,"Education","Bachelor's degree or higher",2.9
+2001-12-01,2001,12,"Education","Bachelor's degree or higher",3
+2002-01-01,2002,1,"Education","Bachelor's degree or higher",2.9
+2002-02-01,2002,2,"Education","Bachelor's degree or higher",2.9
+2002-03-01,2002,3,"Education","Bachelor's degree or higher",2.8
+2002-04-01,2002,4,"Education","Bachelor's degree or higher",2.9
+2002-05-01,2002,5,"Education","Bachelor's degree or higher",2.9
+2002-06-01,2002,6,"Education","Bachelor's degree or higher",3
+2002-07-01,2002,7,"Education","Bachelor's degree or higher",3
+2002-08-01,2002,8,"Education","Bachelor's degree or higher",2.8
+2002-09-01,2002,9,"Education","Bachelor's degree or higher",2.9
+2002-10-01,2002,10,"Education","Bachelor's degree or higher",3
+2002-11-01,2002,11,"Education","Bachelor's degree or higher",2.9
+2002-12-01,2002,12,"Education","Bachelor's degree or higher",2.9
+2003-01-01,2003,1,"Education","Bachelor's degree or higher",3
+2003-02-01,2003,2,"Education","Bachelor's degree or higher",3
+2003-03-01,2003,3,"Education","Bachelor's degree or higher",3.1
+2003-04-01,2003,4,"Education","Bachelor's degree or higher",3
+2003-05-01,2003,5,"Education","Bachelor's degree or higher",3
+2003-06-01,2003,6,"Education","Bachelor's degree or higher",3.1
+2003-07-01,2003,7,"Education","Bachelor's degree or higher",3.1
+2003-08-01,2003,8,"Education","Bachelor's degree or higher",3.2
+2003-09-01,2003,9,"Education","Bachelor's degree or higher",3.2
+2003-10-01,2003,10,"Education","Bachelor's degree or higher",3.1
+2003-11-01,2003,11,"Education","Bachelor's degree or higher",3.1
+2003-12-01,2003,12,"Education","Bachelor's degree or higher",3
+2004-01-01,2004,1,"Education","Bachelor's degree or higher",2.9
+2004-02-01,2004,2,"Education","Bachelor's degree or higher",2.9
+2004-03-01,2004,3,"Education","Bachelor's degree or higher",2.9
+2004-04-01,2004,4,"Education","Bachelor's degree or higher",2.9
+2004-05-01,2004,5,"Education","Bachelor's degree or higher",2.9
+2004-06-01,2004,6,"Education","Bachelor's degree or higher",2.7
+2004-07-01,2004,7,"Education","Bachelor's degree or higher",2.6
+2004-08-01,2004,8,"Education","Bachelor's degree or higher",2.7
+2004-09-01,2004,9,"Education","Bachelor's degree or higher",2.6
+2004-10-01,2004,10,"Education","Bachelor's degree or higher",2.5
+2004-11-01,2004,11,"Education","Bachelor's degree or higher",2.5
+2004-12-01,2004,12,"Education","Bachelor's degree or higher",2.5
+2005-01-01,2005,1,"Education","Bachelor's degree or higher",2.4
+2005-02-01,2005,2,"Education","Bachelor's degree or higher",2.4
+2005-03-01,2005,3,"Education","Bachelor's degree or higher",2.4
+2005-04-01,2005,4,"Education","Bachelor's degree or higher",2.4
+2005-05-01,2005,5,"Education","Bachelor's degree or higher",2.4
+2005-06-01,2005,6,"Education","Bachelor's degree or higher",2.3
+2005-07-01,2005,7,"Education","Bachelor's degree or higher",2.3
+2005-08-01,2005,8,"Education","Bachelor's degree or higher",2.1
+2005-09-01,2005,9,"Education","Bachelor's degree or higher",2.3
+2005-10-01,2005,10,"Education","Bachelor's degree or higher",2.3
+2005-11-01,2005,11,"Education","Bachelor's degree or higher",2.3
+2005-12-01,2005,12,"Education","Bachelor's degree or higher",2.1
+2006-01-01,2006,1,"Education","Bachelor's degree or higher",2.1
+2006-02-01,2006,2,"Education","Bachelor's degree or higher",2.2
+2006-03-01,2006,3,"Education","Bachelor's degree or higher",2.2
+2006-04-01,2006,4,"Education","Bachelor's degree or higher",2.2
+2006-05-01,2006,5,"Education","Bachelor's degree or higher",2.1
+2006-06-01,2006,6,"Education","Bachelor's degree or higher",2.1
+2006-07-01,2006,7,"Education","Bachelor's degree or higher",2
+2006-08-01,2006,8,"Education","Bachelor's degree or higher",1.8
+2006-09-01,2006,9,"Education","Bachelor's degree or higher",2.1
+2006-10-01,2006,10,"Education","Bachelor's degree or higher",1.9
+2006-11-01,2006,11,"Education","Bachelor's degree or higher",1.8
+2006-12-01,2006,12,"Education","Bachelor's degree or higher",1.8
+2007-01-01,2007,1,"Education","Bachelor's degree or higher",2.1
+2007-02-01,2007,2,"Education","Bachelor's degree or higher",1.9
+2007-03-01,2007,3,"Education","Bachelor's degree or higher",1.8
+2007-04-01,2007,4,"Education","Bachelor's degree or higher",1.9
+2007-05-01,2007,5,"Education","Bachelor's degree or higher",2
+2007-06-01,2007,6,"Education","Bachelor's degree or higher",2
+2007-07-01,2007,7,"Education","Bachelor's degree or higher",2.1
+2007-08-01,2007,8,"Education","Bachelor's degree or higher",2.1
+2007-09-01,2007,9,"Education","Bachelor's degree or higher",2
+2007-10-01,2007,10,"Education","Bachelor's degree or higher",2.1
+2007-11-01,2007,11,"Education","Bachelor's degree or higher",2.2
+2007-12-01,2007,12,"Education","Bachelor's degree or higher",2.1
+2008-01-01,2008,1,"Education","Bachelor's degree or higher",2.1
+2008-02-01,2008,2,"Education","Bachelor's degree or higher",2
+2008-03-01,2008,3,"Education","Bachelor's degree or higher",2.1
+2008-04-01,2008,4,"Education","Bachelor's degree or higher",2.1
+2008-05-01,2008,5,"Education","Bachelor's degree or higher",2.2
+2008-06-01,2008,6,"Education","Bachelor's degree or higher",2.4
+2008-07-01,2008,7,"Education","Bachelor's degree or higher",2.5
+2008-08-01,2008,8,"Education","Bachelor's degree or higher",2.8
+2008-09-01,2008,9,"Education","Bachelor's degree or higher",2.6
+2008-10-01,2008,10,"Education","Bachelor's degree or higher",3.1
+2008-11-01,2008,11,"Education","Bachelor's degree or higher",3.2
+2008-12-01,2008,12,"Education","Bachelor's degree or higher",3.6
+2009-01-01,2009,1,"Education","Bachelor's degree or higher",3.9
+2009-02-01,2009,2,"Education","Bachelor's degree or higher",4.1
+2009-03-01,2009,3,"Education","Bachelor's degree or higher",4.3
+2009-04-01,2009,4,"Education","Bachelor's degree or higher",4.4
+2009-05-01,2009,5,"Education","Bachelor's degree or higher",4.8
+2009-06-01,2009,6,"Education","Bachelor's degree or higher",4.8
+2009-07-01,2009,7,"Education","Bachelor's degree or higher",4.8
+2009-08-01,2009,8,"Education","Bachelor's degree or higher",4.8
+2009-09-01,2009,9,"Education","Bachelor's degree or higher",5
+2009-10-01,2009,10,"Education","Bachelor's degree or higher",4.7
+2009-11-01,2009,11,"Education","Bachelor's degree or higher",4.8
+2009-12-01,2009,12,"Education","Bachelor's degree or higher",4.9
+2010-01-01,2010,1,"Education","Bachelor's degree or higher",4.9
+2010-02-01,2010,2,"Education","Bachelor's degree or higher",4.9
+2010-03-01,2010,3,"Education","Bachelor's degree or higher",4.9
+2010-04-01,2010,4,"Education","Bachelor's degree or higher",4.8
+2010-05-01,2010,5,"Education","Bachelor's degree or higher",4.6
+2010-06-01,2010,6,"Education","Bachelor's degree or higher",4.4
+2010-07-01,2010,7,"Education","Bachelor's degree or higher",4.5
+2010-08-01,2010,8,"Education","Bachelor's degree or higher",4.6
+2010-09-01,2010,9,"Education","Bachelor's degree or higher",4.5
+2010-10-01,2010,10,"Education","Bachelor's degree or higher",4.6
+2010-11-01,2010,11,"Education","Bachelor's degree or higher",5
+2010-12-01,2010,12,"Education","Bachelor's degree or higher",4.8
+2011-01-01,2011,1,"Education","Bachelor's degree or higher",4.3
+2011-02-01,2011,2,"Education","Bachelor's degree or higher",4.3
+2011-03-01,2011,3,"Education","Bachelor's degree or higher",4.4
+2011-04-01,2011,4,"Education","Bachelor's degree or higher",4.5
+2011-05-01,2011,5,"Education","Bachelor's degree or higher",4.5
+2011-06-01,2011,6,"Education","Bachelor's degree or higher",4.3
+2011-07-01,2011,7,"Education","Bachelor's degree or higher",4.2
+2011-08-01,2011,8,"Education","Bachelor's degree or higher",4.2
+2011-09-01,2011,9,"Education","Bachelor's degree or higher",4.2
+2011-10-01,2011,10,"Education","Bachelor's degree or higher",4.3
+2011-11-01,2011,11,"Education","Bachelor's degree or higher",4.4
+2011-12-01,2011,12,"Education","Bachelor's degree or higher",4.1
+2012-01-01,2012,1,"Education","Bachelor's degree or higher",4.3
+2012-02-01,2012,2,"Education","Bachelor's degree or higher",4.2
+2012-03-01,2012,3,"Education","Bachelor's degree or higher",4.1
+2012-04-01,2012,4,"Education","Bachelor's degree or higher",4
+2012-05-01,2012,5,"Education","Bachelor's degree or higher",3.9
+2012-06-01,2012,6,"Education","Bachelor's degree or higher",4
+2012-07-01,2012,7,"Education","Bachelor's degree or higher",4.1
+2012-08-01,2012,8,"Education","Bachelor's degree or higher",4.1
+2012-09-01,2012,9,"Education","Bachelor's degree or higher",4
+2012-10-01,2012,10,"Education","Bachelor's degree or higher",3.7
+2012-11-01,2012,11,"Education","Bachelor's degree or higher",3.9
+2012-12-01,2012,12,"Education","Bachelor's degree or higher",4
+2013-01-01,2013,1,"Education","Bachelor's degree or higher",3.8
+2013-02-01,2013,2,"Education","Bachelor's degree or higher",3.9
+2013-03-01,2013,3,"Education","Bachelor's degree or higher",3.8
+2013-04-01,2013,4,"Education","Bachelor's degree or higher",3.9
+2013-05-01,2013,5,"Education","Bachelor's degree or higher",3.9
+2013-06-01,2013,6,"Education","Bachelor's degree or higher",3.8
+2013-07-01,2013,7,"Education","Bachelor's degree or higher",3.8
+2013-08-01,2013,8,"Education","Bachelor's degree or higher",3.4
+2013-09-01,2013,9,"Education","Bachelor's degree or higher",3.7
+2013-10-01,2013,10,"Education","Bachelor's degree or higher",3.7
+2013-11-01,2013,11,"Education","Bachelor's degree or higher",3.4
+2013-12-01,2013,12,"Education","Bachelor's degree or higher",3.3
+2014-01-01,2014,1,"Education","Bachelor's degree or higher",3.3
+2014-02-01,2014,2,"Education","Bachelor's degree or higher",3.4
+2014-03-01,2014,3,"Education","Bachelor's degree or higher",3.4
+2014-04-01,2014,4,"Education","Bachelor's degree or higher",3.3
+2014-05-01,2014,5,"Education","Bachelor's degree or higher",3.2
+2014-06-01,2014,6,"Education","Bachelor's degree or higher",3.3
+2014-07-01,2014,7,"Education","Bachelor's degree or higher",3.1
+2014-08-01,2014,8,"Education","Bachelor's degree or higher",3.2
+2014-09-01,2014,9,"Education","Bachelor's degree or higher",2.9
+2014-10-01,2014,10,"Education","Bachelor's degree or higher",3
+2014-11-01,2014,11,"Education","Bachelor's degree or higher",3.2
+2014-12-01,2014,12,"Education","Bachelor's degree or higher",2.8
+2015-01-01,2015,1,"Education","Bachelor's degree or higher",2.8
+2015-02-01,2015,2,"Education","Bachelor's degree or higher",2.7
+2015-03-01,2015,3,"Education","Bachelor's degree or higher",2.4
+2015-04-01,2015,4,"Education","Bachelor's degree or higher",2.7
+2015-05-01,2015,5,"Education","Bachelor's degree or higher",2.8
+2015-06-01,2015,6,"Education","Bachelor's degree or higher",2.5
+2015-07-01,2015,7,"Education","Bachelor's degree or higher",2.5
+2015-08-01,2015,8,"Education","Bachelor's degree or higher",2.4
+2015-09-01,2015,9,"Education","Bachelor's degree or higher",2.5
+2015-10-01,2015,10,"Education","Bachelor's degree or higher",2.5
+2015-11-01,2015,11,"Education","Bachelor's degree or higher",2.5
+2015-12-01,2015,12,"Education","Bachelor's degree or higher",2.5
+2016-01-01,2016,1,"Education","Bachelor's degree or higher",2.5
+2016-02-01,2016,2,"Education","Bachelor's degree or higher",2.5
+2016-03-01,2016,3,"Education","Bachelor's degree or higher",2.6
+2016-04-01,2016,4,"Education","Bachelor's degree or higher",2.5
+2016-05-01,2016,5,"Education","Bachelor's degree or higher",2.5
+2016-06-01,2016,6,"Education","Bachelor's degree or higher",2.5
+2016-07-01,2016,7,"Education","Bachelor's degree or higher",2.4
+2016-08-01,2016,8,"Education","Bachelor's degree or higher",2.6
+2016-09-01,2016,9,"Education","Bachelor's degree or higher",2.5
+2016-10-01,2016,10,"Education","Bachelor's degree or higher",2.6
+2016-11-01,2016,11,"Education","Bachelor's degree or higher",2.4
+2016-12-01,2016,12,"Education","Bachelor's degree or higher",2.5
+2017-01-01,2017,1,"Education","Bachelor's degree or higher",2.5
+2017-02-01,2017,2,"Education","Bachelor's degree or higher",2.4
+2017-03-01,2017,3,"Education","Bachelor's degree or higher",2.4
+2017-04-01,2017,4,"Education","Bachelor's degree or higher",2.5
+2017-05-01,2017,5,"Education","Bachelor's degree or higher",2.4
+2017-06-01,2017,6,"Education","Bachelor's degree or higher",2.3
+2017-07-01,2017,7,"Education","Bachelor's degree or higher",2.3
+2017-08-01,2017,8,"Education","Bachelor's degree or higher",2.4
+2017-09-01,2017,9,"Education","Bachelor's degree or higher",2.3
+2017-10-01,2017,10,"Education","Bachelor's degree or higher",2.1
+2017-11-01,2017,11,"Education","Bachelor's degree or higher",2.1
+2017-12-01,2017,12,"Education","Bachelor's degree or higher",2.2
+2018-01-01,2018,1,"Education","Bachelor's degree or higher",2.1
+2018-02-01,2018,2,"Education","Bachelor's degree or higher",2.2
+2018-03-01,2018,3,"Education","Bachelor's degree or higher",2.2
+2018-04-01,2018,4,"Education","Bachelor's degree or higher",2.1
+2018-05-01,2018,5,"Education","Bachelor's degree or higher",2.1
+2018-06-01,2018,6,"Education","Bachelor's degree or higher",2.3
+2018-07-01,2018,7,"Education","Bachelor's degree or higher",2.2
+2018-08-01,2018,8,"Education","Bachelor's degree or higher",2
+2018-09-01,2018,9,"Education","Bachelor's degree or higher",2
+2018-10-01,2018,10,"Education","Bachelor's degree or higher",2
+2018-11-01,2018,11,"Education","Bachelor's degree or higher",2.2
+2018-12-01,2018,12,"Education","Bachelor's degree or higher",2.2
+2019-01-01,2019,1,"Education","Bachelor's degree or higher",2.4
+2019-02-01,2019,2,"Education","Bachelor's degree or higher",2.2
+2019-03-01,2019,3,"Education","Bachelor's degree or higher",2
+2019-04-01,2019,4,"Education","Bachelor's degree or higher",2.1
+2019-05-01,2019,5,"Education","Bachelor's degree or higher",2.2
+2019-06-01,2019,6,"Education","Bachelor's degree or higher",2.1
+2019-07-01,2019,7,"Education","Bachelor's degree or higher",2.2
+2019-08-01,2019,8,"Education","Bachelor's degree or higher",2.1
+2019-09-01,2019,9,"Education","Bachelor's degree or higher",2
+2019-10-01,2019,10,"Education","Bachelor's degree or higher",2.1
+2019-11-01,2019,11,"Education","Bachelor's degree or higher",2
+2019-12-01,2019,12,"Education","Bachelor's degree or higher",1.9
+2020-01-01,2020,1,"Education","Bachelor's degree or higher",2
+2020-02-01,2020,2,"Education","Bachelor's degree or higher",1.9
+2020-03-01,2020,3,"Education","Bachelor's degree or higher",2.5
+2020-04-01,2020,4,"Education","Bachelor's degree or higher",8.4
+2020-05-01,2020,5,"Education","Bachelor's degree or higher",7.4
+2020-06-01,2020,6,"Education","Bachelor's degree or higher",6.9
+2020-07-01,2020,7,"Education","Bachelor's degree or higher",6.7
+2020-08-01,2020,8,"Education","Bachelor's degree or higher",5.3
+2020-09-01,2020,9,"Education","Bachelor's degree or higher",4.7
+2020-10-01,2020,10,"Education","Bachelor's degree or higher",4.2
+2020-11-01,2020,11,"Education","Bachelor's degree or higher",4.2
+2020-12-01,2020,12,"Education","Bachelor's degree or higher",3.8
+2021-01-01,2021,1,"Education","Bachelor's degree or higher",4
+2021-02-01,2021,2,"Education","Bachelor's degree or higher",3.8
+2021-03-01,2021,3,"Education","Bachelor's degree or higher",3.7
+2021-04-01,2021,4,"Education","Bachelor's degree or higher",3.5
+2021-05-01,2021,5,"Education","Bachelor's degree or higher",3.2
+2021-06-01,2021,6,"Education","Bachelor's degree or higher",3.5
+1992-01-01,1992,1,"Education","High school graduate",6.8
+1992-02-01,1992,2,"Education","High school graduate",7
+1992-03-01,1992,3,"Education","High school graduate",6.9
+1992-04-01,1992,4,"Education","High school graduate",6.9
+1992-05-01,1992,5,"Education","High school graduate",6.9
+1992-06-01,1992,6,"Education","High school graduate",6.8
+1992-07-01,1992,7,"Education","High school graduate",6.6
+1992-08-01,1992,8,"Education","High school graduate",7.3
+1992-09-01,1992,9,"Education","High school graduate",6.7
+1992-10-01,1992,10,"Education","High school graduate",6.6
+1992-11-01,1992,11,"Education","High school graduate",6.7
+1992-12-01,1992,12,"Education","High school graduate",6.8
+1993-01-01,1993,1,"Education","High school graduate",6.6
+1993-02-01,1993,2,"Education","High school graduate",6.3
+1993-03-01,1993,3,"Education","High school graduate",6.4
+1993-04-01,1993,4,"Education","High school graduate",6.3
+1993-05-01,1993,5,"Education","High school graduate",6.4
+1993-06-01,1993,6,"Education","High school graduate",6.4
+1993-07-01,1993,7,"Education","High school graduate",6.3
+1993-08-01,1993,8,"Education","High school graduate",6.1
+1993-09-01,1993,9,"Education","High school graduate",6.2
+1993-10-01,1993,10,"Education","High school graduate",6.3
+1993-11-01,1993,11,"Education","High school graduate",6
+1993-12-01,1993,12,"Education","High school graduate",5.9
+1994-01-01,1994,1,"Education","High school graduate",5.8
+1994-02-01,1994,2,"Education","High school graduate",6.1
+1994-03-01,1994,3,"Education","High school graduate",5.8
+1994-04-01,1994,4,"Education","High school graduate",5.6
+1994-05-01,1994,5,"Education","High school graduate",5.3
+1994-06-01,1994,6,"Education","High school graduate",5.4
+1994-07-01,1994,7,"Education","High school graduate",5.2
+1994-08-01,1994,8,"Education","High school graduate",5.4
+1994-09-01,1994,9,"Education","High school graduate",5
+1994-10-01,1994,10,"Education","High school graduate",4.9
+1994-11-01,1994,11,"Education","High school graduate",4.8
+1994-12-01,1994,12,"Education","High school graduate",4.7
+1995-01-01,1995,1,"Education","High school graduate",5
+1995-02-01,1995,2,"Education","High school graduate",4.7
+1995-03-01,1995,3,"Education","High school graduate",4.5
+1995-04-01,1995,4,"Education","High school graduate",5.1
+1995-05-01,1995,5,"Education","High school graduate",5
+1995-06-01,1995,6,"Education","High school graduate",4.7
+1995-07-01,1995,7,"Education","High school graduate",4.7
+1995-08-01,1995,8,"Education","High school graduate",4.5
+1995-09-01,1995,9,"Education","High school graduate",4.7
+1995-10-01,1995,10,"Education","High school graduate",4.5
+1995-11-01,1995,11,"Education","High school graduate",4.8
+1995-12-01,1995,12,"Education","High school graduate",4.7
+1996-01-01,1996,1,"Education","High school graduate",4.9
+1996-02-01,1996,2,"Education","High school graduate",4.7
+1996-03-01,1996,3,"Education","High school graduate",4.7
+1996-04-01,1996,4,"Education","High school graduate",4.8
+1996-05-01,1996,5,"Education","High school graduate",4.8
+1996-06-01,1996,6,"Education","High school graduate",4.6
+1996-07-01,1996,7,"Education","High school graduate",4.7
+1996-08-01,1996,8,"Education","High school graduate",4.4
+1996-09-01,1996,9,"Education","High school graduate",4.5
+1996-10-01,1996,10,"Education","High school graduate",4.6
+1996-11-01,1996,11,"Education","High school graduate",4.6
+1996-12-01,1996,12,"Education","High school graduate",4.5
+1997-01-01,1997,1,"Education","High school graduate",4.5
+1997-02-01,1997,2,"Education","High school graduate",4.6
+1997-03-01,1997,3,"Education","High school graduate",4.4
+1997-04-01,1997,4,"Education","High school graduate",4.3
+1997-05-01,1997,5,"Education","High school graduate",4.2
+1997-06-01,1997,6,"Education","High school graduate",4.3
+1997-07-01,1997,7,"Education","High school graduate",4.2
+1997-08-01,1997,8,"Education","High school graduate",4.2
+1997-09-01,1997,9,"Education","High school graduate",4.1
+1997-10-01,1997,10,"Education","High school graduate",4.1
+1997-11-01,1997,11,"Education","High school graduate",3.8
+1997-12-01,1997,12,"Education","High school graduate",4
+1998-01-01,1998,1,"Education","High school graduate",4
+1998-02-01,1998,2,"Education","High school graduate",4
+1998-03-01,1998,3,"Education","High school graduate",4.2
+1998-04-01,1998,4,"Education","High school graduate",3.9
+1998-05-01,1998,5,"Education","High school graduate",3.7
+1998-06-01,1998,6,"Education","High school graduate",4
+1998-07-01,1998,7,"Education","High school graduate",4.1
+1998-08-01,1998,8,"Education","High school graduate",3.9
+1998-09-01,1998,9,"Education","High school graduate",4.1
+1998-10-01,1998,10,"Education","High school graduate",4
+1998-11-01,1998,11,"Education","High school graduate",3.9
+1998-12-01,1998,12,"Education","High school graduate",3.8
+1999-01-01,1999,1,"Education","High school graduate",3.5
+1999-02-01,1999,2,"Education","High school graduate",3.5
+1999-03-01,1999,3,"Education","High school graduate",3.5
+1999-04-01,1999,4,"Education","High school graduate",3.5
+1999-05-01,1999,5,"Education","High school graduate",3.5
+1999-06-01,1999,6,"Education","High school graduate",3.8
+1999-07-01,1999,7,"Education","High school graduate",3.6
+1999-08-01,1999,8,"Education","High school graduate",3.5
+1999-09-01,1999,9,"Education","High school graduate",3.7
+1999-10-01,1999,10,"Education","High school graduate",3.4
+1999-11-01,1999,11,"Education","High school graduate",3.2
+1999-12-01,1999,12,"Education","High school graduate",3.5
+2000-01-01,2000,1,"Education","High school graduate",3.4
+2000-02-01,2000,2,"Education","High school graduate",3.4
+2000-03-01,2000,3,"Education","High school graduate",3.3
+2000-04-01,2000,4,"Education","High school graduate",3.3
+2000-05-01,2000,5,"Education","High school graduate",3.4
+2000-06-01,2000,6,"Education","High school graduate",3.4
+2000-07-01,2000,7,"Education","High school graduate",3.4
+2000-08-01,2000,8,"Education","High school graduate",3.7
+2000-09-01,2000,9,"Education","High school graduate",3.5
+2000-10-01,2000,10,"Education","High school graduate",3.6
+2000-11-01,2000,11,"Education","High school graduate",3.5
+2000-12-01,2000,12,"Education","High school graduate",3.5
+2001-01-01,2001,1,"Education","High school graduate",3.8
+2001-02-01,2001,2,"Education","High school graduate",3.7
+2001-03-01,2001,3,"Education","High school graduate",3.8
+2001-04-01,2001,4,"Education","High school graduate",3.7
+2001-05-01,2001,5,"Education","High school graduate",3.9
+2001-06-01,2001,6,"Education","High school graduate",3.8
+2001-07-01,2001,7,"Education","High school graduate",4.1
+2001-08-01,2001,8,"Education","High school graduate",4.4
+2001-09-01,2001,9,"Education","High school graduate",4.4
+2001-10-01,2001,10,"Education","High school graduate",4.7
+2001-11-01,2001,11,"Education","High school graduate",5
+2001-12-01,2001,12,"Education","High school graduate",4.9
+2002-01-01,2002,1,"Education","High school graduate",5.3
+2002-02-01,2002,2,"Education","High school graduate",5.3
+2002-03-01,2002,3,"Education","High school graduate",5.4
+2002-04-01,2002,4,"Education","High school graduate",5.5
+2002-05-01,2002,5,"Education","High school graduate",5.5
+2002-06-01,2002,6,"Education","High school graduate",5.4
+2002-07-01,2002,7,"Education","High school graduate",5.1
+2002-08-01,2002,8,"Education","High school graduate",5.2
+2002-09-01,2002,9,"Education","High school graduate",5
+2002-10-01,2002,10,"Education","High school graduate",4.9
+2002-11-01,2002,11,"Education","High school graduate",5.2
+2002-12-01,2002,12,"Education","High school graduate",5.3
+2003-01-01,2003,1,"Education","High school graduate",5.2
+2003-02-01,2003,2,"Education","High school graduate",5.4
+2003-03-01,2003,3,"Education","High school graduate",5.5
+2003-04-01,2003,4,"Education","High school graduate",5.7
+2003-05-01,2003,5,"Education","High school graduate",5.6
+2003-06-01,2003,6,"Education","High school graduate",5.7
+2003-07-01,2003,7,"Education","High school graduate",5.4
+2003-08-01,2003,8,"Education","High school graduate",5.4
+2003-09-01,2003,9,"Education","High school graduate",5.3
+2003-10-01,2003,10,"Education","High school graduate",5.5
+2003-11-01,2003,11,"Education","High school graduate",5.3
+2003-12-01,2003,12,"Education","High school graduate",5.4
+2004-01-01,2004,1,"Education","High school graduate",4.9
+2004-02-01,2004,2,"Education","High school graduate",5
+2004-03-01,2004,3,"Education","High school graduate",5.3
+2004-04-01,2004,4,"Education","High school graduate",5.3
+2004-05-01,2004,5,"Education","High school graduate",5.1
+2004-06-01,2004,6,"Education","High school graduate",5.2
+2004-07-01,2004,7,"Education","High school graduate",5
+2004-08-01,2004,8,"Education","High school graduate",4.9
+2004-09-01,2004,9,"Education","High school graduate",4.7
+2004-10-01,2004,10,"Education","High school graduate",4.8
+2004-11-01,2004,11,"Education","High school graduate",4.8
+2004-12-01,2004,12,"Education","High school graduate",4.8
+2005-01-01,2005,1,"Education","High school graduate",4.7
+2005-02-01,2005,2,"Education","High school graduate",4.9
+2005-03-01,2005,3,"Education","High school graduate",4.7
+2005-04-01,2005,4,"Education","High school graduate",4.4
+2005-05-01,2005,5,"Education","High school graduate",4.5
+2005-06-01,2005,6,"Education","High school graduate",4.8
+2005-07-01,2005,7,"Education","High school graduate",4.8
+2005-08-01,2005,8,"Education","High school graduate",4.7
+2005-09-01,2005,9,"Education","High school graduate",4.9
+2005-10-01,2005,10,"Education","High school graduate",4.8
+2005-11-01,2005,11,"Education","High school graduate",4.8
+2005-12-01,2005,12,"Education","High school graduate",4.5
+2006-01-01,2006,1,"Education","High school graduate",4.4
+2006-02-01,2006,2,"Education","High school graduate",4.4
+2006-03-01,2006,3,"Education","High school graduate",4.1
+2006-04-01,2006,4,"Education","High school graduate",4.4
+2006-05-01,2006,5,"Education","High school graduate",4.3
+2006-06-01,2006,6,"Education","High school graduate",4.1
+2006-07-01,2006,7,"Education","High school graduate",4.5
+2006-08-01,2006,8,"Education","High school graduate",4.6
+2006-09-01,2006,9,"Education","High school graduate",4.1
+2006-10-01,2006,10,"Education","High school graduate",4.1
+2006-11-01,2006,11,"Education","High school graduate",4.3
+2006-12-01,2006,12,"Education","High school graduate",4.3
+2007-01-01,2007,1,"Education","High school graduate",4.3
+2007-02-01,2007,2,"Education","High school graduate",4.3
+2007-03-01,2007,3,"Education","High school graduate",4
+2007-04-01,2007,4,"Education","High school graduate",4.1
+2007-05-01,2007,5,"Education","High school graduate",4.4
+2007-06-01,2007,6,"Education","High school graduate",4.1
+2007-07-01,2007,7,"Education","High school graduate",4.6
+2007-08-01,2007,8,"Education","High school graduate",4.4
+2007-09-01,2007,9,"Education","High school graduate",4.5
+2007-10-01,2007,10,"Education","High school graduate",4.6
+2007-11-01,2007,11,"Education","High school graduate",4.5
+2007-12-01,2007,12,"Education","High school graduate",4.7
+2008-01-01,2008,1,"Education","High school graduate",4.7
+2008-02-01,2008,2,"Education","High school graduate",4.7
+2008-03-01,2008,3,"Education","High school graduate",5.1
+2008-04-01,2008,4,"Education","High school graduate",5
+2008-05-01,2008,5,"Education","High school graduate",5
+2008-06-01,2008,6,"Education","High school graduate",5.1
+2008-07-01,2008,7,"Education","High school graduate",5.4
+2008-08-01,2008,8,"Education","High school graduate",5.8
+2008-09-01,2008,9,"Education","High school graduate",6.2
+2008-10-01,2008,10,"Education","High school graduate",6.4
+2008-11-01,2008,11,"Education","High school graduate",7
+2008-12-01,2008,12,"Education","High school graduate",7.8
+2009-01-01,2009,1,"Education","High school graduate",8.2
+2009-02-01,2009,2,"Education","High school graduate",8.5
+2009-03-01,2009,3,"Education","High school graduate",9.2
+2009-04-01,2009,4,"Education","High school graduate",9.5
+2009-05-01,2009,5,"Education","High school graduate",10
+2009-06-01,2009,6,"Education","High school graduate",9.7
+2009-07-01,2009,7,"Education","High school graduate",9.5
+2009-08-01,2009,8,"Education","High school graduate",9.7
+2009-09-01,2009,9,"Education","High school graduate",10.6
+2009-10-01,2009,10,"Education","High school graduate",11
+2009-11-01,2009,11,"Education","High school graduate",10.3
+2009-12-01,2009,12,"Education","High school graduate",10.6
+2010-01-01,2010,1,"Education","High school graduate",10.2
+2010-02-01,2010,2,"Education","High school graduate",10.7
+2010-03-01,2010,3,"Education","High school graduate",11
+2010-04-01,2010,4,"Education","High school graduate",10.8
+2010-05-01,2010,5,"Education","High school graduate",10.9
+2010-06-01,2010,6,"Education","High school graduate",10.6
+2010-07-01,2010,7,"Education","High school graduate",10
+2010-08-01,2010,8,"Education","High school graduate",10
+2010-09-01,2010,9,"Education","High school graduate",9.7
+2010-10-01,2010,10,"Education","High school graduate",9.8
+2010-11-01,2010,11,"Education","High school graduate",10
+2010-12-01,2010,12,"Education","High school graduate",9.8
+2011-01-01,2011,1,"Education","High school graduate",9.5
+2011-02-01,2011,2,"Education","High school graduate",9.7
+2011-03-01,2011,3,"Education","High school graduate",9.7
+2011-04-01,2011,4,"Education","High school graduate",9.9
+2011-05-01,2011,5,"Education","High school graduate",9.6
+2011-06-01,2011,6,"Education","High school graduate",10
+2011-07-01,2011,7,"Education","High school graduate",9.1
+2011-08-01,2011,8,"Education","High school graduate",9.3
+2011-09-01,2011,9,"Education","High school graduate",9.4
+2011-10-01,2011,10,"Education","High school graduate",9.4
+2011-11-01,2011,11,"Education","High school graduate",8.8
+2011-12-01,2011,12,"Education","High school graduate",8.7
+2012-01-01,2012,1,"Education","High school graduate",8.5
+2012-02-01,2012,2,"Education","High school graduate",8.3
+2012-03-01,2012,3,"Education","High school graduate",8.1
+2012-04-01,2012,4,"Education","High school graduate",8
+2012-05-01,2012,5,"Education","High school graduate",8.3
+2012-06-01,2012,6,"Education","High school graduate",8.6
+2012-07-01,2012,7,"Education","High school graduate",8.5
+2012-08-01,2012,8,"Education","High school graduate",8.6
+2012-09-01,2012,9,"Education","High school graduate",8.5
+2012-10-01,2012,10,"Education","High school graduate",8.3
+2012-11-01,2012,11,"Education","High school graduate",8
+2012-12-01,2012,12,"Education","High school graduate",8
+2013-01-01,2013,1,"Education","High school graduate",8.1
+2013-02-01,2013,2,"Education","High school graduate",7.9
+2013-03-01,2013,3,"Education","High school graduate",7.7
+2013-04-01,2013,4,"Education","High school graduate",7.5
+2013-05-01,2013,5,"Education","High school graduate",7.3
+2013-06-01,2013,6,"Education","High school graduate",7.7
+2013-07-01,2013,7,"Education","High school graduate",7.5
+2013-08-01,2013,8,"Education","High school graduate",7.4
+2013-09-01,2013,9,"Education","High school graduate",7.6
+2013-10-01,2013,10,"Education","High school graduate",7.2
+2013-11-01,2013,11,"Education","High school graduate",7.2
+2013-12-01,2013,12,"Education","High school graduate",7
+2014-01-01,2014,1,"Education","High school graduate",6.5
+2014-02-01,2014,2,"Education","High school graduate",6.4
+2014-03-01,2014,3,"Education","High school graduate",6.3
+2014-04-01,2014,4,"Education","High school graduate",6.2
+2014-05-01,2014,5,"Education","High school graduate",6.5
+2014-06-01,2014,6,"Education","High school graduate",5.9
+2014-07-01,2014,7,"Education","High school graduate",6.1
+2014-08-01,2014,8,"Education","High school graduate",6.1
+2014-09-01,2014,9,"Education","High school graduate",5.4
+2014-10-01,2014,10,"Education","High school graduate",5.7
+2014-11-01,2014,11,"Education","High school graduate",5.7
+2014-12-01,2014,12,"Education","High school graduate",5.3
+2015-01-01,2015,1,"Education","High school graduate",5.4
+2015-02-01,2015,2,"Education","High school graduate",5.4
+2015-03-01,2015,3,"Education","High school graduate",5.3
+2015-04-01,2015,4,"Education","High school graduate",5.5
+2015-05-01,2015,5,"Education","High school graduate",5.8
+2015-06-01,2015,6,"Education","High school graduate",5.4
+2015-07-01,2015,7,"Education","High school graduate",5.5
+2015-08-01,2015,8,"Education","High school graduate",5.5
+2015-09-01,2015,9,"Education","High school graduate",5.3
+2015-10-01,2015,10,"Education","High school graduate",5.2
+2015-11-01,2015,11,"Education","High school graduate",5.4
+2015-12-01,2015,12,"Education","High school graduate",5.6
+2016-01-01,2016,1,"Education","High school graduate",5.1
+2016-02-01,2016,2,"Education","High school graduate",5.1
+2016-03-01,2016,3,"Education","High school graduate",5.3
+2016-04-01,2016,4,"Education","High school graduate",5.5
+2016-05-01,2016,5,"Education","High school graduate",5.1
+2016-06-01,2016,6,"Education","High school graduate",5.1
+2016-07-01,2016,7,"Education","High school graduate",5.1
+2016-08-01,2016,8,"Education","High school graduate",5
+2016-09-01,2016,9,"Education","High school graduate",5.2
+2016-10-01,2016,10,"Education","High school graduate",5.5
+2016-11-01,2016,11,"Education","High school graduate",5
+2016-12-01,2016,12,"Education","High school graduate",5.1
+2017-01-01,2017,1,"Education","High school graduate",5.2
+2017-02-01,2017,2,"Education","High school graduate",4.8
+2017-03-01,2017,3,"Education","High school graduate",4.8
+2017-04-01,2017,4,"Education","High school graduate",4.6
+2017-05-01,2017,5,"Education","High school graduate",4.8
+2017-06-01,2017,6,"Education","High school graduate",4.6
+2017-07-01,2017,7,"Education","High school graduate",4.5
+2017-08-01,2017,8,"Education","High school graduate",5.1
+2017-09-01,2017,9,"Education","High school graduate",4.4
+2017-10-01,2017,10,"Education","High school graduate",4.3
+2017-11-01,2017,11,"Education","High school graduate",4.4
+2017-12-01,2017,12,"Education","High school graduate",4.2
+2018-01-01,2018,1,"Education","High school graduate",4.4
+2018-02-01,2018,2,"Education","High school graduate",4.3
+2018-03-01,2018,3,"Education","High school graduate",4.2
+2018-04-01,2018,4,"Education","High school graduate",4.3
+2018-05-01,2018,5,"Education","High school graduate",4
+2018-06-01,2018,6,"Education","High school graduate",4.2
+2018-07-01,2018,7,"Education","High school graduate",4.1
+2018-08-01,2018,8,"Education","High school graduate",3.9
+2018-09-01,2018,9,"Education","High school graduate",3.8
+2018-10-01,2018,10,"Education","High school graduate",4.1
+2018-11-01,2018,11,"Education","High school graduate",3.6
+2018-12-01,2018,12,"Education","High school graduate",3.8
+2019-01-01,2019,1,"Education","High school graduate",3.6
+2019-02-01,2019,2,"Education","High school graduate",3.6
+2019-03-01,2019,3,"Education","High school graduate",3.6
+2019-04-01,2019,4,"Education","High school graduate",3.5
+2019-05-01,2019,5,"Education","High school graduate",3.6
+2019-06-01,2019,6,"Education","High school graduate",4
+2019-07-01,2019,7,"Education","High school graduate",3.6
+2019-08-01,2019,8,"Education","High school graduate",3.6
+2019-09-01,2019,9,"Education","High school graduate",3.6
+2019-10-01,2019,10,"Education","High school graduate",3.8
+2019-11-01,2019,11,"Education","High school graduate",3.8
+2019-12-01,2019,12,"Education","High school graduate",3.7
+2020-01-01,2020,1,"Education","High school graduate",3.7
+2020-02-01,2020,2,"Education","High school graduate",3.5
+2020-03-01,2020,3,"Education","High school graduate",4.3
+2020-04-01,2020,4,"Education","High school graduate",17.3
+2020-05-01,2020,5,"Education","High school graduate",15.3
+2020-06-01,2020,6,"Education","High school graduate",12.2
+2020-07-01,2020,7,"Education","High school graduate",10.8
+2020-08-01,2020,8,"Education","High school graduate",9.8
+2020-09-01,2020,9,"Education","High school graduate",9
+2020-10-01,2020,10,"Education","High school graduate",8.1
+2020-11-01,2020,11,"Education","High school graduate",7.8
+2020-12-01,2020,12,"Education","High school graduate",7.8
+2021-01-01,2021,1,"Education","High school graduate",7.1
+2021-02-01,2021,2,"Education","High school graduate",7.2
+2021-03-01,2021,3,"Education","High school graduate",6.7
+2021-04-01,2021,4,"Education","High school graduate",6.9
+2021-05-01,2021,5,"Education","High school graduate",6.8
+2021-06-01,2021,6,"Education","High school graduate",7
+1992-01-01,1992,1,"Education","Less than high school",10.8
+1992-02-01,1992,2,"Education","Less than high school",11
+1992-03-01,1992,3,"Education","Less than high school",11.2
+1992-04-01,1992,4,"Education","Less than high school",10.8
+1992-05-01,1992,5,"Education","Less than high school",12.2
+1992-06-01,1992,6,"Education","Less than high school",11.9
+1992-07-01,1992,7,"Education","Less than high school",11.9
+1992-08-01,1992,8,"Education","Less than high school",11.8
+1992-09-01,1992,9,"Education","Less than high school",11.7
+1992-10-01,1992,10,"Education","Less than high school",11.5
+1992-11-01,1992,11,"Education","Less than high school",11.6
+1992-12-01,1992,12,"Education","Less than high school",11.3
+1993-01-01,1993,1,"Education","Less than high school",11.1
+1993-02-01,1993,2,"Education","Less than high school",11.1
+1993-03-01,1993,3,"Education","Less than high school",10.9
+1993-04-01,1993,4,"Education","Less than high school",10.9
+1993-05-01,1993,5,"Education","Less than high school",10.8
+1993-06-01,1993,6,"Education","Less than high school",11.2
+1993-07-01,1993,7,"Education","Less than high school",10.4
+1993-08-01,1993,8,"Education","Less than high school",10.5
+1993-09-01,1993,9,"Education","Less than high school",10.7
+1993-10-01,1993,10,"Education","Less than high school",10.7
+1993-11-01,1993,11,"Education","Less than high school",10.5
+1993-12-01,1993,12,"Education","Less than high school",11
+1994-01-01,1994,1,"Education","Less than high school",10.7
+1994-02-01,1994,2,"Education","Less than high school",10.4
+1994-03-01,1994,3,"Education","Less than high school",10.5
+1994-04-01,1994,4,"Education","Less than high school",10.1
+1994-05-01,1994,5,"Education","Less than high school",9.3
+1994-06-01,1994,6,"Education","Less than high school",9.7
+1994-07-01,1994,7,"Education","Less than high school",9.8
+1994-08-01,1994,8,"Education","Less than high school",9.8
+1994-09-01,1994,9,"Education","Less than high school",9.6
+1994-10-01,1994,10,"Education","Less than high school",9.7
+1994-11-01,1994,11,"Education","Less than high school",9.2
+1994-12-01,1994,12,"Education","Less than high school",8.5
+1995-01-01,1995,1,"Education","Less than high school",9.2
+1995-02-01,1995,2,"Education","Less than high school",8.9
+1995-03-01,1995,3,"Education","Less than high school",8
+1995-04-01,1995,4,"Education","Less than high school",8.8
+1995-05-01,1995,5,"Education","Less than high school",8.7
+1995-06-01,1995,6,"Education","Less than high school",8.7
+1995-07-01,1995,7,"Education","Less than high school",9
+1995-08-01,1995,8,"Education","Less than high school",9.5
+1995-09-01,1995,9,"Education","Less than high school",9.1
+1995-10-01,1995,10,"Education","Less than high school",9.1
+1995-11-01,1995,11,"Education","Less than high school",9.3
+1995-12-01,1995,12,"Education","Less than high school",9.2
+1996-01-01,1996,1,"Education","Less than high school",8.7
+1996-02-01,1996,2,"Education","Less than high school",8.9
+1996-03-01,1996,3,"Education","Less than high school",9.2
+1996-04-01,1996,4,"Education","Less than high school",9.1
+1996-05-01,1996,5,"Education","Less than high school",9.7
+1996-06-01,1996,6,"Education","Less than high school",8.6
+1996-07-01,1996,7,"Education","Less than high school",8.8
+1996-08-01,1996,8,"Education","Less than high school",8.5
+1996-09-01,1996,9,"Education","Less than high school",8.2
+1996-10-01,1996,10,"Education","Less than high school",7.8
+1996-11-01,1996,11,"Education","Less than high school",8.4
+1996-12-01,1996,12,"Education","Less than high school",8.3
+1997-01-01,1997,1,"Education","Less than high school",8.8
+1997-02-01,1997,2,"Education","Less than high school",8.8
+1997-03-01,1997,3,"Education","Less than high school",8.3
+1997-04-01,1997,4,"Education","Less than high school",8.4
+1997-05-01,1997,5,"Education","Less than high school",8.5
+1997-06-01,1997,6,"Education","Less than high school",8.2
+1997-07-01,1997,7,"Education","Less than high school",7.7
+1997-08-01,1997,8,"Education","Less than high school",7.6
+1997-09-01,1997,9,"Education","Less than high school",8
+1997-10-01,1997,10,"Education","Less than high school",7.8
+1997-11-01,1997,11,"Education","Less than high school",7.4
+1997-12-01,1997,12,"Education","Less than high school",7.5
+1998-01-01,1998,1,"Education","Less than high school",7
+1998-02-01,1998,2,"Education","Less than high school",7.1
+1998-03-01,1998,3,"Education","Less than high school",7.1
+1998-04-01,1998,4,"Education","Less than high school",7.2
+1998-05-01,1998,5,"Education","Less than high school",7
+1998-06-01,1998,6,"Education","Less than high school",7.2
+1998-07-01,1998,7,"Education","Less than high school",7.2
+1998-08-01,1998,8,"Education","Less than high school",7.1
+1998-09-01,1998,9,"Education","Less than high school",6.9
+1998-10-01,1998,10,"Education","Less than high school",6.9
+1998-11-01,1998,11,"Education","Less than high school",7.1
+1998-12-01,1998,12,"Education","Less than high school",6.9
+1999-01-01,1999,1,"Education","Less than high school",7.1
+1999-02-01,1999,2,"Education","Less than high school",7.5
+1999-03-01,1999,3,"Education","Less than high school",6.1
+1999-04-01,1999,4,"Education","Less than high school",6.9
+1999-05-01,1999,5,"Education","Less than high school",6.8
+1999-06-01,1999,6,"Education","Less than high school",6.8
+1999-07-01,1999,7,"Education","Less than high school",6.9
+1999-08-01,1999,8,"Education","Less than high school",7.1
+1999-09-01,1999,9,"Education","Less than high school",6.9
+1999-10-01,1999,10,"Education","Less than high school",6.6
+1999-11-01,1999,11,"Education","Less than high school",6.4
+1999-12-01,1999,12,"Education","Less than high school",5.8
+2000-01-01,2000,1,"Education","Less than high school",6.4
+2000-02-01,2000,2,"Education","Less than high school",6
+2000-03-01,2000,3,"Education","Less than high school",6.6
+2000-04-01,2000,4,"Education","Less than high school",6.2
+2000-05-01,2000,5,"Education","Less than high school",6.9
+2000-06-01,2000,6,"Education","Less than high school",6.3
+2000-07-01,2000,7,"Education","Less than high school",6.4
+2000-08-01,2000,8,"Education","Less than high school",6.2
+2000-09-01,2000,9,"Education","Less than high school",6.2
+2000-10-01,2000,10,"Education","Less than high school",6.4
+2000-11-01,2000,11,"Education","Less than high school",6.5
+2000-12-01,2000,12,"Education","Less than high school",5.9
+2001-01-01,2001,1,"Education","Less than high school",6.7
+2001-02-01,2001,2,"Education","Less than high school",7.5
+2001-03-01,2001,3,"Education","Less than high school",6.8
+2001-04-01,2001,4,"Education","Less than high school",6.8
+2001-05-01,2001,5,"Education","Less than high school",6.6
+2001-06-01,2001,6,"Education","Less than high school",6.9
+2001-07-01,2001,7,"Education","Less than high school",6.8
+2001-08-01,2001,8,"Education","Less than high school",7.2
+2001-09-01,2001,9,"Education","Less than high school",7.7
+2001-10-01,2001,10,"Education","Less than high school",7.6
+2001-11-01,2001,11,"Education","Less than high school",8
+2001-12-01,2001,12,"Education","Less than high school",8.3
+2002-01-01,2002,1,"Education","Less than high school",8.2
+2002-02-01,2002,2,"Education","Less than high school",8.3
+2002-03-01,2002,3,"Education","Less than high school",8.1
+2002-04-01,2002,4,"Education","Less than high school",9.1
+2002-05-01,2002,5,"Education","Less than high school",8.3
+2002-06-01,2002,6,"Education","Less than high school",7.8
+2002-07-01,2002,7,"Education","Less than high school",8.6
+2002-08-01,2002,8,"Education","Less than high school",8.4
+2002-09-01,2002,9,"Education","Less than high school",7.8
+2002-10-01,2002,10,"Education","Less than high school",8.7
+2002-11-01,2002,11,"Education","Less than high school",9
+2002-12-01,2002,12,"Education","Less than high school",8.9
+2003-01-01,2003,1,"Education","Less than high school",8.8
+2003-02-01,2003,2,"Education","Less than high school",8.9
+2003-03-01,2003,3,"Education","Less than high school",8.6
+2003-04-01,2003,4,"Education","Less than high school",8.5
+2003-05-01,2003,5,"Education","Less than high school",9
+2003-06-01,2003,6,"Education","Less than high school",9.4
+2003-07-01,2003,7,"Education","Less than high school",8.8
+2003-08-01,2003,8,"Education","Less than high school",9.3
+2003-09-01,2003,9,"Education","Less than high school",8.6
+2003-10-01,2003,10,"Education","Less than high school",9
+2003-11-01,2003,11,"Education","Less than high school",8.7
+2003-12-01,2003,12,"Education","Less than high school",7.9
+2004-01-01,2004,1,"Education","Less than high school",9.1
+2004-02-01,2004,2,"Education","Less than high school",8.6
+2004-03-01,2004,3,"Education","Less than high school",8.8
+2004-04-01,2004,4,"Education","Less than high school",8.6
+2004-05-01,2004,5,"Education","Less than high school",8.8
+2004-06-01,2004,6,"Education","Less than high school",8.7
+2004-07-01,2004,7,"Education","Less than high school",8.2
+2004-08-01,2004,8,"Education","Less than high school",8.1
+2004-09-01,2004,9,"Education","Less than high school",8.7
+2004-10-01,2004,10,"Education","Less than high school",8.4
+2004-11-01,2004,11,"Education","Less than high school",8
+2004-12-01,2004,12,"Education","Less than high school",8.1
+2005-01-01,2005,1,"Education","Less than high school",7.7
+2005-02-01,2005,2,"Education","Less than high school",7.8
+2005-03-01,2005,3,"Education","Less than high school",7.8
+2005-04-01,2005,4,"Education","Less than high school",8.2
+2005-05-01,2005,5,"Education","Less than high school",7.8
+2005-06-01,2005,6,"Education","Less than high school",6.9
+2005-07-01,2005,7,"Education","Less than high school",7.5
+2005-08-01,2005,8,"Education","Less than high school",7.5
+2005-09-01,2005,9,"Education","Less than high school",8.2
+2005-10-01,2005,10,"Education","Less than high school",7.3
+2005-11-01,2005,11,"Education","Less than high school",7.4
+2005-12-01,2005,12,"Education","Less than high school",7.4
+2006-01-01,2006,1,"Education","Less than high school",7
+2006-02-01,2006,2,"Education","Less than high school",7.1
+2006-03-01,2006,3,"Education","Less than high school",6.9
+2006-04-01,2006,4,"Education","Less than high school",6.9
+2006-05-01,2006,5,"Education","Less than high school",7
+2006-06-01,2006,6,"Education","Less than high school",7.1
+2006-07-01,2006,7,"Education","Less than high school",7.1
+2006-08-01,2006,8,"Education","Less than high school",6.8
+2006-09-01,2006,9,"Education","Less than high school",6.4
+2006-10-01,2006,10,"Education","Less than high school",5.8
+2006-11-01,2006,11,"Education","Less than high school",6.6
+2006-12-01,2006,12,"Education","Less than high school",6.7
+2007-01-01,2007,1,"Education","Less than high school",6.9
+2007-02-01,2007,2,"Education","Less than high school",7.3
+2007-03-01,2007,3,"Education","Less than high school",6.9
+2007-04-01,2007,4,"Education","Less than high school",7.1
+2007-05-01,2007,5,"Education","Less than high school",6.6
+2007-06-01,2007,6,"Education","Less than high school",6.7
+2007-07-01,2007,7,"Education","Less than high school",7.3
+2007-08-01,2007,8,"Education","Less than high school",6.5
+2007-09-01,2007,9,"Education","Less than high school",7.6
+2007-10-01,2007,10,"Education","Less than high school",7.3
+2007-11-01,2007,11,"Education","Less than high school",7.7
+2007-12-01,2007,12,"Education","Less than high school",7.7
+2008-01-01,2008,1,"Education","Less than high school",7.7
+2008-02-01,2008,2,"Education","Less than high school",7.4
+2008-03-01,2008,3,"Education","Less than high school",8.4
+2008-04-01,2008,4,"Education","Less than high school",7.7
+2008-05-01,2008,5,"Education","Less than high school",8.1
+2008-06-01,2008,6,"Education","Less than high school",8.7
+2008-07-01,2008,7,"Education","Less than high school",8.6
+2008-08-01,2008,8,"Education","Less than high school",9.7
+2008-09-01,2008,9,"Education","Less than high school",9.8
+2008-10-01,2008,10,"Education","Less than high school",10.3
+2008-11-01,2008,11,"Education","Less than high school",10.8
+2008-12-01,2008,12,"Education","Less than high school",11.1
+2009-01-01,2009,1,"Education","Less than high school",12.4
+2009-02-01,2009,2,"Education","Less than high school",13.2
+2009-03-01,2009,3,"Education","Less than high school",14
+2009-04-01,2009,4,"Education","Less than high school",14.9
+2009-05-01,2009,5,"Education","Less than high school",15.2
+2009-06-01,2009,6,"Education","Less than high school",15.6
+2009-07-01,2009,7,"Education","Less than high school",15.3
+2009-08-01,2009,8,"Education","Less than high school",15.6
+2009-09-01,2009,9,"Education","Less than high school",14.9
+2009-10-01,2009,10,"Education","Less than high school",15.2
+2009-11-01,2009,11,"Education","Less than high school",14.7
+2009-12-01,2009,12,"Education","Less than high school",15
+2010-01-01,2010,1,"Education","Less than high school",15.3
+2010-02-01,2010,2,"Education","Less than high school",15.8
+2010-03-01,2010,3,"Education","Less than high school",14.9
+2010-04-01,2010,4,"Education","Less than high school",14.7
+2010-05-01,2010,5,"Education","Less than high school",14.6
+2010-06-01,2010,6,"Education","Less than high school",14.2
+2010-07-01,2010,7,"Education","Less than high school",13.5
+2010-08-01,2010,8,"Education","Less than high school",14.1
+2010-09-01,2010,9,"Education","Less than high school",15.6
+2010-10-01,2010,10,"Education","Less than high school",15
+2010-11-01,2010,11,"Education","Less than high school",15.4
+2010-12-01,2010,12,"Education","Less than high school",15
+2011-01-01,2011,1,"Education","Less than high school",14.3
+2011-02-01,2011,2,"Education","Less than high school",14
+2011-03-01,2011,3,"Education","Less than high school",14.1
+2011-04-01,2011,4,"Education","Less than high school",14.7
+2011-05-01,2011,5,"Education","Less than high school",14.5
+2011-06-01,2011,6,"Education","Less than high school",14.4
+2011-07-01,2011,7,"Education","Less than high school",14.5
+2011-08-01,2011,8,"Education","Less than high school",14.1
+2011-09-01,2011,9,"Education","Less than high school",14.3
+2011-10-01,2011,10,"Education","Less than high school",13.5
+2011-11-01,2011,11,"Education","Less than high school",12.8
+2011-12-01,2011,12,"Education","Less than high school",13.7
+2012-01-01,2012,1,"Education","Less than high school",13
+2012-02-01,2012,2,"Education","Less than high school",13.1
+2012-03-01,2012,3,"Education","Less than high school",12.8
+2012-04-01,2012,4,"Education","Less than high school",12.5
+2012-05-01,2012,5,"Education","Less than high school",12.9
+2012-06-01,2012,6,"Education","Less than high school",12.6
+2012-07-01,2012,7,"Education","Less than high school",12.4
+2012-08-01,2012,8,"Education","Less than high school",11.8
+2012-09-01,2012,9,"Education","Less than high school",11.7
+2012-10-01,2012,10,"Education","Less than high school",12.1
+2012-11-01,2012,11,"Education","Less than high school",12
+2012-12-01,2012,12,"Education","Less than high school",11.8
+2013-01-01,2013,1,"Education","Less than high school",12
+2013-02-01,2013,2,"Education","Less than high school",11.3
+2013-03-01,2013,3,"Education","Less than high school",11.1
+2013-04-01,2013,4,"Education","Less than high school",11.6
+2013-05-01,2013,5,"Education","Less than high school",11
+2013-06-01,2013,6,"Education","Less than high school",10.7
+2013-07-01,2013,7,"Education","Less than high school",10.8
+2013-08-01,2013,8,"Education","Less than high school",11.1
+2013-09-01,2013,9,"Education","Less than high school",10.5
+2013-10-01,2013,10,"Education","Less than high school",10.9
+2013-11-01,2013,11,"Education","Less than high school",10.7
+2013-12-01,2013,12,"Education","Less than high school",9.8
+2014-01-01,2014,1,"Education","Less than high school",9.4
+2014-02-01,2014,2,"Education","Less than high school",9.8
+2014-03-01,2014,3,"Education","Less than high school",9.4
+2014-04-01,2014,4,"Education","Less than high school",8.7
+2014-05-01,2014,5,"Education","Less than high school",9.2
+2014-06-01,2014,6,"Education","Less than high school",9.2
+2014-07-01,2014,7,"Education","Less than high school",9.5
+2014-08-01,2014,8,"Education","Less than high school",9.2
+2014-09-01,2014,9,"Education","Less than high school",8.5
+2014-10-01,2014,10,"Education","Less than high school",8.1
+2014-11-01,2014,11,"Education","Less than high school",8.6
+2014-12-01,2014,12,"Education","Less than high school",8.6
+2015-01-01,2015,1,"Education","Less than high school",8.3
+2015-02-01,2015,2,"Education","Less than high school",8.2
+2015-03-01,2015,3,"Education","Less than high school",8.6
+2015-04-01,2015,4,"Education","Less than high school",8.4
+2015-05-01,2015,5,"Education","Less than high school",8.7
+2015-06-01,2015,6,"Education","Less than high school",8.2
+2015-07-01,2015,7,"Education","Less than high school",8.3
+2015-08-01,2015,8,"Education","Less than high school",7.9
+2015-09-01,2015,9,"Education","Less than high school",7.9
+2015-10-01,2015,10,"Education","Less than high school",7.6
+2015-11-01,2015,11,"Education","Less than high school",6.8
+2015-12-01,2015,12,"Education","Less than high school",6.4
+2016-01-01,2016,1,"Education","Less than high school",7.1
+2016-02-01,2016,2,"Education","Less than high school",7
+2016-03-01,2016,3,"Education","Less than high school",7.3
+2016-04-01,2016,4,"Education","Less than high school",7.6
+2016-05-01,2016,5,"Education","Less than high school",7.4
+2016-06-01,2016,6,"Education","Less than high school",7.6
+2016-07-01,2016,7,"Education","Less than high school",6.5
+2016-08-01,2016,8,"Education","Less than high school",7.4
+2016-09-01,2016,9,"Education","Less than high school",8.7
+2016-10-01,2016,10,"Education","Less than high school",7.5
+2016-11-01,2016,11,"Education","Less than high school",7.9
+2016-12-01,2016,12,"Education","Less than high school",7.5
+2017-01-01,2017,1,"Education","Less than high school",7.4
+2017-02-01,2017,2,"Education","Less than high school",7.7
+2017-03-01,2017,3,"Education","Less than high school",6.5
+2017-04-01,2017,4,"Education","Less than high school",6.4
+2017-05-01,2017,5,"Education","Less than high school",6.2
+2017-06-01,2017,6,"Education","Less than high school",6.5
+2017-07-01,2017,7,"Education","Less than high school",7.1
+2017-08-01,2017,8,"Education","Less than high school",6.1
+2017-09-01,2017,9,"Education","Less than high school",6.9
+2017-10-01,2017,10,"Education","Less than high school",6
+2017-11-01,2017,11,"Education","Less than high school",5.2
+2017-12-01,2017,12,"Education","Less than high school",6.3
+2018-01-01,2018,1,"Education","Less than high school",5.5
+2018-02-01,2018,2,"Education","Less than high school",5.7
+2018-03-01,2018,3,"Education","Less than high school",5.4
+2018-04-01,2018,4,"Education","Less than high school",5.8
+2018-05-01,2018,5,"Education","Less than high school",5.3
+2018-06-01,2018,6,"Education","Less than high school",5.5
+2018-07-01,2018,7,"Education","Less than high school",5
+2018-08-01,2018,8,"Education","Less than high school",5.6
+2018-09-01,2018,9,"Education","Less than high school",5.8
+2018-10-01,2018,10,"Education","Less than high school",6
+2018-11-01,2018,11,"Education","Less than high school",5.7
+2018-12-01,2018,12,"Education","Less than high school",5.9
+2019-01-01,2019,1,"Education","Less than high school",5.8
+2019-02-01,2019,2,"Education","Less than high school",5.4
+2019-03-01,2019,3,"Education","Less than high school",5.8
+2019-04-01,2019,4,"Education","Less than high school",5.3
+2019-05-01,2019,5,"Education","Less than high school",5.2
+2019-06-01,2019,6,"Education","Less than high school",5.3
+2019-07-01,2019,7,"Education","Less than high school",5
+2019-08-01,2019,8,"Education","Less than high school",5.4
+2019-09-01,2019,9,"Education","Less than high school",5
+2019-10-01,2019,10,"Education","Less than high school",5.7
+2019-11-01,2019,11,"Education","Less than high school",5.4
+2019-12-01,2019,12,"Education","Less than high school",5.3
+2020-01-01,2020,1,"Education","Less than high school",5.7
+2020-02-01,2020,2,"Education","Less than high school",5.8
+2020-03-01,2020,3,"Education","Less than high school",6.9
+2020-04-01,2020,4,"Education","Less than high school",21
+2020-05-01,2020,5,"Education","Less than high school",19.6
+2020-06-01,2020,6,"Education","Less than high school",16.4
+2020-07-01,2020,7,"Education","Less than high school",15.1
+2020-08-01,2020,8,"Education","Less than high school",12.6
+2020-09-01,2020,9,"Education","Less than high school",10.7
+2020-10-01,2020,10,"Education","Less than high school",9.9
+2020-11-01,2020,11,"Education","Less than high school",9.2
+2020-12-01,2020,12,"Education","Less than high school",9.8
+2021-01-01,2021,1,"Education","Less than high school",9.1
+2021-02-01,2021,2,"Education","Less than high school",10.1
+2021-03-01,2021,3,"Education","Less than high school",8.2
+2021-04-01,2021,4,"Education","Less than high school",9.3
+2021-05-01,2021,5,"Education","Less than high school",9.1
+2021-06-01,2021,6,"Education","Less than high school",10.2
+1992-01-01,1992,1,"Education","Some college or associate degree",5.6
+1992-02-01,1992,2,"Education","Some college or associate degree",5.6
+1992-03-01,1992,3,"Education","Some college or associate degree",5.7
+1992-04-01,1992,4,"Education","Some college or associate degree",5.7
+1992-05-01,1992,5,"Education","Some college or associate degree",5.7
+1992-06-01,1992,6,"Education","Some college or associate degree",5.8
+1992-07-01,1992,7,"Education","Some college or associate degree",5.7
+1992-08-01,1992,8,"Education","Some college or associate degree",5.6
+1992-09-01,1992,9,"Education","Some college or associate degree",5.6
+1992-10-01,1992,10,"Education","Some college or associate degree",5.6
+1992-11-01,1992,11,"Education","Some college or associate degree",5.5
+1992-12-01,1992,12,"Education","Some college or associate degree",5.7
+1993-01-01,1993,1,"Education","Some college or associate degree",5.6
+1993-02-01,1993,2,"Education","Some college or associate degree",5.5
+1993-03-01,1993,3,"Education","Some college or associate degree",5.3
+1993-04-01,1993,4,"Education","Some college or associate degree",5.2
+1993-05-01,1993,5,"Education","Some college or associate degree",5.1
+1993-06-01,1993,6,"Education","Some college or associate degree",5.3
+1993-07-01,1993,7,"Education","Some college or associate degree",5.2
+1993-08-01,1993,8,"Education","Some college or associate degree",5.5
+1993-09-01,1993,9,"Education","Some college or associate degree",5.1
+1993-10-01,1993,10,"Education","Some college or associate degree",5.1
+1993-11-01,1993,11,"Education","Some college or associate degree",5
+1993-12-01,1993,12,"Education","Some college or associate degree",4.9
+1994-01-01,1994,1,"Education","Some college or associate degree",4.8
+1994-02-01,1994,2,"Education","Some college or associate degree",4.8
+1994-03-01,1994,3,"Education","Some college or associate degree",4.6
+1994-04-01,1994,4,"Education","Some college or associate degree",4.7
+1994-05-01,1994,5,"Education","Some college or associate degree",4.6
+1994-06-01,1994,6,"Education","Some college or associate degree",4.4
+1994-07-01,1994,7,"Education","Some college or associate degree",4.3
+1994-08-01,1994,8,"Education","Some college or associate degree",4.3
+1994-09-01,1994,9,"Education","Some college or associate degree",4.3
+1994-10-01,1994,10,"Education","Some college or associate degree",4.2
+1994-11-01,1994,11,"Education","Some college or associate degree",4.3
+1994-12-01,1994,12,"Education","Some college or associate degree",4
+1995-01-01,1995,1,"Education","Some college or associate degree",4
+1995-02-01,1995,2,"Education","Some college or associate degree",3.7
+1995-03-01,1995,3,"Education","Some college or associate degree",4.1
+1995-04-01,1995,4,"Education","Some college or associate degree",4.1
+1995-05-01,1995,5,"Education","Some college or associate degree",4.2
+1995-06-01,1995,6,"Education","Some college or associate degree",4.1
+1995-07-01,1995,7,"Education","Some college or associate degree",4.1
+1995-08-01,1995,8,"Education","Some college or associate degree",4
+1995-09-01,1995,9,"Education","Some college or associate degree",3.8
+1995-10-01,1995,10,"Education","Some college or associate degree",3.9
+1995-11-01,1995,11,"Education","Some college or associate degree",4.1
+1995-12-01,1995,12,"Education","Some college or associate degree",3.7
+1996-01-01,1996,1,"Education","Some college or associate degree",3.9
+1996-02-01,1996,2,"Education","Some college or associate degree",3.8
+1996-03-01,1996,3,"Education","Some college or associate degree",3.7
+1996-04-01,1996,4,"Education","Some college or associate degree",3.8
+1996-05-01,1996,5,"Education","Some college or associate degree",3.8
+1996-06-01,1996,6,"Education","Some college or associate degree",3.8
+1996-07-01,1996,7,"Education","Some college or associate degree",3.7
+1996-08-01,1996,8,"Education","Some college or associate degree",3.7
+1996-09-01,1996,9,"Education","Some college or associate degree",3.7
+1996-10-01,1996,10,"Education","Some college or associate degree",3.7
+1996-11-01,1996,11,"Education","Some college or associate degree",3.7
+1996-12-01,1996,12,"Education","Some college or associate degree",3.7
+1997-01-01,1997,1,"Education","Some college or associate degree",3.5
+1997-02-01,1997,2,"Education","Some college or associate degree",3.5
+1997-03-01,1997,3,"Education","Some college or associate degree",3.5
+1997-04-01,1997,4,"Education","Some college or associate degree",3.4
+1997-05-01,1997,5,"Education","Some college or associate degree",3
+1997-06-01,1997,6,"Education","Some college or associate degree",3.3
+1997-07-01,1997,7,"Education","Some college or associate degree",3.1
+1997-08-01,1997,8,"Education","Some college or associate degree",3.2
+1997-09-01,1997,9,"Education","Some college or associate degree",3.3
+1997-10-01,1997,10,"Education","Some college or associate degree",2.9
+1997-11-01,1997,11,"Education","Some college or associate degree",3.1
+1997-12-01,1997,12,"Education","Some college or associate degree",3.3
+1998-01-01,1998,1,"Education","Some college or associate degree",3.2
+1998-02-01,1998,2,"Education","Some college or associate degree",3.1
+1998-03-01,1998,3,"Education","Some college or associate degree",3.2
+1998-04-01,1998,4,"Education","Some college or associate degree",2.7
+1998-05-01,1998,5,"Education","Some college or associate degree",3.2
+1998-06-01,1998,6,"Education","Some college or associate degree",2.8
+1998-07-01,1998,7,"Education","Some college or associate degree",2.9
+1998-08-01,1998,8,"Education","Some college or associate degree",2.7
+1998-09-01,1998,9,"Education","Some college or associate degree",3
+1998-10-01,1998,10,"Education","Some college or associate degree",3
+1998-11-01,1998,11,"Education","Some college or associate degree",2.9
+1998-12-01,1998,12,"Education","Some college or associate degree",2.9
+1999-01-01,1999,1,"Education","Some college or associate degree",2.9
+1999-02-01,1999,2,"Education","Some college or associate degree",3.1
+1999-03-01,1999,3,"Education","Some college or associate degree",2.9
+1999-04-01,1999,4,"Education","Some college or associate degree",3
+1999-05-01,1999,5,"Education","Some college or associate degree",2.9
+1999-06-01,1999,6,"Education","Some college or associate degree",2.4
+1999-07-01,1999,7,"Education","Some college or associate degree",3
+1999-08-01,1999,8,"Education","Some college or associate degree",3
+1999-09-01,1999,9,"Education","Some college or associate degree",2.7
+1999-10-01,1999,10,"Education","Some college or associate degree",2.7
+1999-11-01,1999,11,"Education","Some college or associate degree",2.7
+1999-12-01,1999,12,"Education","Some college or associate degree",2.5
+2000-01-01,2000,1,"Education","Some college or associate degree",2.6
+2000-02-01,2000,2,"Education","Some college or associate degree",3
+2000-03-01,2000,3,"Education","Some college or associate degree",2.8
+2000-04-01,2000,4,"Education","Some college or associate degree",2.6
+2000-05-01,2000,5,"Education","Some college or associate degree",2.6
+2000-06-01,2000,6,"Education","Some college or associate degree",2.7
+2000-07-01,2000,7,"Education","Some college or associate degree",2.8
+2000-08-01,2000,8,"Education","Some college or associate degree",2.8
+2000-09-01,2000,9,"Education","Some college or associate degree",2.6
+2000-10-01,2000,10,"Education","Some college or associate degree",2.4
+2000-11-01,2000,11,"Education","Some college or associate degree",2.6
+2000-12-01,2000,12,"Education","Some college or associate degree",2.7
+2001-01-01,2001,1,"Education","Some college or associate degree",3
+2001-02-01,2001,2,"Education","Some college or associate degree",2.8
+2001-03-01,2001,3,"Education","Some college or associate degree",2.7
+2001-04-01,2001,4,"Education","Some college or associate degree",2.9
+2001-05-01,2001,5,"Education","Some college or associate degree",3
+2001-06-01,2001,6,"Education","Some college or associate degree",3
+2001-07-01,2001,7,"Education","Some college or associate degree",3
+2001-08-01,2001,8,"Education","Some college or associate degree",3.3
+2001-09-01,2001,9,"Education","Some college or associate degree",3.4
+2001-10-01,2001,10,"Education","Some college or associate degree",4.1
+2001-11-01,2001,11,"Education","Some college or associate degree",4.2
+2001-12-01,2001,12,"Education","Some college or associate degree",4.2
+2002-01-01,2002,1,"Education","Some college or associate degree",4.3
+2002-02-01,2002,2,"Education","Some college or associate degree",4.2
+2002-03-01,2002,3,"Education","Some college or associate degree",4.3
+2002-04-01,2002,4,"Education","Some college or associate degree",4.6
+2002-05-01,2002,5,"Education","Some college or associate degree",4.8
+2002-06-01,2002,6,"Education","Some college or associate degree",4.6
+2002-07-01,2002,7,"Education","Some college or associate degree",4.4
+2002-08-01,2002,8,"Education","Some college or associate degree",4.4
+2002-09-01,2002,9,"Education","Some college or associate degree",4.6
+2002-10-01,2002,10,"Education","Some college or associate degree",4.6
+2002-11-01,2002,11,"Education","Some college or associate degree",4.7
+2002-12-01,2002,12,"Education","Some college or associate degree",4.9
+2003-01-01,2003,1,"Education","Some college or associate degree",4.7
+2003-02-01,2003,2,"Education","Some college or associate degree",4.7
+2003-03-01,2003,3,"Education","Some college or associate degree",4.8
+2003-04-01,2003,4,"Education","Some college or associate degree",4.8
+2003-05-01,2003,5,"Education","Some college or associate degree",4.9
+2003-06-01,2003,6,"Education","Some college or associate degree",4.9
+2003-07-01,2003,7,"Education","Some college or associate degree",5
+2003-08-01,2003,8,"Education","Some college or associate degree",4.9
+2003-09-01,2003,9,"Education","Some college or associate degree",4.9
+2003-10-01,2003,10,"Education","Some college or associate degree",4.8
+2003-11-01,2003,11,"Education","Some college or associate degree",4.7
+2003-12-01,2003,12,"Education","Some college or associate degree",4.4
+2004-01-01,2004,1,"Education","Some college or associate degree",4.5
+2004-02-01,2004,2,"Education","Some college or associate degree",4.3
+2004-03-01,2004,3,"Education","Some college or associate degree",4.7
+2004-04-01,2004,4,"Education","Some college or associate degree",4.1
+2004-05-01,2004,5,"Education","Some college or associate degree",4
+2004-06-01,2004,6,"Education","Some college or associate degree",4.1
+2004-07-01,2004,7,"Education","Some college or associate degree",4.2
+2004-08-01,2004,8,"Education","Some college or associate degree",4.1
+2004-09-01,2004,9,"Education","Some college or associate degree",4.1
+2004-10-01,2004,10,"Education","Some college or associate degree",4.2
+2004-11-01,2004,11,"Education","Some college or associate degree",4.3
+2004-12-01,2004,12,"Education","Some college or associate degree",4.2
+2005-01-01,2005,1,"Education","Some college or associate degree",4.1
+2005-02-01,2005,2,"Education","Some college or associate degree",4.2
+2005-03-01,2005,3,"Education","Some college or associate degree",3.9
+2005-04-01,2005,4,"Education","Some college or associate degree",3.9
+2005-05-01,2005,5,"Education","Some college or associate degree",3.9
+2005-06-01,2005,6,"Education","Some college or associate degree",3.9
+2005-07-01,2005,7,"Education","Some college or associate degree",3.7
+2005-08-01,2005,8,"Education","Some college or associate degree",3.5
+2005-09-01,2005,9,"Education","Some college or associate degree",3.7
+2005-10-01,2005,10,"Education","Some college or associate degree",3.8
+2005-11-01,2005,11,"Education","Some college or associate degree",3.9
+2005-12-01,2005,12,"Education","Some college or associate degree",3.9
+2006-01-01,2006,1,"Education","Some college or associate degree",3.6
+2006-02-01,2006,2,"Education","Some college or associate degree",3.6
+2006-03-01,2006,3,"Education","Some college or associate degree",3.7
+2006-04-01,2006,4,"Education","Some college or associate degree",3.8
+2006-05-01,2006,5,"Education","Some college or associate degree",3.8
+2006-06-01,2006,6,"Education","Some college or associate degree",3.5
+2006-07-01,2006,7,"Education","Some college or associate degree",3.6
+2006-08-01,2006,8,"Education","Some college or associate degree",3.5
+2006-09-01,2006,9,"Education","Some college or associate degree",3.6
+2006-10-01,2006,10,"Education","Some college or associate degree",3.4
+2006-11-01,2006,11,"Education","Some college or associate degree",3.4
+2006-12-01,2006,12,"Education","Some college or associate degree",3.4
+2007-01-01,2007,1,"Education","Some college or associate degree",3.8
+2007-02-01,2007,2,"Education","Some college or associate degree",3.6
+2007-03-01,2007,3,"Education","Some college or associate degree",3.6
+2007-04-01,2007,4,"Education","Some college or associate degree",3.6
+2007-05-01,2007,5,"Education","Some college or associate degree",3.4
+2007-06-01,2007,6,"Education","Some college or associate degree",3.5
+2007-07-01,2007,7,"Education","Some college or associate degree",3.6
+2007-08-01,2007,8,"Education","Some college or associate degree",3.6
+2007-09-01,2007,9,"Education","Some college or associate degree",3.4
+2007-10-01,2007,10,"Education","Some college or associate degree",3.5
+2007-11-01,2007,11,"Education","Some college or associate degree",3.3
+2007-12-01,2007,12,"Education","Some college or associate degree",3.8
+2008-01-01,2008,1,"Education","Some college or associate degree",3.7
+2008-02-01,2008,2,"Education","Some college or associate degree",3.8
+2008-03-01,2008,3,"Education","Some college or associate degree",3.9
+2008-04-01,2008,4,"Education","Some college or associate degree",4
+2008-05-01,2008,5,"Education","Some college or associate degree",4.3
+2008-06-01,2008,6,"Education","Some college or associate degree",4.3
+2008-07-01,2008,7,"Education","Some college or associate degree",4.6
+2008-08-01,2008,8,"Education","Some college or associate degree",4.9
+2008-09-01,2008,9,"Education","Some college or associate degree",5
+2008-10-01,2008,10,"Education","Some college or associate degree",5.2
+2008-11-01,2008,11,"Education","Some college or associate degree",5.5
+2008-12-01,2008,12,"Education","Some college or associate degree",5.7
+2009-01-01,2009,1,"Education","Some college or associate degree",6.5
+2009-02-01,2009,2,"Education","Some college or associate degree",7.3
+2009-03-01,2009,3,"Education","Some college or associate degree",7.5
+2009-04-01,2009,4,"Education","Some college or associate degree",7.7
+2009-05-01,2009,5,"Education","Some college or associate degree",7.8
+2009-06-01,2009,6,"Education","Some college or associate degree",8.1
+2009-07-01,2009,7,"Education","Some college or associate degree",8
+2009-08-01,2009,8,"Education","Some college or associate degree",8.1
+2009-09-01,2009,9,"Education","Some college or associate degree",8.3
+2009-10-01,2009,10,"Education","Some college or associate degree",8.7
+2009-11-01,2009,11,"Education","Some college or associate degree",8.8
+2009-12-01,2009,12,"Education","Some college or associate degree",8.7
+2010-01-01,2010,1,"Education","Some college or associate degree",8.6
+2010-02-01,2010,2,"Education","Some college or associate degree",8.1
+2010-03-01,2010,3,"Education","Some college or associate degree",8.4
+2010-04-01,2010,4,"Education","Some college or associate degree",8.4
+2010-05-01,2010,5,"Education","Some college or associate degree",8.2
+2010-06-01,2010,6,"Education","Some college or associate degree",8.1
+2010-07-01,2010,7,"Education","Some college or associate degree",8.3
+2010-08-01,2010,8,"Education","Some college or associate degree",8.7
+2010-09-01,2010,9,"Education","Some college or associate degree",8.9
+2010-10-01,2010,10,"Education","Some college or associate degree",8.2
+2010-11-01,2010,11,"Education","Some college or associate degree",8.6
+2010-12-01,2010,12,"Education","Some college or associate degree",8.1
+2011-01-01,2011,1,"Education","Some college or associate degree",8.1
+2011-02-01,2011,2,"Education","Some college or associate degree",7.9
+2011-03-01,2011,3,"Education","Some college or associate degree",7.5
+2011-04-01,2011,4,"Education","Some college or associate degree",7.5
+2011-05-01,2011,5,"Education","Some college or associate degree",7.8
+2011-06-01,2011,6,"Education","Some college or associate degree",8.3
+2011-07-01,2011,7,"Education","Some college or associate degree",8.3
+2011-08-01,2011,8,"Education","Some college or associate degree",8.3
+2011-09-01,2011,9,"Education","Some college or associate degree",8.5
+2011-10-01,2011,10,"Education","Some college or associate degree",8.1
+2011-11-01,2011,11,"Education","Some college or associate degree",7.7
+2011-12-01,2011,12,"Education","Some college or associate degree",7.6
+2012-01-01,2012,1,"Education","Some college or associate degree",7.1
+2012-02-01,2012,2,"Education","Some college or associate degree",7.2
+2012-03-01,2012,3,"Education","Some college or associate degree",7.5
+2012-04-01,2012,4,"Education","Some college or associate degree",7.6
+2012-05-01,2012,5,"Education","Some college or associate degree",7.7
+2012-06-01,2012,6,"Education","Some college or associate degree",7.3
+2012-07-01,2012,7,"Education","Some college or associate degree",7.2
+2012-08-01,2012,8,"Education","Some college or associate degree",6.7
+2012-09-01,2012,9,"Education","Some college or associate degree",6.6
+2012-10-01,2012,10,"Education","Some college or associate degree",6.9
+2012-11-01,2012,11,"Education","Some college or associate degree",6.5
+2012-12-01,2012,12,"Education","Some college or associate degree",6.9
+2013-01-01,2013,1,"Education","Some college or associate degree",6.9
+2013-02-01,2013,2,"Education","Some college or associate degree",6.5
+2013-03-01,2013,3,"Education","Some college or associate degree",6.3
+2013-04-01,2013,4,"Education","Some college or associate degree",6.4
+2013-05-01,2013,5,"Education","Some college or associate degree",6.5
+2013-06-01,2013,6,"Education","Some college or associate degree",6.5
+2013-07-01,2013,7,"Education","Some college or associate degree",6.1
+2013-08-01,2013,8,"Education","Some college or associate degree",6.1
+2013-09-01,2013,9,"Education","Some college or associate degree",6.1
+2013-10-01,2013,10,"Education","Some college or associate degree",6.4
+2013-11-01,2013,11,"Education","Some college or associate degree",6.4
+2013-12-01,2013,12,"Education","Some college or associate degree",6.2
+2014-01-01,2014,1,"Education","Some college or associate degree",5.9
+2014-02-01,2014,2,"Education","Some college or associate degree",6
+2014-03-01,2014,3,"Education","Some college or associate degree",6
+2014-04-01,2014,4,"Education","Some college or associate degree",5.7
+2014-05-01,2014,5,"Education","Some college or associate degree",5.5
+2014-06-01,2014,6,"Education","Some college or associate degree",5.2
+2014-07-01,2014,7,"Education","Some college or associate degree",5.3
+2014-08-01,2014,8,"Education","Some college or associate degree",5.3
+2014-09-01,2014,9,"Education","Some college or associate degree",5.4
+2014-10-01,2014,10,"Education","Some college or associate degree",4.9
+2014-11-01,2014,11,"Education","Some college or associate degree",4.9
+2014-12-01,2014,12,"Education","Some college or associate degree",5
+2015-01-01,2015,1,"Education","Some college or associate degree",5.2
+2015-02-01,2015,2,"Education","Some college or associate degree",5
+2015-03-01,2015,3,"Education","Some college or associate degree",4.8
+2015-04-01,2015,4,"Education","Some college or associate degree",4.7
+2015-05-01,2015,5,"Education","Some college or associate degree",4.4
+2015-06-01,2015,6,"Education","Some college or associate degree",4.2
+2015-07-01,2015,7,"Education","Some college or associate degree",4.3
+2015-08-01,2015,8,"Education","Some college or associate degree",4.3
+2015-09-01,2015,9,"Education","Some college or associate degree",4.3
+2015-10-01,2015,10,"Education","Some college or associate degree",4.4
+2015-11-01,2015,11,"Education","Some college or associate degree",4.4
+2015-12-01,2015,12,"Education","Some college or associate degree",4.1
+2016-01-01,2016,1,"Education","Some college or associate degree",4.3
+2016-02-01,2016,2,"Education","Some college or associate degree",4.3
+2016-03-01,2016,3,"Education","Some college or associate degree",4.1
+2016-04-01,2016,4,"Education","Some college or associate degree",4.2
+2016-05-01,2016,5,"Education","Some college or associate degree",3.9
+2016-06-01,2016,6,"Education","Some college or associate degree",4.1
+2016-07-01,2016,7,"Education","Some college or associate degree",4.2
+2016-08-01,2016,8,"Education","Some college or associate degree",4.2
+2016-09-01,2016,9,"Education","Some college or associate degree",4.2
+2016-10-01,2016,10,"Education","Some college or associate degree",3.9
+2016-11-01,2016,11,"Education","Some college or associate degree",3.9
+2016-12-01,2016,12,"Education","Some college or associate degree",3.8
+2017-01-01,2017,1,"Education","Some college or associate degree",3.8
+2017-02-01,2017,2,"Education","Some college or associate degree",4
+2017-03-01,2017,3,"Education","Some college or associate degree",3.6
+2017-04-01,2017,4,"Education","Some college or associate degree",3.7
+2017-05-01,2017,5,"Education","Some college or associate degree",4.1
+2017-06-01,2017,6,"Education","Some college or associate degree",3.7
+2017-07-01,2017,7,"Education","Some college or associate degree",3.7
+2017-08-01,2017,8,"Education","Some college or associate degree",3.7
+2017-09-01,2017,9,"Education","Some college or associate degree",3.6
+2017-10-01,2017,10,"Education","Some college or associate degree",3.7
+2017-11-01,2017,11,"Education","Some college or associate degree",3.7
+2017-12-01,2017,12,"Education","Some college or associate degree",3.6
+2018-01-01,2018,1,"Education","Some college or associate degree",3.4
+2018-02-01,2018,2,"Education","Some college or associate degree",3.5
+2018-03-01,2018,3,"Education","Some college or associate degree",3.5
+2018-04-01,2018,4,"Education","Some college or associate degree",3.4
+2018-05-01,2018,5,"Education","Some college or associate degree",3.3
+2018-06-01,2018,6,"Education","Some college or associate degree",3.3
+2018-07-01,2018,7,"Education","Some college or associate degree",3.1
+2018-08-01,2018,8,"Education","Some college or associate degree",3.5
+2018-09-01,2018,9,"Education","Some college or associate degree",3.2
+2018-10-01,2018,10,"Education","Some college or associate degree",3.1
+2018-11-01,2018,11,"Education","Some college or associate degree",3.2
+2018-12-01,2018,12,"Education","Some college or associate degree",3.4
+2019-01-01,2019,1,"Education","Some college or associate degree",3.4
+2019-02-01,2019,2,"Education","Some college or associate degree",3.1
+2019-03-01,2019,3,"Education","Some college or associate degree",3.3
+2019-04-01,2019,4,"Education","Some college or associate degree",3.1
+2019-05-01,2019,5,"Education","Some college or associate degree",2.8
+2019-06-01,2019,6,"Education","Some college or associate degree",3
+2019-07-01,2019,7,"Education","Some college or associate degree",3.1
+2019-08-01,2019,8,"Education","Some college or associate degree",3
+2019-09-01,2019,9,"Education","Some college or associate degree",2.9
+2019-10-01,2019,10,"Education","Some college or associate degree",2.9
+2019-11-01,2019,11,"Education","Some college or associate degree",3
+2019-12-01,2019,12,"Education","Some college or associate degree",2.8
+2020-01-01,2020,1,"Education","Some college or associate degree",2.7
+2020-02-01,2020,2,"Education","Some college or associate degree",3
+2020-03-01,2020,3,"Education","Some college or associate degree",3.7
+2020-04-01,2020,4,"Education","Some college or associate degree",15
+2020-05-01,2020,5,"Education","Some college or associate degree",13.2
+2020-06-01,2020,6,"Education","Some college or associate degree",10.9
+2020-07-01,2020,7,"Education","Some college or associate degree",9.9
+2020-08-01,2020,8,"Education","Some college or associate degree",8
+2020-09-01,2020,9,"Education","Some college or associate degree",8.1
+2020-10-01,2020,10,"Education","Some college or associate degree",6.6
+2020-11-01,2020,11,"Education","Some college or associate degree",6.3
+2020-12-01,2020,12,"Education","Some college or associate degree",6.3
+2021-01-01,2021,1,"Education","Some college or associate degree",6.2
+2021-02-01,2021,2,"Education","Some college or associate degree",5.9
+2021-03-01,2021,3,"Education","Some college or associate degree",5.9
+2021-04-01,2021,4,"Education","Some college or associate degree",5.8
+2021-05-01,2021,5,"Education","Some college or associate degree",5.9
+2021-06-01,2021,6,"Education","Some college or associate degree",5.8
+1992-01-01,1992,1,"Sex","Men",7.8
+1992-02-01,1992,2,"Sex","Men",7.9
+1992-03-01,1992,3,"Sex","Men",7.9
+1992-04-01,1992,4,"Sex","Men",7.7
+1992-05-01,1992,5,"Sex","Men",8.1
+1992-06-01,1992,6,"Sex","Men",8.3
+1992-07-01,1992,7,"Sex","Men",8
+1992-08-01,1992,8,"Sex","Men",8
+1992-09-01,1992,9,"Sex","Men",8
+1992-10-01,1992,10,"Sex","Men",7.8
+1992-11-01,1992,11,"Sex","Men",7.8
+1992-12-01,1992,12,"Sex","Men",7.6
+1993-01-01,1993,1,"Sex","Men",7.4
+1993-02-01,1993,2,"Sex","Men",7.4
+1993-03-01,1993,3,"Sex","Men",7.5
+1993-04-01,1993,4,"Sex","Men",7.4
+1993-05-01,1993,5,"Sex","Men",7.3
+1993-06-01,1993,6,"Sex","Men",7.4
+1993-07-01,1993,7,"Sex","Men",7.2
+1993-08-01,1993,8,"Sex","Men",7.1
+1993-09-01,1993,9,"Sex","Men",7
+1993-10-01,1993,10,"Sex","Men",6.9
+1993-11-01,1993,11,"Sex","Men",6.7
+1993-12-01,1993,12,"Sex","Men",6.6
+1994-01-01,1994,1,"Sex","Men",6.8
+1994-02-01,1994,2,"Sex","Men",6.7
+1994-03-01,1994,3,"Sex","Men",6.5
+1994-04-01,1994,4,"Sex","Men",6.4
+1994-05-01,1994,5,"Sex","Men",6.1
+1994-06-01,1994,6,"Sex","Men",6.1
+1994-07-01,1994,7,"Sex","Men",6.3
+1994-08-01,1994,8,"Sex","Men",6.1
+1994-09-01,1994,9,"Sex","Men",5.8
+1994-10-01,1994,10,"Sex","Men",5.8
+1994-11-01,1994,11,"Sex","Men",5.6
+1994-12-01,1994,12,"Sex","Men",5.5
+1995-01-01,1995,1,"Sex","Men",5.6
+1995-02-01,1995,2,"Sex","Men",5.4
+1995-03-01,1995,3,"Sex","Men",5.3
+1995-04-01,1995,4,"Sex","Men",5.6
+1995-05-01,1995,5,"Sex","Men",5.8
+1995-06-01,1995,6,"Sex","Men",5.6
+1995-07-01,1995,7,"Sex","Men",5.6
+1995-08-01,1995,8,"Sex","Men",5.7
+1995-09-01,1995,9,"Sex","Men",5.6
+1995-10-01,1995,10,"Sex","Men",5.4
+1995-11-01,1995,11,"Sex","Men",5.7
+1995-12-01,1995,12,"Sex","Men",5.7
+1996-01-01,1996,1,"Sex","Men",5.6
+1996-02-01,1996,2,"Sex","Men",5.6
+1996-03-01,1996,3,"Sex","Men",5.6
+1996-04-01,1996,4,"Sex","Men",5.6
+1996-05-01,1996,5,"Sex","Men",5.6
+1996-06-01,1996,6,"Sex","Men",5.3
+1996-07-01,1996,7,"Sex","Men",5.5
+1996-08-01,1996,8,"Sex","Men",5
+1996-09-01,1996,9,"Sex","Men",5.2
+1996-10-01,1996,10,"Sex","Men",5.1
+1996-11-01,1996,11,"Sex","Men",5.3
+1996-12-01,1996,12,"Sex","Men",5
+1997-01-01,1997,1,"Sex","Men",5.3
+1997-02-01,1997,2,"Sex","Men",5.1
+1997-03-01,1997,3,"Sex","Men",5.1
+1997-04-01,1997,4,"Sex","Men",5.1
+1997-05-01,1997,5,"Sex","Men",4.6
+1997-06-01,1997,6,"Sex","Men",5
+1997-07-01,1997,7,"Sex","Men",4.8
+1997-08-01,1997,8,"Sex","Men",4.8
+1997-09-01,1997,9,"Sex","Men",4.7
+1997-10-01,1997,10,"Sex","Men",4.7
+1997-11-01,1997,11,"Sex","Men",4.6
+1997-12-01,1997,12,"Sex","Men",4.7
+1998-01-01,1998,1,"Sex","Men",4.5
+1998-02-01,1998,2,"Sex","Men",4.5
+1998-03-01,1998,3,"Sex","Men",4.6
+1998-04-01,1998,4,"Sex","Men",4.1
+1998-05-01,1998,5,"Sex","Men",4.3
+1998-06-01,1998,6,"Sex","Men",4.4
+1998-07-01,1998,7,"Sex","Men",4.6
+1998-08-01,1998,8,"Sex","Men",4.4
+1998-09-01,1998,9,"Sex","Men",4.6
+1998-10-01,1998,10,"Sex","Men",4.4
+1998-11-01,1998,11,"Sex","Men",4.3
+1998-12-01,1998,12,"Sex","Men",4.3
+1999-01-01,1999,1,"Sex","Men",4.2
+1999-02-01,1999,2,"Sex","Men",4.3
+1999-03-01,1999,3,"Sex","Men",3.9
+1999-04-01,1999,4,"Sex","Men",4.1
+1999-05-01,1999,5,"Sex","Men",4.2
+1999-06-01,1999,6,"Sex","Men",4.2
+1999-07-01,1999,7,"Sex","Men",4.2
+1999-08-01,1999,8,"Sex","Men",4.1
+1999-09-01,1999,9,"Sex","Men",4.1
+1999-10-01,1999,10,"Sex","Men",4.1
+1999-11-01,1999,11,"Sex","Men",4
+1999-12-01,1999,12,"Sex","Men",4
+2000-01-01,2000,1,"Sex","Men",3.9
+2000-02-01,2000,2,"Sex","Men",4.1
+2000-03-01,2000,3,"Sex","Men",3.8
+2000-04-01,2000,4,"Sex","Men",3.7
+2000-05-01,2000,5,"Sex","Men",3.9
+2000-06-01,2000,6,"Sex","Men",3.8
+2000-07-01,2000,7,"Sex","Men",3.9
+2000-08-01,2000,8,"Sex","Men",3.9
+2000-09-01,2000,9,"Sex","Men",3.9
+2000-10-01,2000,10,"Sex","Men",3.9
+2000-11-01,2000,11,"Sex","Men",3.9
+2000-12-01,2000,12,"Sex","Men",4
+2001-01-01,2001,1,"Sex","Men",4.2
+2001-02-01,2001,2,"Sex","Men",4.3
+2001-03-01,2001,3,"Sex","Men",4.3
+2001-04-01,2001,4,"Sex","Men",4.5
+2001-05-01,2001,5,"Sex","Men",4.4
+2001-06-01,2001,6,"Sex","Men",4.6
+2001-07-01,2001,7,"Sex","Men",4.6
+2001-08-01,2001,8,"Sex","Men",5
+2001-09-01,2001,9,"Sex","Men",4.9
+2001-10-01,2001,10,"Sex","Men",5.4
+2001-11-01,2001,11,"Sex","Men",5.7
+2001-12-01,2001,12,"Sex","Men",5.8
+2002-01-01,2002,1,"Sex","Men",5.8
+2002-02-01,2002,2,"Sex","Men",5.8
+2002-03-01,2002,3,"Sex","Men",5.9
+2002-04-01,2002,4,"Sex","Men",6
+2002-05-01,2002,5,"Sex","Men",5.8
+2002-06-01,2002,6,"Sex","Men",6
+2002-07-01,2002,7,"Sex","Men",5.9
+2002-08-01,2002,8,"Sex","Men",5.9
+2002-09-01,2002,9,"Sex","Men",5.9
+2002-10-01,2002,10,"Sex","Men",5.8
+2002-11-01,2002,11,"Sex","Men",6.1
+2002-12-01,2002,12,"Sex","Men",6.2
+2003-01-01,2003,1,"Sex","Men",6.2
+2003-02-01,2003,2,"Sex","Men",6.1
+2003-03-01,2003,3,"Sex","Men",6.1
+2003-04-01,2003,4,"Sex","Men",6.4
+2003-05-01,2003,5,"Sex","Men",6.4
+2003-06-01,2003,6,"Sex","Men",6.7
+2003-07-01,2003,7,"Sex","Men",6.6
+2003-08-01,2003,8,"Sex","Men",6.3
+2003-09-01,2003,9,"Sex","Men",6.4
+2003-10-01,2003,10,"Sex","Men",6.2
+2003-11-01,2003,11,"Sex","Men",6.2
+2003-12-01,2003,12,"Sex","Men",5.8
+2004-01-01,2004,1,"Sex","Men",5.7
+2004-02-01,2004,2,"Sex","Men",5.6
+2004-03-01,2004,3,"Sex","Men",5.8
+2004-04-01,2004,4,"Sex","Men",5.7
+2004-05-01,2004,5,"Sex","Men",5.8
+2004-06-01,2004,6,"Sex","Men",5.7
+2004-07-01,2004,7,"Sex","Men",5.5
+2004-08-01,2004,8,"Sex","Men",5.6
+2004-09-01,2004,9,"Sex","Men",5.6
+2004-10-01,2004,10,"Sex","Men",5.6
+2004-11-01,2004,11,"Sex","Men",5.5
+2004-12-01,2004,12,"Sex","Men",5.5
+2005-01-01,2005,1,"Sex","Men",5.4
+2005-02-01,2005,2,"Sex","Men",5.5
+2005-03-01,2005,3,"Sex","Men",5.3
+2005-04-01,2005,4,"Sex","Men",5.1
+2005-05-01,2005,5,"Sex","Men",5
+2005-06-01,2005,6,"Sex","Men",5
+2005-07-01,2005,7,"Sex","Men",4.9
+2005-08-01,2005,8,"Sex","Men",4.9
+2005-09-01,2005,9,"Sex","Men",5
+2005-10-01,2005,10,"Sex","Men",4.8
+2005-11-01,2005,11,"Sex","Men",5
+2005-12-01,2005,12,"Sex","Men",4.8
+2006-01-01,2006,1,"Sex","Men",4.6
+2006-02-01,2006,2,"Sex","Men",4.8
+2006-03-01,2006,3,"Sex","Men",4.7
+2006-04-01,2006,4,"Sex","Men",4.7
+2006-05-01,2006,5,"Sex","Men",4.7
+2006-06-01,2006,6,"Sex","Men",4.6
+2006-07-01,2006,7,"Sex","Men",4.7
+2006-08-01,2006,8,"Sex","Men",4.7
+2006-09-01,2006,9,"Sex","Men",4.4
+2006-10-01,2006,10,"Sex","Men",4.4
+2006-11-01,2006,11,"Sex","Men",4.5
+2006-12-01,2006,12,"Sex","Men",4.5
+2007-01-01,2007,1,"Sex","Men",4.7
+2007-02-01,2007,2,"Sex","Men",4.7
+2007-03-01,2007,3,"Sex","Men",4.5
+2007-04-01,2007,4,"Sex","Men",4.6
+2007-05-01,2007,5,"Sex","Men",4.6
+2007-06-01,2007,6,"Sex","Men",4.7
+2007-07-01,2007,7,"Sex","Men",4.7
+2007-08-01,2007,8,"Sex","Men",4.7
+2007-09-01,2007,9,"Sex","Men",4.8
+2007-10-01,2007,10,"Sex","Men",4.8
+2007-11-01,2007,11,"Sex","Men",4.8
+2007-12-01,2007,12,"Sex","Men",5.1
+2008-01-01,2008,1,"Sex","Men",5.2
+2008-02-01,2008,2,"Sex","Men",5
+2008-03-01,2008,3,"Sex","Men",5.2
+2008-04-01,2008,4,"Sex","Men",5.2
+2008-05-01,2008,5,"Sex","Men",5.6
+2008-06-01,2008,6,"Sex","Men",5.8
+2008-07-01,2008,7,"Sex","Men",6.2
+2008-08-01,2008,8,"Sex","Men",6.3
+2008-09-01,2008,9,"Sex","Men",6.7
+2008-10-01,2008,10,"Sex","Men",7.1
+2008-11-01,2008,11,"Sex","Men",7.4
+2008-12-01,2008,12,"Sex","Men",8
+2009-01-01,2009,1,"Sex","Men",8.6
+2009-02-01,2009,2,"Sex","Men",9.2
+2009-03-01,2009,3,"Sex","Men",9.7
+2009-04-01,2009,4,"Sex","Men",10.1
+2009-05-01,2009,5,"Sex","Men",10.6
+2009-06-01,2009,6,"Sex","Men",10.6
+2009-07-01,2009,7,"Sex","Men",10.5
+2009-08-01,2009,8,"Sex","Men",10.7
+2009-09-01,2009,9,"Sex","Men",10.9
+2009-10-01,2009,10,"Sex","Men",11.1
+2009-11-01,2009,11,"Sex","Men",11
+2009-12-01,2009,12,"Sex","Men",10.9
+2010-01-01,2010,1,"Sex","Men",11
+2010-02-01,2010,2,"Sex","Men",10.9
+2010-03-01,2010,3,"Sex","Men",10.9
+2010-04-01,2010,4,"Sex","Men",10.9
+2010-05-01,2010,5,"Sex","Men",10.4
+2010-06-01,2010,6,"Sex","Men",10.4
+2010-07-01,2010,7,"Sex","Men",10.3
+2010-08-01,2010,8,"Sex","Men",10.3
+2010-09-01,2010,9,"Sex","Men",10.2
+2010-10-01,2010,10,"Sex","Men",10.1
+2010-11-01,2010,11,"Sex","Men",10.5
+2010-12-01,2010,12,"Sex","Men",10
+2011-01-01,2011,1,"Sex","Men",9.7
+2011-02-01,2011,2,"Sex","Men",9.5
+2011-03-01,2011,3,"Sex","Men",9.5
+2011-04-01,2011,4,"Sex","Men",9.6
+2011-05-01,2011,5,"Sex","Men",9.5
+2011-06-01,2011,6,"Sex","Men",9.6
+2011-07-01,2011,7,"Sex","Men",9.5
+2011-08-01,2011,8,"Sex","Men",9.4
+2011-09-01,2011,9,"Sex","Men",9.3
+2011-10-01,2011,10,"Sex","Men",9.2
+2011-11-01,2011,11,"Sex","Men",8.9
+2011-12-01,2011,12,"Sex","Men",8.7
+2012-01-01,2012,1,"Sex","Men",8.4
+2012-02-01,2012,2,"Sex","Men",8.4
+2012-03-01,2012,3,"Sex","Men",8.4
+2012-04-01,2012,4,"Sex","Men",8.3
+2012-05-01,2012,5,"Sex","Men",8.4
+2012-06-01,2012,6,"Sex","Men",8.4
+2012-07-01,2012,7,"Sex","Men",8.3
+2012-08-01,2012,8,"Sex","Men",8.3
+2012-09-01,2012,9,"Sex","Men",8
+2012-10-01,2012,10,"Sex","Men",7.9
+2012-11-01,2012,11,"Sex","Men",7.9
+2012-12-01,2012,12,"Sex","Men",7.9
+2013-01-01,2013,1,"Sex","Men",8.2
+2013-02-01,2013,2,"Sex","Men",7.8
+2013-03-01,2013,3,"Sex","Men",7.6
+2013-04-01,2013,4,"Sex","Men",7.8
+2013-05-01,2013,5,"Sex","Men",7.9
+2013-06-01,2013,6,"Sex","Men",7.7
+2013-07-01,2013,7,"Sex","Men",7.7
+2013-08-01,2013,8,"Sex","Men",7.7
+2013-09-01,2013,9,"Sex","Men",7.7
+2013-10-01,2013,10,"Sex","Men",7.5
+2013-11-01,2013,11,"Sex","Men",7.2
+2013-12-01,2013,12,"Sex","Men",6.8
+2014-01-01,2014,1,"Sex","Men",6.8
+2014-02-01,2014,2,"Sex","Men",6.9
+2014-03-01,2014,3,"Sex","Men",6.7
+2014-04-01,2014,4,"Sex","Men",6.4
+2014-05-01,2014,5,"Sex","Men",6.4
+2014-06-01,2014,6,"Sex","Men",6.3
+2014-07-01,2014,7,"Sex","Men",6.2
+2014-08-01,2014,8,"Sex","Men",6.3
+2014-09-01,2014,9,"Sex","Men",5.9
+2014-10-01,2014,10,"Sex","Men",5.6
+2014-11-01,2014,11,"Sex","Men",5.9
+2014-12-01,2014,12,"Sex","Men",5.7
+2015-01-01,2015,1,"Sex","Men",5.8
+2015-02-01,2015,2,"Sex","Men",5.6
+2015-03-01,2015,3,"Sex","Men",5.6
+2015-04-01,2015,4,"Sex","Men",5.5
+2015-05-01,2015,5,"Sex","Men",5.7
+2015-06-01,2015,6,"Sex","Men",5.3
+2015-07-01,2015,7,"Sex","Men",5.2
+2015-08-01,2015,8,"Sex","Men",5.1
+2015-09-01,2015,9,"Sex","Men",5.1
+2015-10-01,2015,10,"Sex","Men",5.1
+2015-11-01,2015,11,"Sex","Men",5.2
+2015-12-01,2015,12,"Sex","Men",5.1
+2016-01-01,2016,1,"Sex","Men",4.8
+2016-02-01,2016,2,"Sex","Men",4.9
+2016-03-01,2016,3,"Sex","Men",4.9
+2016-04-01,2016,4,"Sex","Men",5.1
+2016-05-01,2016,5,"Sex","Men",4.8
+2016-06-01,2016,6,"Sex","Men",4.9
+2016-07-01,2016,7,"Sex","Men",5
+2016-08-01,2016,8,"Sex","Men",5
+2016-09-01,2016,9,"Sex","Men",5.1
+2016-10-01,2016,10,"Sex","Men",5
+2016-11-01,2016,11,"Sex","Men",4.9
+2016-12-01,2016,12,"Sex","Men",4.8
+2017-01-01,2017,1,"Sex","Men",4.7
+2017-02-01,2017,2,"Sex","Men",4.6
+2017-03-01,2017,3,"Sex","Men",4.5
+2017-04-01,2017,4,"Sex","Men",4.5
+2017-05-01,2017,5,"Sex","Men",4.3
+2017-06-01,2017,6,"Sex","Men",4.3
+2017-07-01,2017,7,"Sex","Men",4.3
+2017-08-01,2017,8,"Sex","Men",4.5
+2017-09-01,2017,9,"Sex","Men",4.3
+2017-10-01,2017,10,"Sex","Men",4.3
+2017-11-01,2017,11,"Sex","Men",4.3
+2017-12-01,2017,12,"Sex","Men",4.1
+2018-01-01,2018,1,"Sex","Men",4.1
+2018-02-01,2018,2,"Sex","Men",4
+2018-03-01,2018,3,"Sex","Men",4
+2018-04-01,2018,4,"Sex","Men",4.2
+2018-05-01,2018,5,"Sex","Men",4
+2018-06-01,2018,6,"Sex","Men",4.1
+2018-07-01,2018,7,"Sex","Men",3.8
+2018-08-01,2018,8,"Sex","Men",3.9
+2018-09-01,2018,9,"Sex","Men",3.8
+2018-10-01,2018,10,"Sex","Men",3.8
+2018-11-01,2018,11,"Sex","Men",3.7
+2018-12-01,2018,12,"Sex","Men",4
+2019-01-01,2019,1,"Sex","Men",4
+2019-02-01,2019,2,"Sex","Men",3.8
+2019-03-01,2019,3,"Sex","Men",3.9
+2019-04-01,2019,4,"Sex","Men",3.9
+2019-05-01,2019,5,"Sex","Men",3.7
+2019-06-01,2019,6,"Sex","Men",3.6
+2019-07-01,2019,7,"Sex","Men",3.7
+2019-08-01,2019,8,"Sex","Men",3.7
+2019-09-01,2019,9,"Sex","Men",3.6
+2019-10-01,2019,10,"Sex","Men",3.7
+2019-11-01,2019,11,"Sex","Men",3.6
+2019-12-01,2019,12,"Sex","Men",3.5
+2020-01-01,2020,1,"Sex","Men",3.5
+2020-02-01,2020,2,"Sex","Men",3.5
+2020-03-01,2020,3,"Sex","Men",4.4
+2020-04-01,2020,4,"Sex","Men",13.6
+2020-05-01,2020,5,"Sex","Men",12.2
+2020-06-01,2020,6,"Sex","Men",10.5
+2020-07-01,2020,7,"Sex","Men",9.8
+2020-08-01,2020,8,"Sex","Men",8.3
+2020-09-01,2020,9,"Sex","Men",7.7
+2020-10-01,2020,10,"Sex","Men",7
+2020-11-01,2020,11,"Sex","Men",6.9
+2020-12-01,2020,12,"Sex","Men",6.7
+2021-01-01,2021,1,"Sex","Men",6.4
+2021-02-01,2021,2,"Sex","Men",6.3
+2021-03-01,2021,3,"Sex","Men",6.2
+2021-04-01,2021,4,"Sex","Men",6.3
+2021-05-01,2021,5,"Sex","Men",6
+2021-06-01,2021,6,"Sex","Men",6
+1992-01-01,1992,1,"Sex","Women",6.7
+1992-02-01,1992,2,"Sex","Women",6.9
+1992-03-01,1992,3,"Sex","Women",6.9
+1992-04-01,1992,4,"Sex","Women",6.9
+1992-05-01,1992,5,"Sex","Women",7.1
+1992-06-01,1992,6,"Sex","Women",7.3
+1992-07-01,1992,7,"Sex","Women",7.3
+1992-08-01,1992,8,"Sex","Women",7.2
+1992-09-01,1992,9,"Sex","Women",7.2
+1992-10-01,1992,10,"Sex","Women",6.8
+1992-11-01,1992,11,"Sex","Women",7
+1992-12-01,1992,12,"Sex","Women",7.2
+1993-01-01,1993,1,"Sex","Women",7
+1993-02-01,1993,2,"Sex","Women",6.9
+1993-03-01,1993,3,"Sex","Women",6.5
+1993-04-01,1993,4,"Sex","Women",6.7
+1993-05-01,1993,5,"Sex","Women",6.8
+1993-06-01,1993,6,"Sex","Women",6.7
+1993-07-01,1993,7,"Sex","Women",6.5
+1993-08-01,1993,8,"Sex","Women",6.4
+1993-09-01,1993,9,"Sex","Women",6.4
+1993-10-01,1993,10,"Sex","Women",6.5
+1993-11-01,1993,11,"Sex","Women",6.5
+1993-12-01,1993,12,"Sex","Women",6.4
+1994-01-01,1994,1,"Sex","Women",6.4
+1994-02-01,1994,2,"Sex","Women",6.4
+1994-03-01,1994,3,"Sex","Women",6.5
+1994-04-01,1994,4,"Sex","Women",6.3
+1994-05-01,1994,5,"Sex","Women",6
+1994-06-01,1994,6,"Sex","Women",6.1
+1994-07-01,1994,7,"Sex","Women",5.9
+1994-08-01,1994,8,"Sex","Women",6
+1994-09-01,1994,9,"Sex","Women",5.9
+1994-10-01,1994,10,"Sex","Women",5.7
+1994-11-01,1994,11,"Sex","Women",5.6
+1994-12-01,1994,12,"Sex","Women",5.5
+1995-01-01,1995,1,"Sex","Women",5.6
+1995-02-01,1995,2,"Sex","Women",5.5
+1995-03-01,1995,3,"Sex","Women",5.5
+1995-04-01,1995,4,"Sex","Women",5.9
+1995-05-01,1995,5,"Sex","Women",5.5
+1995-06-01,1995,6,"Sex","Women",5.7
+1995-07-01,1995,7,"Sex","Women",5.8
+1995-08-01,1995,8,"Sex","Women",5.6
+1995-09-01,1995,9,"Sex","Women",5.7
+1995-10-01,1995,10,"Sex","Women",5.7
+1995-11-01,1995,11,"Sex","Women",5.5
+1995-12-01,1995,12,"Sex","Women",5.5
+1996-01-01,1996,1,"Sex","Women",5.8
+1996-02-01,1996,2,"Sex","Women",5.4
+1996-03-01,1996,3,"Sex","Women",5.3
+1996-04-01,1996,4,"Sex","Women",5.5
+1996-05-01,1996,5,"Sex","Women",5.5
+1996-06-01,1996,6,"Sex","Women",5.3
+1996-07-01,1996,7,"Sex","Women",5.4
+1996-08-01,1996,8,"Sex","Women",5.3
+1996-09-01,1996,9,"Sex","Women",5.2
+1996-10-01,1996,10,"Sex","Women",5.4
+1996-11-01,1996,11,"Sex","Women",5.4
+1996-12-01,1996,12,"Sex","Women",5.7
+1997-01-01,1997,1,"Sex","Women",5.3
+1997-02-01,1997,2,"Sex","Women",5.4
+1997-03-01,1997,3,"Sex","Women",5.2
+1997-04-01,1997,4,"Sex","Women",5
+1997-05-01,1997,5,"Sex","Women",5.2
+1997-06-01,1997,6,"Sex","Women",5
+1997-07-01,1997,7,"Sex","Women",5
+1997-08-01,1997,8,"Sex","Women",4.9
+1997-09-01,1997,9,"Sex","Women",5
+1997-10-01,1997,10,"Sex","Women",4.7
+1997-11-01,1997,11,"Sex","Women",4.7
+1997-12-01,1997,12,"Sex","Women",4.8
+1998-01-01,1998,1,"Sex","Women",4.8
+1998-02-01,1998,2,"Sex","Women",4.8
+1998-03-01,1998,3,"Sex","Women",4.8
+1998-04-01,1998,4,"Sex","Women",4.6
+1998-05-01,1998,5,"Sex","Women",4.5
+1998-06-01,1998,6,"Sex","Women",4.6
+1998-07-01,1998,7,"Sex","Women",4.5
+1998-08-01,1998,8,"Sex","Women",4.6
+1998-09-01,1998,9,"Sex","Women",4.6
+1998-10-01,1998,10,"Sex","Women",4.7
+1998-11-01,1998,11,"Sex","Women",4.6
+1998-12-01,1998,12,"Sex","Women",4.4
+1999-01-01,1999,1,"Sex","Women",4.4
+1999-02-01,1999,2,"Sex","Women",4.5
+1999-03-01,1999,3,"Sex","Women",4.4
+1999-04-01,1999,4,"Sex","Women",4.6
+1999-05-01,1999,5,"Sex","Women",4.2
+1999-06-01,1999,6,"Sex","Women",4.4
+1999-07-01,1999,7,"Sex","Women",4.5
+1999-08-01,1999,8,"Sex","Women",4.3
+1999-09-01,1999,9,"Sex","Women",4.4
+1999-10-01,1999,10,"Sex","Women",4.1
+1999-11-01,1999,11,"Sex","Women",4.2
+1999-12-01,1999,12,"Sex","Women",4.1
+2000-01-01,2000,1,"Sex","Women",4.1
+2000-02-01,2000,2,"Sex","Women",4.1
+2000-03-01,2000,3,"Sex","Women",4.3
+2000-04-01,2000,4,"Sex","Women",4
+2000-05-01,2000,5,"Sex","Women",4.2
+2000-06-01,2000,6,"Sex","Women",4.1
+2000-07-01,2000,7,"Sex","Women",4.2
+2000-08-01,2000,8,"Sex","Women",4.3
+2000-09-01,2000,9,"Sex","Women",4
+2000-10-01,2000,10,"Sex","Women",3.9
+2000-11-01,2000,11,"Sex","Women",4
+2000-12-01,2000,12,"Sex","Women",3.8
+2001-01-01,2001,1,"Sex","Women",4.1
+2001-02-01,2001,2,"Sex","Women",4.2
+2001-03-01,2001,3,"Sex","Women",4.2
+2001-04-01,2001,4,"Sex","Women",4.3
+2001-05-01,2001,5,"Sex","Women",4.2
+2001-06-01,2001,6,"Sex","Women",4.4
+2001-07-01,2001,7,"Sex","Women",4.5
+2001-08-01,2001,8,"Sex","Women",4.8
+2001-09-01,2001,9,"Sex","Women",5
+2001-10-01,2001,10,"Sex","Women",5.2
+2001-11-01,2001,11,"Sex","Women",5.4
+2001-12-01,2001,12,"Sex","Women",5.7
+2002-01-01,2002,1,"Sex","Women",5.5
+2002-02-01,2002,2,"Sex","Women",5.5
+2002-03-01,2002,3,"Sex","Women",5.6
+2002-04-01,2002,4,"Sex","Women",5.9
+2002-05-01,2002,5,"Sex","Women",5.7
+2002-06-01,2002,6,"Sex","Women",5.6
+2002-07-01,2002,7,"Sex","Women",5.7
+2002-08-01,2002,8,"Sex","Women",5.5
+2002-09-01,2002,9,"Sex","Women",5.5
+2002-10-01,2002,10,"Sex","Women",5.6
+2002-11-01,2002,11,"Sex","Women",5.6
+2002-12-01,2002,12,"Sex","Women",5.7
+2003-01-01,2003,1,"Sex","Women",5.4
+2003-02-01,2003,2,"Sex","Women",5.6
+2003-03-01,2003,3,"Sex","Women",5.7
+2003-04-01,2003,4,"Sex","Women",5.7
+2003-05-01,2003,5,"Sex","Women",5.7
+2003-06-01,2003,6,"Sex","Women",5.9
+2003-07-01,2003,7,"Sex","Women",5.7
+2003-08-01,2003,8,"Sex","Women",5.8
+2003-09-01,2003,9,"Sex","Women",5.8
+2003-10-01,2003,10,"Sex","Women",5.7
+2003-11-01,2003,11,"Sex","Women",5.4
+2003-12-01,2003,12,"Sex","Women",5.6
+2004-01-01,2004,1,"Sex","Women",5.7
+2004-02-01,2004,2,"Sex","Women",5.5
+2004-03-01,2004,3,"Sex","Women",5.8
+2004-04-01,2004,4,"Sex","Women",5.4
+2004-05-01,2004,5,"Sex","Women",5.4
+2004-06-01,2004,6,"Sex","Women",5.6
+2004-07-01,2004,7,"Sex","Women",5.5
+2004-08-01,2004,8,"Sex","Women",5.2
+2004-09-01,2004,9,"Sex","Women",5.2
+2004-10-01,2004,10,"Sex","Women",5.3
+2004-11-01,2004,11,"Sex","Women",5.2
+2004-12-01,2004,12,"Sex","Women",5.1
+2005-01-01,2005,1,"Sex","Women",5.1
+2005-02-01,2005,2,"Sex","Women",5.3
+2005-03-01,2005,3,"Sex","Women",5.1
+2005-04-01,2005,4,"Sex","Women",5.2
+2005-05-01,2005,5,"Sex","Women",5.2
+2005-06-01,2005,6,"Sex","Women",5.1
+2005-07-01,2005,7,"Sex","Women",5.1
+2005-08-01,2005,8,"Sex","Women",4.9
+2005-09-01,2005,9,"Sex","Women",5.1
+2005-10-01,2005,10,"Sex","Women",5.1
+2005-11-01,2005,11,"Sex","Women",5.1
+2005-12-01,2005,12,"Sex","Women",4.9
+2006-01-01,2006,1,"Sex","Women",4.8
+2006-02-01,2006,2,"Sex","Women",4.8
+2006-03-01,2006,3,"Sex","Women",4.7
+2006-04-01,2006,4,"Sex","Women",4.7
+2006-05-01,2006,5,"Sex","Women",4.5
+2006-06-01,2006,6,"Sex","Women",4.6
+2006-07-01,2006,7,"Sex","Women",4.7
+2006-08-01,2006,8,"Sex","Women",4.6
+2006-09-01,2006,9,"Sex","Women",4.7
+2006-10-01,2006,10,"Sex","Women",4.4
+2006-11-01,2006,11,"Sex","Women",4.5
+2006-12-01,2006,12,"Sex","Women",4.4
+2007-01-01,2007,1,"Sex","Women",4.5
+2007-02-01,2007,2,"Sex","Women",4.3
+2007-03-01,2007,3,"Sex","Women",4.3
+2007-04-01,2007,4,"Sex","Women",4.4
+2007-05-01,2007,5,"Sex","Women",4.3
+2007-06-01,2007,6,"Sex","Women",4.4
+2007-07-01,2007,7,"Sex","Women",4.6
+2007-08-01,2007,8,"Sex","Women",4.6
+2007-09-01,2007,9,"Sex","Women",4.5
+2007-10-01,2007,10,"Sex","Women",4.6
+2007-11-01,2007,11,"Sex","Women",4.6
+2007-12-01,2007,12,"Sex","Women",4.9
+2008-01-01,2008,1,"Sex","Women",4.8
+2008-02-01,2008,2,"Sex","Women",4.7
+2008-03-01,2008,3,"Sex","Women",5
+2008-04-01,2008,4,"Sex","Women",4.8
+2008-05-01,2008,5,"Sex","Women",5.2
+2008-06-01,2008,6,"Sex","Women",5.3
+2008-07-01,2008,7,"Sex","Women",5.3
+2008-08-01,2008,8,"Sex","Women",5.9
+2008-09-01,2008,9,"Sex","Women",5.5
+2008-10-01,2008,10,"Sex","Women",5.9
+2008-11-01,2008,11,"Sex","Women",6.2
+2008-12-01,2008,12,"Sex","Women",6.5
+2009-01-01,2009,1,"Sex","Women",7
+2009-02-01,2009,2,"Sex","Women",7.3
+2009-03-01,2009,3,"Sex","Women",7.6
+2009-04-01,2009,4,"Sex","Women",7.6
+2009-05-01,2009,5,"Sex","Women",8
+2009-06-01,2009,6,"Sex","Women",8.3
+2009-07-01,2009,7,"Sex","Women",8.3
+2009-08-01,2009,8,"Sex","Women",8.3
+2009-09-01,2009,9,"Sex","Women",8.5
+2009-10-01,2009,10,"Sex","Women",8.7
+2009-11-01,2009,11,"Sex","Women",8.6
+2009-12-01,2009,12,"Sex","Women",8.7
+2010-01-01,2010,1,"Sex","Women",8.4
+2010-02-01,2010,2,"Sex","Women",8.6
+2010-03-01,2010,3,"Sex","Women",8.7
+2010-04-01,2010,4,"Sex","Women",8.8
+2010-05-01,2010,5,"Sex","Women",8.8
+2010-06-01,2010,6,"Sex","Women",8.3
+2010-07-01,2010,7,"Sex","Women",8.5
+2010-08-01,2010,8,"Sex","Women",8.6
+2010-09-01,2010,9,"Sex","Women",8.6
+2010-10-01,2010,10,"Sex","Women",8.7
+2010-11-01,2010,11,"Sex","Women",9
+2010-12-01,2010,12,"Sex","Women",8.5
+2011-01-01,2011,1,"Sex","Women",8.5
+2011-02-01,2011,2,"Sex","Women",8.5
+2011-03-01,2011,3,"Sex","Women",8.4
+2011-04-01,2011,4,"Sex","Women",8.5
+2011-05-01,2011,5,"Sex","Women",8.5
+2011-06-01,2011,6,"Sex","Women",8.5
+2011-07-01,2011,7,"Sex","Women",8.4
+2011-08-01,2011,8,"Sex","Women",8.5
+2011-09-01,2011,9,"Sex","Women",8.7
+2011-10-01,2011,10,"Sex","Women",8.4
+2011-11-01,2011,11,"Sex","Women",8.3
+2011-12-01,2011,12,"Sex","Women",8.3
+2012-01-01,2012,1,"Sex","Women",8.2
+2012-02-01,2012,2,"Sex","Women",8.1
+2012-03-01,2012,3,"Sex","Women",8
+2012-04-01,2012,4,"Sex","Women",8
+2012-05-01,2012,5,"Sex","Women",7.9
+2012-06-01,2012,6,"Sex","Women",7.9
+2012-07-01,2012,7,"Sex","Women",8
+2012-08-01,2012,8,"Sex","Women",7.8
+2012-09-01,2012,9,"Sex","Women",7.6
+2012-10-01,2012,10,"Sex","Women",7.6
+2012-11-01,2012,11,"Sex","Women",7.6
+2012-12-01,2012,12,"Sex","Women",7.9
+2013-01-01,2013,1,"Sex","Women",7.8
+2013-02-01,2013,2,"Sex","Women",7.6
+2013-03-01,2013,3,"Sex","Women",7.5
+2013-04-01,2013,4,"Sex","Women",7.3
+2013-05-01,2013,5,"Sex","Women",7.1
+2013-06-01,2013,6,"Sex","Women",7.3
+2013-07-01,2013,7,"Sex","Women",6.8
+2013-08-01,2013,8,"Sex","Women",6.7
+2013-09-01,2013,9,"Sex","Women",6.7
+2013-10-01,2013,10,"Sex","Women",6.8
+2013-11-01,2013,11,"Sex","Women",6.7
+2013-12-01,2013,12,"Sex","Women",6.6
+2014-01-01,2014,1,"Sex","Women",6.3
+2014-02-01,2014,2,"Sex","Women",6.4
+2014-03-01,2014,3,"Sex","Women",6.6
+2014-04-01,2014,4,"Sex","Women",6.1
+2014-05-01,2014,5,"Sex","Women",6.2
+2014-06-01,2014,6,"Sex","Women",5.8
+2014-07-01,2014,7,"Sex","Women",6.1
+2014-08-01,2014,8,"Sex","Women",6
+2014-09-01,2014,9,"Sex","Women",6
+2014-10-01,2014,10,"Sex","Women",5.9
+2014-11-01,2014,11,"Sex","Women",5.8
+2014-12-01,2014,12,"Sex","Women",5.4
+2015-01-01,2015,1,"Sex","Women",5.5
+2015-02-01,2015,2,"Sex","Women",5.3
+2015-03-01,2015,3,"Sex","Women",5.3
+2015-04-01,2015,4,"Sex","Women",5.4
+2015-05-01,2015,5,"Sex","Women",5.5
+2015-06-01,2015,6,"Sex","Women",5.1
+2015-07-01,2015,7,"Sex","Women",5.2
+2015-08-01,2015,8,"Sex","Women",5
+2015-09-01,2015,9,"Sex","Women",5
+2015-10-01,2015,10,"Sex","Women",5
+2015-11-01,2015,11,"Sex","Women",5
+2015-12-01,2015,12,"Sex","Women",4.9
+2016-01-01,2016,1,"Sex","Women",4.9
+2016-02-01,2016,2,"Sex","Women",4.8
+2016-03-01,2016,3,"Sex","Women",5.1
+2016-04-01,2016,4,"Sex","Women",5
+2016-05-01,2016,5,"Sex","Women",4.8
+2016-06-01,2016,6,"Sex","Women",4.8
+2016-07-01,2016,7,"Sex","Women",4.5
+2016-08-01,2016,8,"Sex","Women",4.8
+2016-09-01,2016,9,"Sex","Women",4.8
+2016-10-01,2016,10,"Sex","Women",4.7
+2016-11-01,2016,11,"Sex","Women",4.6
+2016-12-01,2016,12,"Sex","Women",4.6
+2017-01-01,2017,1,"Sex","Women",4.7
+2017-02-01,2017,2,"Sex","Women",4.6
+2017-03-01,2017,3,"Sex","Women",4.3
+2017-04-01,2017,4,"Sex","Women",4.5
+2017-05-01,2017,5,"Sex","Women",4.5
+2017-06-01,2017,6,"Sex","Women",4.3
+2017-07-01,2017,7,"Sex","Women",4.1
+2017-08-01,2017,8,"Sex","Women",4.3
+2017-09-01,2017,9,"Sex","Women",4.2
+2017-10-01,2017,10,"Sex","Women",4
+2017-11-01,2017,11,"Sex","Women",4.1
+2017-12-01,2017,12,"Sex","Women",4.1
+2018-01-01,2018,1,"Sex","Women",4
+2018-02-01,2018,2,"Sex","Women",4.1
+2018-03-01,2018,3,"Sex","Women",4
+2018-04-01,2018,4,"Sex","Women",3.9
+2018-05-01,2018,5,"Sex","Women",3.7
+2018-06-01,2018,6,"Sex","Women",3.9
+2018-07-01,2018,7,"Sex","Women",3.8
+2018-08-01,2018,8,"Sex","Women",3.8
+2018-09-01,2018,9,"Sex","Women",3.6
+2018-10-01,2018,10,"Sex","Women",3.7
+2018-11-01,2018,11,"Sex","Women",3.8
+2018-12-01,2018,12,"Sex","Women",3.8
+2019-01-01,2019,1,"Sex","Women",3.9
+2019-02-01,2019,2,"Sex","Women",3.8
+2019-03-01,2019,3,"Sex","Women",3.7
+2019-04-01,2019,4,"Sex","Women",3.5
+2019-05-01,2019,5,"Sex","Women",3.6
+2019-06-01,2019,6,"Sex","Women",3.6
+2019-07-01,2019,7,"Sex","Women",3.6
+2019-08-01,2019,8,"Sex","Women",3.6
+2019-09-01,2019,9,"Sex","Women",3.3
+2019-10-01,2019,10,"Sex","Women",3.5
+2019-11-01,2019,11,"Sex","Women",3.6
+2019-12-01,2019,12,"Sex","Women",3.6
+2020-01-01,2020,1,"Sex","Women",3.5
+2020-02-01,2020,2,"Sex","Women",3.4
+2020-03-01,2020,3,"Sex","Women",4.4
+2020-04-01,2020,4,"Sex","Women",16.1
+2020-05-01,2020,5,"Sex","Women",14.5
+2020-06-01,2020,6,"Sex","Women",11.7
+2020-07-01,2020,7,"Sex","Women",10.6
+2020-08-01,2020,8,"Sex","Women",8.6
+2020-09-01,2020,9,"Sex","Women",8
+2020-10-01,2020,10,"Sex","Women",6.8
+2020-11-01,2020,11,"Sex","Women",6.4
+2020-12-01,2020,12,"Sex","Women",6.7
+2021-01-01,2021,1,"Sex","Women",6.3
+2021-02-01,2021,2,"Sex","Women",6.1
+2021-03-01,2021,3,"Sex","Women",5.9
+2021-04-01,2021,4,"Sex","Women",5.8
+2021-05-01,2021,5,"Sex","Women",5.5
+2021-06-01,2021,6,"Sex","Women",5.7

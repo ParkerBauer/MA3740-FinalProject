@@ -1,0 +1,1841 @@
+"Date","Year","Month","Supersector","HourlyEarnings"
+2006-03-01,2006,3,"Construction",21.85
+2006-04-01,2006,4,"Construction",22.05
+2006-05-01,2006,5,"Construction",22.03
+2006-06-01,2006,6,"Construction",22.21
+2006-07-01,2006,7,"Construction",22.29
+2006-08-01,2006,8,"Construction",22.25
+2006-09-01,2006,9,"Construction",22.41
+2006-10-01,2006,10,"Construction",22.53
+2006-11-01,2006,11,"Construction",22.5
+2006-12-01,2006,12,"Construction",22.51
+2007-01-01,2007,1,"Construction",22.59
+2007-02-01,2007,2,"Construction",22.66
+2007-03-01,2007,3,"Construction",22.72
+2007-04-01,2007,4,"Construction",22.83
+2007-05-01,2007,5,"Construction",22.98
+2007-06-01,2007,6,"Construction",23.02
+2007-07-01,2007,7,"Construction",23.1
+2007-08-01,2007,8,"Construction",23.13
+2007-09-01,2007,9,"Construction",23.21
+2007-10-01,2007,10,"Construction",23.18
+2007-11-01,2007,11,"Construction",23.32
+2007-12-01,2007,12,"Construction",23.43
+2008-01-01,2008,1,"Construction",23.42
+2008-02-01,2008,2,"Construction",23.51
+2008-03-01,2008,3,"Construction",23.58
+2008-04-01,2008,4,"Construction",23.63
+2008-05-01,2008,5,"Construction",23.82
+2008-06-01,2008,6,"Construction",23.89
+2008-07-01,2008,7,"Construction",23.98
+2008-08-01,2008,8,"Construction",24.21
+2008-09-01,2008,9,"Construction",24.23
+2008-10-01,2008,10,"Construction",24.25
+2008-11-01,2008,11,"Construction",24.41
+2008-12-01,2008,12,"Construction",24.56
+2009-01-01,2009,1,"Construction",24.56
+2009-02-01,2009,2,"Construction",24.6
+2009-03-01,2009,3,"Construction",24.76
+2009-04-01,2009,4,"Construction",24.8
+2009-05-01,2009,5,"Construction",24.77
+2009-06-01,2009,6,"Construction",24.85
+2009-07-01,2009,7,"Construction",24.85
+2009-08-01,2009,8,"Construction",24.89
+2009-09-01,2009,9,"Construction",24.88
+2009-10-01,2009,10,"Construction",25.01
+2009-11-01,2009,11,"Construction",25.03
+2009-12-01,2009,12,"Construction",24.99
+2010-01-01,2010,1,"Construction",25.12
+2010-02-01,2010,2,"Construction",25.25
+2010-03-01,2010,3,"Construction",25.17
+2010-04-01,2010,4,"Construction",25.1
+2010-05-01,2010,5,"Construction",25.15
+2010-06-01,2010,6,"Construction",25.12
+2010-07-01,2010,7,"Construction",25.17
+2010-08-01,2010,8,"Construction",25.17
+2010-09-01,2010,9,"Construction",25.19
+2010-10-01,2010,10,"Construction",25.31
+2010-11-01,2010,11,"Construction",25.31
+2010-12-01,2010,12,"Construction",25.35
+2011-01-01,2011,1,"Construction",25.46
+2011-02-01,2011,2,"Construction",25.44
+2011-03-01,2011,3,"Construction",25.34
+2011-04-01,2011,4,"Construction",25.38
+2011-05-01,2011,5,"Construction",25.35
+2011-06-01,2011,6,"Construction",25.35
+2011-07-01,2011,7,"Construction",25.36
+2011-08-01,2011,8,"Construction",25.46
+2011-09-01,2011,9,"Construction",25.49
+2011-10-01,2011,10,"Construction",25.49
+2011-11-01,2011,11,"Construction",25.44
+2011-12-01,2011,12,"Construction",25.49
+2012-01-01,2012,1,"Construction",25.5
+2012-02-01,2012,2,"Construction",25.55
+2012-03-01,2012,3,"Construction",25.66
+2012-04-01,2012,4,"Construction",25.65
+2012-05-01,2012,5,"Construction",25.69
+2012-06-01,2012,6,"Construction",25.71
+2012-07-01,2012,7,"Construction",25.75
+2012-08-01,2012,8,"Construction",25.77
+2012-09-01,2012,9,"Construction",25.86
+2012-10-01,2012,10,"Construction",25.84
+2012-11-01,2012,11,"Construction",25.95
+2012-12-01,2012,12,"Construction",25.95
+2013-01-01,2013,1,"Construction",25.96
+2013-02-01,2013,2,"Construction",26.03
+2013-03-01,2013,3,"Construction",25.98
+2013-04-01,2013,4,"Construction",26.03
+2013-05-01,2013,5,"Construction",26.04
+2013-06-01,2013,6,"Construction",26.09
+2013-07-01,2013,7,"Construction",26.17
+2013-08-01,2013,8,"Construction",26.19
+2013-09-01,2013,9,"Construction",26.17
+2013-10-01,2013,10,"Construction",26.18
+2013-11-01,2013,11,"Construction",26.25
+2013-12-01,2013,12,"Construction",26.38
+2014-01-01,2014,1,"Construction",26.41
+2014-02-01,2014,2,"Construction",26.76
+2014-03-01,2014,3,"Construction",26.48
+2014-04-01,2014,4,"Construction",26.56
+2014-05-01,2014,5,"Construction",26.61
+2014-06-01,2014,6,"Construction",26.67
+2014-07-01,2014,7,"Construction",26.66
+2014-08-01,2014,8,"Construction",26.73
+2014-09-01,2014,9,"Construction",26.81
+2014-10-01,2014,10,"Construction",26.86
+2014-11-01,2014,11,"Construction",26.92
+2014-12-01,2014,12,"Construction",26.87
+2015-01-01,2015,1,"Construction",27.07
+2015-02-01,2015,2,"Construction",27.12
+2015-03-01,2015,3,"Construction",27.24
+2015-04-01,2015,4,"Construction",27.28
+2015-05-01,2015,5,"Construction",27.32
+2015-06-01,2015,6,"Construction",27.34
+2015-07-01,2015,7,"Construction",27.36
+2015-08-01,2015,8,"Construction",27.44
+2015-09-01,2015,9,"Construction",27.35
+2015-10-01,2015,10,"Construction",27.52
+2015-11-01,2015,11,"Construction",27.67
+2015-12-01,2015,12,"Construction",27.62
+2016-01-01,2016,1,"Construction",27.66
+2016-02-01,2016,2,"Construction",27.75
+2016-03-01,2016,3,"Construction",27.87
+2016-04-01,2016,4,"Construction",27.97
+2016-05-01,2016,5,"Construction",28.08
+2016-06-01,2016,6,"Construction",28.12
+2016-07-01,2016,7,"Construction",28.2
+2016-08-01,2016,8,"Construction",28.2
+2016-09-01,2016,9,"Construction",28.21
+2016-10-01,2016,10,"Construction",28.42
+2016-11-01,2016,11,"Construction",28.35
+2016-12-01,2016,12,"Construction",28.43
+2017-01-01,2017,1,"Construction",28.53
+2017-02-01,2017,2,"Construction",28.52
+2017-03-01,2017,3,"Construction",28.61
+2017-04-01,2017,4,"Construction",28.61
+2017-05-01,2017,5,"Construction",28.73
+2017-06-01,2017,6,"Construction",28.89
+2017-07-01,2017,7,"Construction",28.95
+2017-08-01,2017,8,"Construction",29
+2017-09-01,2017,9,"Construction",29.16
+2017-10-01,2017,10,"Construction",29.12
+2017-11-01,2017,11,"Construction",29.22
+2017-12-01,2017,12,"Construction",29.3
+2018-01-01,2018,1,"Construction",29.39
+2018-02-01,2018,2,"Construction",29.54
+2018-03-01,2018,3,"Construction",29.49
+2018-04-01,2018,4,"Construction",29.66
+2018-05-01,2018,5,"Construction",29.71
+2018-06-01,2018,6,"Construction",29.78
+2018-07-01,2018,7,"Construction",29.95
+2018-08-01,2018,8,"Construction",30.02
+2018-09-01,2018,9,"Construction",30.19
+2018-10-01,2018,10,"Construction",30.25
+2018-11-01,2018,11,"Construction",30.28
+2018-12-01,2018,12,"Construction",30.46
+2019-01-01,2019,1,"Construction",30.33
+2019-02-01,2019,2,"Construction",30.43
+2019-03-01,2019,3,"Construction",30.5
+2019-04-01,2019,4,"Construction",30.63
+2019-05-01,2019,5,"Construction",30.7
+2019-06-01,2019,6,"Construction",30.74
+2019-07-01,2019,7,"Construction",30.76
+2019-08-01,2019,8,"Construction",30.88
+2019-09-01,2019,9,"Construction",30.89
+2019-10-01,2019,10,"Construction",31
+2019-11-01,2019,11,"Construction",31.12
+2019-12-01,2019,12,"Construction",31.16
+2020-01-01,2020,1,"Construction",31.23
+2020-02-01,2020,2,"Construction",31.36
+2020-03-01,2020,3,"Construction",31.37
+2020-04-01,2020,4,"Construction",31.38
+2020-05-01,2020,5,"Construction",31.5
+2020-06-01,2020,6,"Construction",31.63
+2020-07-01,2020,7,"Construction",31.74
+2020-08-01,2020,8,"Construction",31.82
+2020-09-01,2020,9,"Construction",31.82
+2020-10-01,2020,10,"Construction",31.87
+2020-11-01,2020,11,"Construction",31.97
+2020-12-01,2020,12,"Construction",32.09
+2021-01-01,2021,1,"Construction",32.17
+2021-02-01,2021,2,"Construction",32.28
+2021-03-01,2021,3,"Construction",32.28
+2021-04-01,2021,4,"Construction",32.59
+2021-05-01,2021,5,"Construction",32.75
+2021-06-01,2021,6,"Construction",32.86
+2006-03-01,2006,3,"Education and health services",20.02
+2006-04-01,2006,4,"Education and health services",20.09
+2006-05-01,2006,5,"Education and health services",20.13
+2006-06-01,2006,6,"Education and health services",20.19
+2006-07-01,2006,7,"Education and health services",20.25
+2006-08-01,2006,8,"Education and health services",20.3
+2006-09-01,2006,9,"Education and health services",20.32
+2006-10-01,2006,10,"Education and health services",20.34
+2006-11-01,2006,11,"Education and health services",20.37
+2006-12-01,2006,12,"Education and health services",20.39
+2007-01-01,2007,1,"Education and health services",20.46
+2007-02-01,2007,2,"Education and health services",20.55
+2007-03-01,2007,3,"Education and health services",20.61
+2007-04-01,2007,4,"Education and health services",20.64
+2007-05-01,2007,5,"Education and health services",20.67
+2007-06-01,2007,6,"Education and health services",20.78
+2007-07-01,2007,7,"Education and health services",20.83
+2007-08-01,2007,8,"Education and health services",20.86
+2007-09-01,2007,9,"Education and health services",20.96
+2007-10-01,2007,10,"Education and health services",20.96
+2007-11-01,2007,11,"Education and health services",21.04
+2007-12-01,2007,12,"Education and health services",21.1
+2008-01-01,2008,1,"Education and health services",21.17
+2008-02-01,2008,2,"Education and health services",21.21
+2008-03-01,2008,3,"Education and health services",21.37
+2008-04-01,2008,4,"Education and health services",21.32
+2008-05-01,2008,5,"Education and health services",21.42
+2008-06-01,2008,6,"Education and health services",21.45
+2008-07-01,2008,7,"Education and health services",21.5
+2008-08-01,2008,8,"Education and health services",21.59
+2008-09-01,2008,9,"Education and health services",21.66
+2008-10-01,2008,10,"Education and health services",21.64
+2008-11-01,2008,11,"Education and health services",21.78
+2008-12-01,2008,12,"Education and health services",21.84
+2009-01-01,2009,1,"Education and health services",21.87
+2009-02-01,2009,2,"Education and health services",21.89
+2009-03-01,2009,3,"Education and health services",21.97
+2009-04-01,2009,4,"Education and health services",22.02
+2009-05-01,2009,5,"Education and health services",22.04
+2009-06-01,2009,6,"Education and health services",22.12
+2009-07-01,2009,7,"Education and health services",22.15
+2009-08-01,2009,8,"Education and health services",22.19
+2009-09-01,2009,9,"Education and health services",22.19
+2009-10-01,2009,10,"Education and health services",22.32
+2009-11-01,2009,11,"Education and health services",22.37
+2009-12-01,2009,12,"Education and health services",22.36
+2010-01-01,2010,1,"Education and health services",22.42
+2010-02-01,2010,2,"Education and health services",22.49
+2010-03-01,2010,3,"Education and health services",22.51
+2010-04-01,2010,4,"Education and health services",22.65
+2010-05-01,2010,5,"Education and health services",22.71
+2010-06-01,2010,6,"Education and health services",22.72
+2010-07-01,2010,7,"Education and health services",22.81
+2010-08-01,2010,8,"Education and health services",22.89
+2010-09-01,2010,9,"Education and health services",22.9
+2010-10-01,2010,10,"Education and health services",23
+2010-11-01,2010,11,"Education and health services",23.03
+2010-12-01,2010,12,"Education and health services",23.14
+2011-01-01,2011,1,"Education and health services",23.15
+2011-02-01,2011,2,"Education and health services",23.23
+2011-03-01,2011,3,"Education and health services",23.22
+2011-04-01,2011,4,"Education and health services",23.27
+2011-05-01,2011,5,"Education and health services",23.41
+2011-06-01,2011,6,"Education and health services",23.39
+2011-07-01,2011,7,"Education and health services",23.54
+2011-08-01,2011,8,"Education and health services",23.5
+2011-09-01,2011,9,"Education and health services",23.57
+2011-10-01,2011,10,"Education and health services",23.66
+2011-11-01,2011,11,"Education and health services",23.61
+2011-12-01,2011,12,"Education and health services",23.68
+2012-01-01,2012,1,"Education and health services",23.82
+2012-02-01,2012,2,"Education and health services",23.8
+2012-03-01,2012,3,"Education and health services",23.96
+2012-04-01,2012,4,"Education and health services",23.94
+2012-05-01,2012,5,"Education and health services",23.87
+2012-06-01,2012,6,"Education and health services",24
+2012-07-01,2012,7,"Education and health services",24.01
+2012-08-01,2012,8,"Education and health services",24
+2012-09-01,2012,9,"Education and health services",24.11
+2012-10-01,2012,10,"Education and health services",24.07
+2012-11-01,2012,11,"Education and health services",24.18
+2012-12-01,2012,12,"Education and health services",24.26
+2013-01-01,2013,1,"Education and health services",24.24
+2013-02-01,2013,2,"Education and health services",24.26
+2013-03-01,2013,3,"Education and health services",24.3
+2013-04-01,2013,4,"Education and health services",24.34
+2013-05-01,2013,5,"Education and health services",24.35
+2013-06-01,2013,6,"Education and health services",24.44
+2013-07-01,2013,7,"Education and health services",24.46
+2013-08-01,2013,8,"Education and health services",24.5
+2013-09-01,2013,9,"Education and health services",24.51
+2013-10-01,2013,10,"Education and health services",24.53
+2013-11-01,2013,11,"Education and health services",24.57
+2013-12-01,2013,12,"Education and health services",24.54
+2014-01-01,2014,1,"Education and health services",24.58
+2014-02-01,2014,2,"Education and health services",24.6
+2014-03-01,2014,3,"Education and health services",24.59
+2014-04-01,2014,4,"Education and health services",24.6
+2014-05-01,2014,5,"Education and health services",24.65
+2014-06-01,2014,6,"Education and health services",24.67
+2014-07-01,2014,7,"Education and health services",24.72
+2014-08-01,2014,8,"Education and health services",24.79
+2014-09-01,2014,9,"Education and health services",24.8
+2014-10-01,2014,10,"Education and health services",24.83
+2014-11-01,2014,11,"Education and health services",24.89
+2014-12-01,2014,12,"Education and health services",24.93
+2015-01-01,2015,1,"Education and health services",24.99
+2015-02-01,2015,2,"Education and health services",25.02
+2015-03-01,2015,3,"Education and health services",25.12
+2015-04-01,2015,4,"Education and health services",25.11
+2015-05-01,2015,5,"Education and health services",25.22
+2015-06-01,2015,6,"Education and health services",25.24
+2015-07-01,2015,7,"Education and health services",25.21
+2015-08-01,2015,8,"Education and health services",25.29
+2015-09-01,2015,9,"Education and health services",25.33
+2015-10-01,2015,10,"Education and health services",25.41
+2015-11-01,2015,11,"Education and health services",25.44
+2015-12-01,2015,12,"Education and health services",25.49
+2016-01-01,2016,1,"Education and health services",25.55
+2016-02-01,2016,2,"Education and health services",25.58
+2016-03-01,2016,3,"Education and health services",25.6
+2016-04-01,2016,4,"Education and health services",25.68
+2016-05-01,2016,5,"Education and health services",25.64
+2016-06-01,2016,6,"Education and health services",25.69
+2016-07-01,2016,7,"Education and health services",25.72
+2016-08-01,2016,8,"Education and health services",25.71
+2016-09-01,2016,9,"Education and health services",25.82
+2016-10-01,2016,10,"Education and health services",25.89
+2016-11-01,2016,11,"Education and health services",25.93
+2016-12-01,2016,12,"Education and health services",25.98
+2017-01-01,2017,1,"Education and health services",25.99
+2017-02-01,2017,2,"Education and health services",26.09
+2017-03-01,2017,3,"Education and health services",26.09
+2017-04-01,2017,4,"Education and health services",26.2
+2017-05-01,2017,5,"Education and health services",26.27
+2017-06-01,2017,6,"Education and health services",26.27
+2017-07-01,2017,7,"Education and health services",26.38
+2017-08-01,2017,8,"Education and health services",26.42
+2017-09-01,2017,9,"Education and health services",26.51
+2017-10-01,2017,10,"Education and health services",26.43
+2017-11-01,2017,11,"Education and health services",26.54
+2017-12-01,2017,12,"Education and health services",26.62
+2018-01-01,2018,1,"Education and health services",26.67
+2018-02-01,2018,2,"Education and health services",26.69
+2018-03-01,2018,3,"Education and health services",26.82
+2018-04-01,2018,4,"Education and health services",26.85
+2018-05-01,2018,5,"Education and health services",26.96
+2018-06-01,2018,6,"Education and health services",27.02
+2018-07-01,2018,7,"Education and health services",27.05
+2018-08-01,2018,8,"Education and health services",27.13
+2018-09-01,2018,9,"Education and health services",27.13
+2018-10-01,2018,10,"Education and health services",27.18
+2018-11-01,2018,11,"Education and health services",27.22
+2018-12-01,2018,12,"Education and health services",27.28
+2019-01-01,2019,1,"Education and health services",27.43
+2019-02-01,2019,2,"Education and health services",27.46
+2019-03-01,2019,3,"Education and health services",27.53
+2019-04-01,2019,4,"Education and health services",27.49
+2019-05-01,2019,5,"Education and health services",27.43
+2019-06-01,2019,6,"Education and health services",27.54
+2019-07-01,2019,7,"Education and health services",27.64
+2019-08-01,2019,8,"Education and health services",27.71
+2019-09-01,2019,9,"Education and health services",27.7
+2019-10-01,2019,10,"Education and health services",27.83
+2019-11-01,2019,11,"Education and health services",27.87
+2019-12-01,2019,12,"Education and health services",27.84
+2020-01-01,2020,1,"Education and health services",27.86
+2020-02-01,2020,2,"Education and health services",27.9
+2020-03-01,2020,3,"Education and health services",28.05
+2020-04-01,2020,4,"Education and health services",28.41
+2020-05-01,2020,5,"Education and health services",28.52
+2020-06-01,2020,6,"Education and health services",28.51
+2020-07-01,2020,7,"Education and health services",28.55
+2020-08-01,2020,8,"Education and health services",28.64
+2020-09-01,2020,9,"Education and health services",28.7
+2020-10-01,2020,10,"Education and health services",28.72
+2020-11-01,2020,11,"Education and health services",28.86
+2020-12-01,2020,12,"Education and health services",29.45
+2021-01-01,2021,1,"Education and health services",29.31
+2021-02-01,2021,2,"Education and health services",29.35
+2021-03-01,2021,3,"Education and health services",29.16
+2021-04-01,2021,4,"Education and health services",29.51
+2021-05-01,2021,5,"Education and health services",29.49
+2021-06-01,2021,6,"Education and health services",29.67
+2006-03-01,2006,3,"Financial activities",24.05
+2006-04-01,2006,4,"Financial activities",24.52
+2006-05-01,2006,5,"Financial activities",24.32
+2006-06-01,2006,6,"Financial activities",24.38
+2006-07-01,2006,7,"Financial activities",24.82
+2006-08-01,2006,8,"Financial activities",24.83
+2006-09-01,2006,9,"Financial activities",24.89
+2006-10-01,2006,10,"Financial activities",24.91
+2006-11-01,2006,11,"Financial activities",25.16
+2006-12-01,2006,12,"Financial activities",25.16
+2007-01-01,2007,1,"Financial activities",25.19
+2007-02-01,2007,2,"Financial activities",25.32
+2007-03-01,2007,3,"Financial activities",25.41
+2007-04-01,2007,4,"Financial activities",25.44
+2007-05-01,2007,5,"Financial activities",25.54
+2007-06-01,2007,6,"Financial activities",25.65
+2007-07-01,2007,7,"Financial activities",25.69
+2007-08-01,2007,8,"Financial activities",25.75
+2007-09-01,2007,9,"Financial activities",25.78
+2007-10-01,2007,10,"Financial activities",25.8
+2007-11-01,2007,11,"Financial activities",25.88
+2007-12-01,2007,12,"Financial activities",25.94
+2008-01-01,2008,1,"Financial activities",26
+2008-02-01,2008,2,"Financial activities",26.06
+2008-03-01,2008,3,"Financial activities",26.11
+2008-04-01,2008,4,"Financial activities",26.14
+2008-05-01,2008,5,"Financial activities",26.16
+2008-06-01,2008,6,"Financial activities",26.06
+2008-07-01,2008,7,"Financial activities",26.24
+2008-08-01,2008,8,"Financial activities",26.29
+2008-09-01,2008,9,"Financial activities",26.42
+2008-10-01,2008,10,"Financial activities",26.32
+2008-11-01,2008,11,"Financial activities",26.29
+2008-12-01,2008,12,"Financial activities",26.3
+2009-01-01,2009,1,"Financial activities",26.27
+2009-02-01,2009,2,"Financial activities",26.27
+2009-03-01,2009,3,"Financial activities",26.26
+2009-04-01,2009,4,"Financial activities",26.27
+2009-05-01,2009,5,"Financial activities",26.39
+2009-06-01,2009,6,"Financial activities",26.48
+2009-07-01,2009,7,"Financial activities",26.51
+2009-08-01,2009,8,"Financial activities",26.6
+2009-09-01,2009,9,"Financial activities",26.7
+2009-10-01,2009,10,"Financial activities",26.81
+2009-11-01,2009,11,"Financial activities",26.93
+2009-12-01,2009,12,"Financial activities",26.92
+2010-01-01,2010,1,"Financial activities",26.97
+2010-02-01,2010,2,"Financial activities",26.99
+2010-03-01,2010,3,"Financial activities",27.07
+2010-04-01,2010,4,"Financial activities",27.18
+2010-05-01,2010,5,"Financial activities",27.22
+2010-06-01,2010,6,"Financial activities",27.17
+2010-07-01,2010,7,"Financial activities",27.35
+2010-08-01,2010,8,"Financial activities",27.34
+2010-09-01,2010,9,"Financial activities",27.36
+2010-10-01,2010,10,"Financial activities",27.43
+2010-11-01,2010,11,"Financial activities",27.42
+2010-12-01,2010,12,"Financial activities",27.57
+2011-01-01,2011,1,"Financial activities",27.54
+2011-02-01,2011,2,"Financial activities",27.61
+2011-03-01,2011,3,"Financial activities",27.67
+2011-04-01,2011,4,"Financial activities",27.67
+2011-05-01,2011,5,"Financial activities",27.72
+2011-06-01,2011,6,"Financial activities",27.81
+2011-07-01,2011,7,"Financial activities",27.85
+2011-08-01,2011,8,"Financial activities",27.94
+2011-09-01,2011,9,"Financial activities",28.11
+2011-10-01,2011,10,"Financial activities",28.29
+2011-11-01,2011,11,"Financial activities",28.36
+2011-12-01,2011,12,"Financial activities",28.36
+2012-01-01,2012,1,"Financial activities",28.59
+2012-02-01,2012,2,"Financial activities",28.73
+2012-03-01,2012,3,"Financial activities",28.91
+2012-04-01,2012,4,"Financial activities",29.04
+2012-05-01,2012,5,"Financial activities",29.12
+2012-06-01,2012,6,"Financial activities",29.11
+2012-07-01,2012,7,"Financial activities",29.19
+2012-08-01,2012,8,"Financial activities",29.29
+2012-09-01,2012,9,"Financial activities",29.43
+2012-10-01,2012,10,"Financial activities",29.54
+2012-11-01,2012,11,"Financial activities",29.68
+2012-12-01,2012,12,"Financial activities",29.8
+2013-01-01,2013,1,"Financial activities",29.89
+2013-02-01,2013,2,"Financial activities",29.96
+2013-03-01,2013,3,"Financial activities",29.91
+2013-04-01,2013,4,"Financial activities",29.97
+2013-05-01,2013,5,"Financial activities",29.99
+2013-06-01,2013,6,"Financial activities",30.16
+2013-07-01,2013,7,"Financial activities",30.26
+2013-08-01,2013,8,"Financial activities",30.32
+2013-09-01,2013,9,"Financial activities",30.3
+2013-10-01,2013,10,"Financial activities",30.32
+2013-11-01,2013,11,"Financial activities",30.35
+2013-12-01,2013,12,"Financial activities",30.38
+2014-01-01,2014,1,"Financial activities",30.32
+2014-02-01,2014,2,"Financial activities",30.43
+2014-03-01,2014,3,"Financial activities",30.55
+2014-04-01,2014,4,"Financial activities",30.56
+2014-05-01,2014,5,"Financial activities",30.58
+2014-06-01,2014,6,"Financial activities",30.72
+2014-07-01,2014,7,"Financial activities",30.77
+2014-08-01,2014,8,"Financial activities",30.88
+2014-09-01,2014,9,"Financial activities",30.9
+2014-10-01,2014,10,"Financial activities",30.93
+2014-11-01,2014,11,"Financial activities",31.04
+2014-12-01,2014,12,"Financial activities",31.04
+2015-01-01,2015,1,"Financial activities",31.07
+2015-02-01,2015,2,"Financial activities",31.17
+2015-03-01,2015,3,"Financial activities",31.22
+2015-04-01,2015,4,"Financial activities",31.36
+2015-05-01,2015,5,"Financial activities",31.54
+2015-06-01,2015,6,"Financial activities",31.6
+2015-07-01,2015,7,"Financial activities",31.5
+2015-08-01,2015,8,"Financial activities",31.59
+2015-09-01,2015,9,"Financial activities",31.67
+2015-10-01,2015,10,"Financial activities",31.72
+2015-11-01,2015,11,"Financial activities",31.72
+2015-12-01,2015,12,"Financial activities",31.82
+2016-01-01,2016,1,"Financial activities",32.03
+2016-02-01,2016,2,"Financial activities",32.02
+2016-03-01,2016,3,"Financial activities",32.19
+2016-04-01,2016,4,"Financial activities",32.15
+2016-05-01,2016,5,"Financial activities",32.2
+2016-06-01,2016,6,"Financial activities",32.21
+2016-07-01,2016,7,"Financial activities",32.42
+2016-08-01,2016,8,"Financial activities",32.48
+2016-09-01,2016,9,"Financial activities",32.57
+2016-10-01,2016,10,"Financial activities",32.44
+2016-11-01,2016,11,"Financial activities",32.62
+2016-12-01,2016,12,"Financial activities",32.69
+2017-01-01,2017,1,"Financial activities",32.65
+2017-02-01,2017,2,"Financial activities",32.83
+2017-03-01,2017,3,"Financial activities",32.78
+2017-04-01,2017,4,"Financial activities",32.89
+2017-05-01,2017,5,"Financial activities",32.86
+2017-06-01,2017,6,"Financial activities",33.07
+2017-07-01,2017,7,"Financial activities",33.24
+2017-08-01,2017,8,"Financial activities",33.36
+2017-09-01,2017,9,"Financial activities",33.49
+2017-10-01,2017,10,"Financial activities",33.71
+2017-11-01,2017,11,"Financial activities",33.68
+2017-12-01,2017,12,"Financial activities",34.03
+2018-01-01,2018,1,"Financial activities",34.25
+2018-02-01,2018,2,"Financial activities",34.22
+2018-03-01,2018,3,"Financial activities",34.41
+2018-04-01,2018,4,"Financial activities",34.44
+2018-05-01,2018,5,"Financial activities",34.63
+2018-06-01,2018,6,"Financial activities",34.67
+2018-07-01,2018,7,"Financial activities",34.81
+2018-08-01,2018,8,"Financial activities",34.91
+2018-09-01,2018,9,"Financial activities",35.11
+2018-10-01,2018,10,"Financial activities",35.06
+2018-11-01,2018,11,"Financial activities",35.27
+2018-12-01,2018,12,"Financial activities",35.34
+2019-01-01,2019,1,"Financial activities",35.42
+2019-02-01,2019,2,"Financial activities",35.48
+2019-03-01,2019,3,"Financial activities",35.53
+2019-04-01,2019,4,"Financial activities",35.72
+2019-05-01,2019,5,"Financial activities",35.8
+2019-06-01,2019,6,"Financial activities",35.91
+2019-07-01,2019,7,"Financial activities",35.95
+2019-08-01,2019,8,"Financial activities",36.19
+2019-09-01,2019,9,"Financial activities",36.05
+2019-10-01,2019,10,"Financial activities",36.21
+2019-11-01,2019,11,"Financial activities",36.41
+2019-12-01,2019,12,"Financial activities",36.51
+2020-01-01,2020,1,"Financial activities",36.64
+2020-02-01,2020,2,"Financial activities",36.85
+2020-03-01,2020,3,"Financial activities",36.9
+2020-04-01,2020,4,"Financial activities",37.37
+2020-05-01,2020,5,"Financial activities",37.65
+2020-06-01,2020,6,"Financial activities",37.88
+2020-07-01,2020,7,"Financial activities",37.77
+2020-08-01,2020,8,"Financial activities",38.1
+2020-09-01,2020,9,"Financial activities",38.21
+2020-10-01,2020,10,"Financial activities",38.66
+2020-11-01,2020,11,"Financial activities",38.79
+2020-12-01,2020,12,"Financial activities",39.06
+2021-01-01,2021,1,"Financial activities",39.2
+2021-02-01,2021,2,"Financial activities",39.51
+2021-03-01,2021,3,"Financial activities",39.8
+2021-04-01,2021,4,"Financial activities",39.85
+2021-05-01,2021,5,"Financial activities",40.11
+2021-06-01,2021,6,"Financial activities",40.17
+2006-03-01,2006,3,"Information",26.74
+2006-04-01,2006,4,"Information",26.89
+2006-05-01,2006,5,"Information",27.02
+2006-06-01,2006,6,"Information",27.16
+2006-07-01,2006,7,"Information",27.14
+2006-08-01,2006,8,"Information",27.21
+2006-09-01,2006,9,"Information",27.43
+2006-10-01,2006,10,"Information",27.29
+2006-11-01,2006,11,"Information",27.51
+2006-12-01,2006,12,"Information",27.69
+2007-01-01,2007,1,"Information",28
+2007-02-01,2007,2,"Information",27.92
+2007-03-01,2007,3,"Information",27.92
+2007-04-01,2007,4,"Information",27.99
+2007-05-01,2007,5,"Information",28.12
+2007-06-01,2007,6,"Information",28.08
+2007-07-01,2007,7,"Information",28.04
+2007-08-01,2007,8,"Information",28.11
+2007-09-01,2007,9,"Information",28.04
+2007-10-01,2007,10,"Information",28.23
+2007-11-01,2007,11,"Information",28.32
+2007-12-01,2007,12,"Information",28.17
+2008-01-01,2008,1,"Information",28.42
+2008-02-01,2008,2,"Information",28.31
+2008-03-01,2008,3,"Information",28.53
+2008-04-01,2008,4,"Information",28.57
+2008-05-01,2008,5,"Information",28.53
+2008-06-01,2008,6,"Information",28.54
+2008-07-01,2008,7,"Information",28.87
+2008-08-01,2008,8,"Information",28.91
+2008-09-01,2008,9,"Information",28.84
+2008-10-01,2008,10,"Information",28.77
+2008-11-01,2008,11,"Information",28.76
+2008-12-01,2008,12,"Information",28.91
+2009-01-01,2009,1,"Information",28.84
+2009-02-01,2009,2,"Information",28.99
+2009-03-01,2009,3,"Information",28.76
+2009-04-01,2009,4,"Information",28.83
+2009-05-01,2009,5,"Information",29.25
+2009-06-01,2009,6,"Information",29.38
+2009-07-01,2009,7,"Information",29.72
+2009-08-01,2009,8,"Information",29.61
+2009-09-01,2009,9,"Information",29.61
+2009-10-01,2009,10,"Information",29.83
+2009-11-01,2009,11,"Information",29.9
+2009-12-01,2009,12,"Information",29.89
+2010-01-01,2010,1,"Information",29.91
+2010-02-01,2010,2,"Information",30.14
+2010-03-01,2010,3,"Information",30.16
+2010-04-01,2010,4,"Information",30.08
+2010-05-01,2010,5,"Information",30.31
+2010-06-01,2010,6,"Information",30.43
+2010-07-01,2010,7,"Information",30.55
+2010-08-01,2010,8,"Information",30.67
+2010-09-01,2010,9,"Information",30.95
+2010-10-01,2010,10,"Information",31.16
+2010-11-01,2010,11,"Information",31.26
+2010-12-01,2010,12,"Information",31.08
+2011-01-01,2011,1,"Information",31.48
+2011-02-01,2011,2,"Information",31.53
+2011-03-01,2011,3,"Information",31.8
+2011-04-01,2011,4,"Information",31.65
+2011-05-01,2011,5,"Information",31.6
+2011-06-01,2011,6,"Information",31.52
+2011-07-01,2011,7,"Information",31.55
+2011-08-01,2011,8,"Information",31.66
+2011-09-01,2011,9,"Information",31.36
+2011-10-01,2011,10,"Information",31.7
+2011-11-01,2011,11,"Information",31.63
+2011-12-01,2011,12,"Information",31.71
+2012-01-01,2012,1,"Information",31.62
+2012-02-01,2012,2,"Information",31.61
+2012-03-01,2012,3,"Information",31.62
+2012-04-01,2012,4,"Information",31.7
+2012-05-01,2012,5,"Information",31.83
+2012-06-01,2012,6,"Information",31.8
+2012-07-01,2012,7,"Information",31.88
+2012-08-01,2012,8,"Information",31.7
+2012-09-01,2012,9,"Information",31.81
+2012-10-01,2012,10,"Information",31.85
+2012-11-01,2012,11,"Information",31.82
+2012-12-01,2012,12,"Information",32.19
+2013-01-01,2013,1,"Information",32.49
+2013-02-01,2013,2,"Information",32.51
+2013-03-01,2013,3,"Information",32.61
+2013-04-01,2013,4,"Information",32.77
+2013-05-01,2013,5,"Information",32.73
+2013-06-01,2013,6,"Information",32.96
+2013-07-01,2013,7,"Information",32.87
+2013-08-01,2013,8,"Information",32.91
+2013-09-01,2013,9,"Information",33.09
+2013-10-01,2013,10,"Information",33.31
+2013-11-01,2013,11,"Information",33.38
+2013-12-01,2013,12,"Information",33.38
+2014-01-01,2014,1,"Information",33.41
+2014-02-01,2014,2,"Information",33.44
+2014-03-01,2014,3,"Information",33.73
+2014-04-01,2014,4,"Information",33.91
+2014-05-01,2014,5,"Information",33.94
+2014-06-01,2014,6,"Information",34.01
+2014-07-01,2014,7,"Information",34.29
+2014-08-01,2014,8,"Information",34.35
+2014-09-01,2014,9,"Information",34.54
+2014-10-01,2014,10,"Information",34.26
+2014-11-01,2014,11,"Information",34.38
+2014-12-01,2014,12,"Information",34.44
+2015-01-01,2015,1,"Information",34.51
+2015-02-01,2015,2,"Information",34.66
+2015-03-01,2015,3,"Information",34.74
+2015-04-01,2015,4,"Information",34.74
+2015-05-01,2015,5,"Information",34.89
+2015-06-01,2015,6,"Information",34.93
+2015-07-01,2015,7,"Information",35.04
+2015-08-01,2015,8,"Information",35.38
+2015-09-01,2015,9,"Information",35.43
+2015-10-01,2015,10,"Information",35.58
+2015-11-01,2015,11,"Information",35.72
+2015-12-01,2015,12,"Information",35.87
+2016-01-01,2016,1,"Information",35.99
+2016-02-01,2016,2,"Information",36.24
+2016-03-01,2016,3,"Information",36.15
+2016-04-01,2016,4,"Information",36.25
+2016-05-01,2016,5,"Information",36.47
+2016-06-01,2016,6,"Information",36.52
+2016-07-01,2016,7,"Information",36.64
+2016-08-01,2016,8,"Information",36.85
+2016-09-01,2016,9,"Information",37.07
+2016-10-01,2016,10,"Information",37.38
+2016-11-01,2016,11,"Information",37.45
+2016-12-01,2016,12,"Information",37.51
+2017-01-01,2017,1,"Information",37.56
+2017-02-01,2017,2,"Information",37.58
+2017-03-01,2017,3,"Information",37.63
+2017-04-01,2017,4,"Information",38.01
+2017-05-01,2017,5,"Information",38.21
+2017-06-01,2017,6,"Information",38.5
+2017-07-01,2017,7,"Information",38.67
+2017-08-01,2017,8,"Information",38.71
+2017-09-01,2017,9,"Information",38.63
+2017-10-01,2017,10,"Information",38.5
+2017-11-01,2017,11,"Information",38.68
+2017-12-01,2017,12,"Information",38.8
+2018-01-01,2018,1,"Information",38.93
+2018-02-01,2018,2,"Information",39.13
+2018-03-01,2018,3,"Information",39.27
+2018-04-01,2018,4,"Information",39.48
+2018-05-01,2018,5,"Information",39.6
+2018-06-01,2018,6,"Information",39.81
+2018-07-01,2018,7,"Information",39.8
+2018-08-01,2018,8,"Information",40.18
+2018-09-01,2018,9,"Information",40.74
+2018-10-01,2018,10,"Information",40.98
+2018-11-01,2018,11,"Information",41.1
+2018-12-01,2018,12,"Information",41.5
+2019-01-01,2019,1,"Information",41.72
+2019-02-01,2019,2,"Information",41.78
+2019-03-01,2019,3,"Information",41.95
+2019-04-01,2019,4,"Information",41.96
+2019-05-01,2019,5,"Information",42.02
+2019-06-01,2019,6,"Information",41.9
+2019-07-01,2019,7,"Information",42.31
+2019-08-01,2019,8,"Information",42.98
+2019-09-01,2019,9,"Information",42.31
+2019-10-01,2019,10,"Information",42.38
+2019-11-01,2019,11,"Information",42.59
+2019-12-01,2019,12,"Information",42.63
+2020-01-01,2020,1,"Information",42.85
+2020-02-01,2020,2,"Information",42.95
+2020-03-01,2020,3,"Information",43.25
+2020-04-01,2020,4,"Information",43.66
+2020-05-01,2020,5,"Information",43.62
+2020-06-01,2020,6,"Information",43.51
+2020-07-01,2020,7,"Information",44.09
+2020-08-01,2020,8,"Information",44
+2020-09-01,2020,9,"Information",43.93
+2020-10-01,2020,10,"Information",44.77
+2020-11-01,2020,11,"Information",44.4
+2020-12-01,2020,12,"Information",44.28
+2021-01-01,2021,1,"Information",44.35
+2021-02-01,2021,2,"Information",44.57
+2021-03-01,2021,3,"Information",43.83
+2021-04-01,2021,4,"Information",44.28
+2021-05-01,2021,5,"Information",44.16
+2021-06-01,2021,6,"Information",44.25
+2006-03-01,2006,3,"Leisure and hospitality",11.49
+2006-04-01,2006,4,"Leisure and hospitality",11.56
+2006-05-01,2006,5,"Leisure and hospitality",11.64
+2006-06-01,2006,6,"Leisure and hospitality",11.7
+2006-07-01,2006,7,"Leisure and hospitality",11.75
+2006-08-01,2006,8,"Leisure and hospitality",11.78
+2006-09-01,2006,9,"Leisure and hospitality",11.84
+2006-10-01,2006,10,"Leisure and hospitality",11.93
+2006-11-01,2006,11,"Leisure and hospitality",11.97
+2006-12-01,2006,12,"Leisure and hospitality",12
+2007-01-01,2007,1,"Leisure and hospitality",12.07
+2007-02-01,2007,2,"Leisure and hospitality",12.14
+2007-03-01,2007,3,"Leisure and hospitality",12.18
+2007-04-01,2007,4,"Leisure and hospitality",12.27
+2007-05-01,2007,5,"Leisure and hospitality",12.34
+2007-06-01,2007,6,"Leisure and hospitality",12.42
+2007-07-01,2007,7,"Leisure and hospitality",12.51
+2007-08-01,2007,8,"Leisure and hospitality",12.49
+2007-09-01,2007,9,"Leisure and hospitality",12.5
+2007-10-01,2007,10,"Leisure and hospitality",12.53
+2007-11-01,2007,11,"Leisure and hospitality",12.57
+2007-12-01,2007,12,"Leisure and hospitality",12.72
+2008-01-01,2008,1,"Leisure and hospitality",12.62
+2008-02-01,2008,2,"Leisure and hospitality",12.69
+2008-03-01,2008,3,"Leisure and hospitality",12.74
+2008-04-01,2008,4,"Leisure and hospitality",12.76
+2008-05-01,2008,5,"Leisure and hospitality",12.77
+2008-06-01,2008,6,"Leisure and hospitality",12.79
+2008-07-01,2008,7,"Leisure and hospitality",12.79
+2008-08-01,2008,8,"Leisure and hospitality",12.83
+2008-09-01,2008,9,"Leisure and hospitality",12.84
+2008-10-01,2008,10,"Leisure and hospitality",12.8
+2008-11-01,2008,11,"Leisure and hospitality",12.82
+2008-12-01,2008,12,"Leisure and hospitality",12.84
+2009-01-01,2009,1,"Leisure and hospitality",12.86
+2009-02-01,2009,2,"Leisure and hospitality",12.86
+2009-03-01,2009,3,"Leisure and hospitality",12.88
+2009-04-01,2009,4,"Leisure and hospitality",12.89
+2009-05-01,2009,5,"Leisure and hospitality",12.86
+2009-06-01,2009,6,"Leisure and hospitality",12.92
+2009-07-01,2009,7,"Leisure and hospitality",12.97
+2009-08-01,2009,8,"Leisure and hospitality",13
+2009-09-01,2009,9,"Leisure and hospitality",13.04
+2009-10-01,2009,10,"Leisure and hospitality",13.09
+2009-11-01,2009,11,"Leisure and hospitality",13.16
+2009-12-01,2009,12,"Leisure and hospitality",13.14
+2010-01-01,2010,1,"Leisure and hospitality",13.13
+2010-02-01,2010,2,"Leisure and hospitality",13.09
+2010-03-01,2010,3,"Leisure and hospitality",13.09
+2010-04-01,2010,4,"Leisure and hospitality",13.06
+2010-05-01,2010,5,"Leisure and hospitality",13.08
+2010-06-01,2010,6,"Leisure and hospitality",13.07
+2010-07-01,2010,7,"Leisure and hospitality",13.08
+2010-08-01,2010,8,"Leisure and hospitality",13.09
+2010-09-01,2010,9,"Leisure and hospitality",13.09
+2010-10-01,2010,10,"Leisure and hospitality",13.1
+2010-11-01,2010,11,"Leisure and hospitality",13.09
+2010-12-01,2010,12,"Leisure and hospitality",13.1
+2011-01-01,2011,1,"Leisure and hospitality",13.18
+2011-02-01,2011,2,"Leisure and hospitality",13.16
+2011-03-01,2011,3,"Leisure and hospitality",13.18
+2011-04-01,2011,4,"Leisure and hospitality",13.2
+2011-05-01,2011,5,"Leisure and hospitality",13.25
+2011-06-01,2011,6,"Leisure and hospitality",13.22
+2011-07-01,2011,7,"Leisure and hospitality",13.22
+2011-08-01,2011,8,"Leisure and hospitality",13.2
+2011-09-01,2011,9,"Leisure and hospitality",13.26
+2011-10-01,2011,10,"Leisure and hospitality",13.3
+2011-11-01,2011,11,"Leisure and hospitality",13.31
+2011-12-01,2011,12,"Leisure and hospitality",13.33
+2012-01-01,2012,1,"Leisure and hospitality",13.34
+2012-02-01,2012,2,"Leisure and hospitality",13.34
+2012-03-01,2012,3,"Leisure and hospitality",13.35
+2012-04-01,2012,4,"Leisure and hospitality",13.37
+2012-05-01,2012,5,"Leisure and hospitality",13.33
+2012-06-01,2012,6,"Leisure and hospitality",13.39
+2012-07-01,2012,7,"Leisure and hospitality",13.4
+2012-08-01,2012,8,"Leisure and hospitality",13.38
+2012-09-01,2012,9,"Leisure and hospitality",13.4
+2012-10-01,2012,10,"Leisure and hospitality",13.37
+2012-11-01,2012,11,"Leisure and hospitality",13.41
+2012-12-01,2012,12,"Leisure and hospitality",13.39
+2013-01-01,2013,1,"Leisure and hospitality",13.4
+2013-02-01,2013,2,"Leisure and hospitality",13.41
+2013-03-01,2013,3,"Leisure and hospitality",13.43
+2013-04-01,2013,4,"Leisure and hospitality",13.44
+2013-05-01,2013,5,"Leisure and hospitality",13.46
+2013-06-01,2013,6,"Leisure and hospitality",13.47
+2013-07-01,2013,7,"Leisure and hospitality",13.51
+2013-08-01,2013,8,"Leisure and hospitality",13.53
+2013-09-01,2013,9,"Leisure and hospitality",13.55
+2013-10-01,2013,10,"Leisure and hospitality",13.57
+2013-11-01,2013,11,"Leisure and hospitality",13.6
+2013-12-01,2013,12,"Leisure and hospitality",13.66
+2014-01-01,2014,1,"Leisure and hospitality",13.69
+2014-02-01,2014,2,"Leisure and hospitality",13.73
+2014-03-01,2014,3,"Leisure and hospitality",13.75
+2014-04-01,2014,4,"Leisure and hospitality",13.76
+2014-05-01,2014,5,"Leisure and hospitality",13.83
+2014-06-01,2014,6,"Leisure and hospitality",13.9
+2014-07-01,2014,7,"Leisure and hospitality",13.93
+2014-08-01,2014,8,"Leisure and hospitality",13.98
+2014-09-01,2014,9,"Leisure and hospitality",14.03
+2014-10-01,2014,10,"Leisure and hospitality",14.08
+2014-11-01,2014,11,"Leisure and hospitality",14.11
+2014-12-01,2014,12,"Leisure and hospitality",14.13
+2015-01-01,2015,1,"Leisure and hospitality",14.15
+2015-02-01,2015,2,"Leisure and hospitality",14.17
+2015-03-01,2015,3,"Leisure and hospitality",14.22
+2015-04-01,2015,4,"Leisure and hospitality",14.26
+2015-05-01,2015,5,"Leisure and hospitality",14.3
+2015-06-01,2015,6,"Leisure and hospitality",14.3
+2015-07-01,2015,7,"Leisure and hospitality",14.31
+2015-08-01,2015,8,"Leisure and hospitality",14.34
+2015-09-01,2015,9,"Leisure and hospitality",14.38
+2015-10-01,2015,10,"Leisure and hospitality",14.43
+2015-11-01,2015,11,"Leisure and hospitality",14.46
+2015-12-01,2015,12,"Leisure and hospitality",14.52
+2016-01-01,2016,1,"Leisure and hospitality",14.59
+2016-02-01,2016,2,"Leisure and hospitality",14.63
+2016-03-01,2016,3,"Leisure and hospitality",14.67
+2016-04-01,2016,4,"Leisure and hospitality",14.74
+2016-05-01,2016,5,"Leisure and hospitality",14.79
+2016-06-01,2016,6,"Leisure and hospitality",14.86
+2016-07-01,2016,7,"Leisure and hospitality",14.92
+2016-08-01,2016,8,"Leisure and hospitality",14.98
+2016-09-01,2016,9,"Leisure and hospitality",15.02
+2016-10-01,2016,10,"Leisure and hospitality",15.08
+2016-11-01,2016,11,"Leisure and hospitality",15.12
+2016-12-01,2016,12,"Leisure and hospitality",15.16
+2017-01-01,2017,1,"Leisure and hospitality",15.22
+2017-02-01,2017,2,"Leisure and hospitality",15.29
+2017-03-01,2017,3,"Leisure and hospitality",15.35
+2017-04-01,2017,4,"Leisure and hospitality",15.39
+2017-05-01,2017,5,"Leisure and hospitality",15.49
+2017-06-01,2017,6,"Leisure and hospitality",15.46
+2017-07-01,2017,7,"Leisure and hospitality",15.48
+2017-08-01,2017,8,"Leisure and hospitality",15.54
+2017-09-01,2017,9,"Leisure and hospitality",15.62
+2017-10-01,2017,10,"Leisure and hospitality",15.59
+2017-11-01,2017,11,"Leisure and hospitality",15.64
+2017-12-01,2017,12,"Leisure and hospitality",15.7
+2018-01-01,2018,1,"Leisure and hospitality",15.75
+2018-02-01,2018,2,"Leisure and hospitality",15.74
+2018-03-01,2018,3,"Leisure and hospitality",15.82
+2018-04-01,2018,4,"Leisure and hospitality",15.87
+2018-05-01,2018,5,"Leisure and hospitality",15.88
+2018-06-01,2018,6,"Leisure and hospitality",15.94
+2018-07-01,2018,7,"Leisure and hospitality",16
+2018-08-01,2018,8,"Leisure and hospitality",16.06
+2018-09-01,2018,9,"Leisure and hospitality",16.1
+2018-10-01,2018,10,"Leisure and hospitality",16.16
+2018-11-01,2018,11,"Leisure and hospitality",16.21
+2018-12-01,2018,12,"Leisure and hospitality",16.28
+2019-01-01,2019,1,"Leisure and hospitality",16.3
+2019-02-01,2019,2,"Leisure and hospitality",16.38
+2019-03-01,2019,3,"Leisure and hospitality",16.39
+2019-04-01,2019,4,"Leisure and hospitality",16.44
+2019-05-01,2019,5,"Leisure and hospitality",16.51
+2019-06-01,2019,6,"Leisure and hospitality",16.55
+2019-07-01,2019,7,"Leisure and hospitality",16.59
+2019-08-01,2019,8,"Leisure and hospitality",16.62
+2019-09-01,2019,9,"Leisure and hospitality",16.68
+2019-10-01,2019,10,"Leisure and hospitality",16.71
+2019-11-01,2019,11,"Leisure and hospitality",16.77
+2019-12-01,2019,12,"Leisure and hospitality",16.79
+2020-01-01,2020,1,"Leisure and hospitality",16.85
+2020-02-01,2020,2,"Leisure and hospitality",16.9
+2020-03-01,2020,3,"Leisure and hospitality",16.89
+2020-04-01,2020,4,"Leisure and hospitality",18
+2020-05-01,2020,5,"Leisure and hospitality",17.44
+2020-06-01,2020,6,"Leisure and hospitality",17.02
+2020-07-01,2020,7,"Leisure and hospitality",16.92
+2020-08-01,2020,8,"Leisure and hospitality",17.06
+2020-09-01,2020,9,"Leisure and hospitality",17.1
+2020-10-01,2020,10,"Leisure and hospitality",17.12
+2020-11-01,2020,11,"Leisure and hospitality",17.09
+2020-12-01,2020,12,"Leisure and hospitality",17.15
+2021-01-01,2021,1,"Leisure and hospitality",17.24
+2021-02-01,2021,2,"Leisure and hospitality",17.38
+2021-03-01,2021,3,"Leisure and hospitality",17.6
+2021-04-01,2021,4,"Leisure and hospitality",17.85
+2021-05-01,2021,5,"Leisure and hospitality",18.06
+2021-06-01,2021,6,"Leisure and hospitality",18.42
+2006-03-01,2006,3,"Manufacturing",20.7
+2006-04-01,2006,4,"Manufacturing",20.85
+2006-05-01,2006,5,"Manufacturing",20.72
+2006-06-01,2006,6,"Manufacturing",20.81
+2006-07-01,2006,7,"Manufacturing",20.94
+2006-08-01,2006,8,"Manufacturing",20.94
+2006-09-01,2006,9,"Manufacturing",21.02
+2006-10-01,2006,10,"Manufacturing",21.17
+2006-11-01,2006,11,"Manufacturing",21.13
+2006-12-01,2006,12,"Manufacturing",21.29
+2007-01-01,2007,1,"Manufacturing",21.19
+2007-02-01,2007,2,"Manufacturing",21.3
+2007-03-01,2007,3,"Manufacturing",21.28
+2007-04-01,2007,4,"Manufacturing",21.44
+2007-05-01,2007,5,"Manufacturing",21.42
+2007-06-01,2007,6,"Manufacturing",21.54
+2007-07-01,2007,7,"Manufacturing",21.57
+2007-08-01,2007,8,"Manufacturing",21.62
+2007-09-01,2007,9,"Manufacturing",21.65
+2007-10-01,2007,10,"Manufacturing",21.57
+2007-11-01,2007,11,"Manufacturing",21.69
+2007-12-01,2007,12,"Manufacturing",21.78
+2008-01-01,2008,1,"Manufacturing",21.7
+2008-02-01,2008,2,"Manufacturing",21.84
+2008-03-01,2008,3,"Manufacturing",21.96
+2008-04-01,2008,4,"Manufacturing",21.9
+2008-05-01,2008,5,"Manufacturing",22.04
+2008-06-01,2008,6,"Manufacturing",22.17
+2008-07-01,2008,7,"Manufacturing",22.13
+2008-08-01,2008,8,"Manufacturing",22.24
+2008-09-01,2008,9,"Manufacturing",22.27
+2008-10-01,2008,10,"Manufacturing",22.44
+2008-11-01,2008,11,"Manufacturing",22.59
+2008-12-01,2008,12,"Manufacturing",22.63
+2009-01-01,2009,1,"Manufacturing",22.76
+2009-02-01,2009,2,"Manufacturing",22.9
+2009-03-01,2009,3,"Manufacturing",22.99
+2009-04-01,2009,4,"Manufacturing",23.03
+2009-05-01,2009,5,"Manufacturing",23.01
+2009-06-01,2009,6,"Manufacturing",23.03
+2009-07-01,2009,7,"Manufacturing",23.1
+2009-08-01,2009,8,"Manufacturing",23.11
+2009-09-01,2009,9,"Manufacturing",23.14
+2009-10-01,2009,10,"Manufacturing",23.12
+2009-11-01,2009,11,"Manufacturing",23.18
+2009-12-01,2009,12,"Manufacturing",23.13
+2010-01-01,2010,1,"Manufacturing",23.15
+2010-02-01,2010,2,"Manufacturing",23.22
+2010-03-01,2010,3,"Manufacturing",23.18
+2010-04-01,2010,4,"Manufacturing",23.2
+2010-05-01,2010,5,"Manufacturing",23.31
+2010-06-01,2010,6,"Manufacturing",23.24
+2010-07-01,2010,7,"Manufacturing",23.36
+2010-08-01,2010,8,"Manufacturing",23.43
+2010-09-01,2010,9,"Manufacturing",23.43
+2010-10-01,2010,10,"Manufacturing",23.48
+2010-11-01,2010,11,"Manufacturing",23.41
+2010-12-01,2010,12,"Manufacturing",23.48
+2011-01-01,2011,1,"Manufacturing",23.62
+2011-02-01,2011,2,"Manufacturing",23.5
+2011-03-01,2011,3,"Manufacturing",23.54
+2011-04-01,2011,4,"Manufacturing",23.6
+2011-05-01,2011,5,"Manufacturing",23.69
+2011-06-01,2011,6,"Manufacturing",23.67
+2011-07-01,2011,7,"Manufacturing",23.76
+2011-08-01,2011,8,"Manufacturing",23.7
+2011-09-01,2011,9,"Manufacturing",23.75
+2011-10-01,2011,10,"Manufacturing",23.88
+2011-11-01,2011,11,"Manufacturing",23.73
+2011-12-01,2011,12,"Manufacturing",23.82
+2012-01-01,2012,1,"Manufacturing",23.86
+2012-02-01,2012,2,"Manufacturing",23.85
+2012-03-01,2012,3,"Manufacturing",23.88
+2012-04-01,2012,4,"Manufacturing",23.94
+2012-05-01,2012,5,"Manufacturing",23.8
+2012-06-01,2012,6,"Manufacturing",23.9
+2012-07-01,2012,7,"Manufacturing",23.93
+2012-08-01,2012,8,"Manufacturing",23.9
+2012-09-01,2012,9,"Manufacturing",23.94
+2012-10-01,2012,10,"Manufacturing",23.92
+2012-11-01,2012,11,"Manufacturing",23.99
+2012-12-01,2012,12,"Manufacturing",24.08
+2013-01-01,2013,1,"Manufacturing",24.06
+2013-02-01,2013,2,"Manufacturing",24.13
+2013-03-01,2013,3,"Manufacturing",24.16
+2013-04-01,2013,4,"Manufacturing",24.24
+2013-05-01,2013,5,"Manufacturing",24.32
+2013-06-01,2013,6,"Manufacturing",24.36
+2013-07-01,2013,7,"Manufacturing",24.37
+2013-08-01,2013,8,"Manufacturing",24.41
+2013-09-01,2013,9,"Manufacturing",24.48
+2013-10-01,2013,10,"Manufacturing",24.48
+2013-11-01,2013,11,"Manufacturing",24.58
+2013-12-01,2013,12,"Manufacturing",24.61
+2014-01-01,2014,1,"Manufacturing",24.68
+2014-02-01,2014,2,"Manufacturing",24.73
+2014-03-01,2014,3,"Manufacturing",24.73
+2014-04-01,2014,4,"Manufacturing",24.71
+2014-05-01,2014,5,"Manufacturing",24.75
+2014-06-01,2014,6,"Manufacturing",24.84
+2014-07-01,2014,7,"Manufacturing",24.84
+2014-08-01,2014,8,"Manufacturing",24.89
+2014-09-01,2014,9,"Manufacturing",24.83
+2014-10-01,2014,10,"Manufacturing",24.9
+2014-11-01,2014,11,"Manufacturing",24.93
+2014-12-01,2014,12,"Manufacturing",24.92
+2015-01-01,2015,1,"Manufacturing",24.98
+2015-02-01,2015,2,"Manufacturing",25.03
+2015-03-01,2015,3,"Manufacturing",25.09
+2015-04-01,2015,4,"Manufacturing",25.11
+2015-05-01,2015,5,"Manufacturing",25.15
+2015-06-01,2015,6,"Manufacturing",25.14
+2015-07-01,2015,7,"Manufacturing",25.23
+2015-08-01,2015,8,"Manufacturing",25.37
+2015-09-01,2015,9,"Manufacturing",25.4
+2015-10-01,2015,10,"Manufacturing",25.42
+2015-11-01,2015,11,"Manufacturing",25.51
+2015-12-01,2015,12,"Manufacturing",25.53
+2016-01-01,2016,1,"Manufacturing",25.61
+2016-02-01,2016,2,"Manufacturing",25.66
+2016-03-01,2016,3,"Manufacturing",25.76
+2016-04-01,2016,4,"Manufacturing",25.86
+2016-05-01,2016,5,"Manufacturing",25.97
+2016-06-01,2016,6,"Manufacturing",25.99
+2016-07-01,2016,7,"Manufacturing",26
+2016-08-01,2016,8,"Manufacturing",26.13
+2016-09-01,2016,9,"Manufacturing",26.12
+2016-10-01,2016,10,"Manufacturing",26.28
+2016-11-01,2016,11,"Manufacturing",26.25
+2016-12-01,2016,12,"Manufacturing",26.32
+2017-01-01,2017,1,"Manufacturing",26.36
+2017-02-01,2017,2,"Manufacturing",26.4
+2017-03-01,2017,3,"Manufacturing",26.41
+2017-04-01,2017,4,"Manufacturing",26.55
+2017-05-01,2017,5,"Manufacturing",26.54
+2017-06-01,2017,6,"Manufacturing",26.57
+2017-07-01,2017,7,"Manufacturing",26.68
+2017-08-01,2017,8,"Manufacturing",26.61
+2017-09-01,2017,9,"Manufacturing",26.7
+2017-10-01,2017,10,"Manufacturing",26.74
+2017-11-01,2017,11,"Manufacturing",26.73
+2017-12-01,2017,12,"Manufacturing",26.77
+2018-01-01,2018,1,"Manufacturing",26.88
+2018-02-01,2018,2,"Manufacturing",26.84
+2018-03-01,2018,3,"Manufacturing",26.9
+2018-04-01,2018,4,"Manufacturing",26.95
+2018-05-01,2018,5,"Manufacturing",26.99
+2018-06-01,2018,6,"Manufacturing",27.03
+2018-07-01,2018,7,"Manufacturing",27.02
+2018-08-01,2018,8,"Manufacturing",27.09
+2018-09-01,2018,9,"Manufacturing",27.13
+2018-10-01,2018,10,"Manufacturing",27.16
+2018-11-01,2018,11,"Manufacturing",27.25
+2018-12-01,2018,12,"Manufacturing",27.3
+2019-01-01,2019,1,"Manufacturing",27.27
+2019-02-01,2019,2,"Manufacturing",27.41
+2019-03-01,2019,3,"Manufacturing",27.46
+2019-04-01,2019,4,"Manufacturing",27.48
+2019-05-01,2019,5,"Manufacturing",27.58
+2019-06-01,2019,6,"Manufacturing",27.67
+2019-07-01,2019,7,"Manufacturing",27.75
+2019-08-01,2019,8,"Manufacturing",27.82
+2019-09-01,2019,9,"Manufacturing",27.89
+2019-10-01,2019,10,"Manufacturing",27.93
+2019-11-01,2019,11,"Manufacturing",28.03
+2019-12-01,2019,12,"Manufacturing",28.14
+2020-01-01,2020,1,"Manufacturing",28.18
+2020-02-01,2020,2,"Manufacturing",28.23
+2020-03-01,2020,3,"Manufacturing",28.37
+2020-04-01,2020,4,"Manufacturing",29.31
+2020-05-01,2020,5,"Manufacturing",29.06
+2020-06-01,2020,6,"Manufacturing",28.64
+2020-07-01,2020,7,"Manufacturing",28.81
+2020-08-01,2020,8,"Manufacturing",28.95
+2020-09-01,2020,9,"Manufacturing",28.9
+2020-10-01,2020,10,"Manufacturing",28.86
+2020-11-01,2020,11,"Manufacturing",28.99
+2020-12-01,2020,12,"Manufacturing",29
+2021-01-01,2021,1,"Manufacturing",29.05
+2021-02-01,2021,2,"Manufacturing",29.14
+2021-03-01,2021,3,"Manufacturing",29.18
+2021-04-01,2021,4,"Manufacturing",29.36
+2021-05-01,2021,5,"Manufacturing",29.54
+2021-06-01,2021,6,"Manufacturing",29.62
+2006-03-01,2006,3,"Mining and logging",22.8
+2006-04-01,2006,4,"Mining and logging",23.4
+2006-05-01,2006,5,"Mining and logging",23.45
+2006-06-01,2006,6,"Mining and logging",23.61
+2006-07-01,2006,7,"Mining and logging",23.71
+2006-08-01,2006,8,"Mining and logging",23.49
+2006-09-01,2006,9,"Mining and logging",23.9
+2006-10-01,2006,10,"Mining and logging",24.27
+2006-11-01,2006,11,"Mining and logging",24.95
+2006-12-01,2006,12,"Mining and logging",24.53
+2007-01-01,2007,1,"Mining and logging",24.61
+2007-02-01,2007,2,"Mining and logging",24.93
+2007-03-01,2007,3,"Mining and logging",24.87
+2007-04-01,2007,4,"Mining and logging",24.93
+2007-05-01,2007,5,"Mining and logging",24.92
+2007-06-01,2007,6,"Mining and logging",25.03
+2007-07-01,2007,7,"Mining and logging",24.83
+2007-08-01,2007,8,"Mining and logging",24.7
+2007-09-01,2007,9,"Mining and logging",24.93
+2007-10-01,2007,10,"Mining and logging",24.74
+2007-11-01,2007,11,"Mining and logging",24.94
+2007-12-01,2007,12,"Mining and logging",25.1
+2008-01-01,2008,1,"Mining and logging",25.4
+2008-02-01,2008,2,"Mining and logging",24.91
+2008-03-01,2008,3,"Mining and logging",26.42
+2008-04-01,2008,4,"Mining and logging",25.02
+2008-05-01,2008,5,"Mining and logging",25.38
+2008-06-01,2008,6,"Mining and logging",25.81
+2008-07-01,2008,7,"Mining and logging",26.38
+2008-08-01,2008,8,"Mining and logging",26.76
+2008-09-01,2008,9,"Mining and logging",26.63
+2008-10-01,2008,10,"Mining and logging",26.58
+2008-11-01,2008,11,"Mining and logging",27.53
+2008-12-01,2008,12,"Mining and logging",27.31
+2009-01-01,2009,1,"Mining and logging",27.43
+2009-02-01,2009,2,"Mining and logging",27.45
+2009-03-01,2009,3,"Mining and logging",27.64
+2009-04-01,2009,4,"Mining and logging",27.57
+2009-05-01,2009,5,"Mining and logging",27.52
+2009-06-01,2009,6,"Mining and logging",27.39
+2009-07-01,2009,7,"Mining and logging",27.24
+2009-08-01,2009,8,"Mining and logging",27.38
+2009-09-01,2009,9,"Mining and logging",27.15
+2009-10-01,2009,10,"Mining and logging",27.29
+2009-11-01,2009,11,"Mining and logging",27.02
+2009-12-01,2009,12,"Mining and logging",26.98
+2010-01-01,2010,1,"Mining and logging",27.06
+2010-02-01,2010,2,"Mining and logging",27.1
+2010-03-01,2010,3,"Mining and logging",27.08
+2010-04-01,2010,4,"Mining and logging",27.23
+2010-05-01,2010,5,"Mining and logging",27.38
+2010-06-01,2010,6,"Mining and logging",27.36
+2010-07-01,2010,7,"Mining and logging",27.57
+2010-08-01,2010,8,"Mining and logging",27.57
+2010-09-01,2010,9,"Mining and logging",27.76
+2010-10-01,2010,10,"Mining and logging",27.59
+2010-11-01,2010,11,"Mining and logging",27.72
+2010-12-01,2010,12,"Mining and logging",27.63
+2011-01-01,2011,1,"Mining and logging",27.91
+2011-02-01,2011,2,"Mining and logging",28.01
+2011-03-01,2011,3,"Mining and logging",28.08
+2011-04-01,2011,4,"Mining and logging",28.33
+2011-05-01,2011,5,"Mining and logging",28.17
+2011-06-01,2011,6,"Mining and logging",27.85
+2011-07-01,2011,7,"Mining and logging",27.89
+2011-08-01,2011,8,"Mining and logging",28
+2011-09-01,2011,9,"Mining and logging",28.05
+2011-10-01,2011,10,"Mining and logging",28.16
+2011-11-01,2011,11,"Mining and logging",28.26
+2011-12-01,2011,12,"Mining and logging",28.44
+2012-01-01,2012,1,"Mining and logging",28.05
+2012-02-01,2012,2,"Mining and logging",28.63
+2012-03-01,2012,3,"Mining and logging",28.69
+2012-04-01,2012,4,"Mining and logging",28.86
+2012-05-01,2012,5,"Mining and logging",28.46
+2012-06-01,2012,6,"Mining and logging",28.78
+2012-07-01,2012,7,"Mining and logging",29.02
+2012-08-01,2012,8,"Mining and logging",28.73
+2012-09-01,2012,9,"Mining and logging",28.93
+2012-10-01,2012,10,"Mining and logging",28.57
+2012-11-01,2012,11,"Mining and logging",28.88
+2012-12-01,2012,12,"Mining and logging",29.2
+2013-01-01,2013,1,"Mining and logging",29.21
+2013-02-01,2013,2,"Mining and logging",29.03
+2013-03-01,2013,3,"Mining and logging",29.15
+2013-04-01,2013,4,"Mining and logging",29.3
+2013-05-01,2013,5,"Mining and logging",29.44
+2013-06-01,2013,6,"Mining and logging",29.65
+2013-07-01,2013,7,"Mining and logging",29.71
+2013-08-01,2013,8,"Mining and logging",29.9
+2013-09-01,2013,9,"Mining and logging",29.99
+2013-10-01,2013,10,"Mining and logging",30.44
+2013-11-01,2013,11,"Mining and logging",30.66
+2013-12-01,2013,12,"Mining and logging",30.49
+2014-01-01,2014,1,"Mining and logging",30.5
+2014-02-01,2014,2,"Mining and logging",30.6
+2014-03-01,2014,3,"Mining and logging",30.56
+2014-04-01,2014,4,"Mining and logging",30.82
+2014-05-01,2014,5,"Mining and logging",30.91
+2014-06-01,2014,6,"Mining and logging",30.86
+2014-07-01,2014,7,"Mining and logging",30.9
+2014-08-01,2014,8,"Mining and logging",30.93
+2014-09-01,2014,9,"Mining and logging",30.88
+2014-10-01,2014,10,"Mining and logging",30.8
+2014-11-01,2014,11,"Mining and logging",30.82
+2014-12-01,2014,12,"Mining and logging",30.82
+2015-01-01,2015,1,"Mining and logging",30.51
+2015-02-01,2015,2,"Mining and logging",30.67
+2015-03-01,2015,3,"Mining and logging",30.83
+2015-04-01,2015,4,"Mining and logging",30.7
+2015-05-01,2015,5,"Mining and logging",31.16
+2015-06-01,2015,6,"Mining and logging",31.03
+2015-07-01,2015,7,"Mining and logging",31.18
+2015-08-01,2015,8,"Mining and logging",31.41
+2015-09-01,2015,9,"Mining and logging",31.52
+2015-10-01,2015,10,"Mining and logging",31.43
+2015-11-01,2015,11,"Mining and logging",31.68
+2015-12-01,2015,12,"Mining and logging",31.47
+2016-01-01,2016,1,"Mining and logging",31.79
+2016-02-01,2016,2,"Mining and logging",31.82
+2016-03-01,2016,3,"Mining and logging",31.97
+2016-04-01,2016,4,"Mining and logging",31.98
+2016-05-01,2016,5,"Mining and logging",32.1
+2016-06-01,2016,6,"Mining and logging",32.08
+2016-07-01,2016,7,"Mining and logging",31.98
+2016-08-01,2016,8,"Mining and logging",31.63
+2016-09-01,2016,9,"Mining and logging",31.83
+2016-10-01,2016,10,"Mining and logging",31.98
+2016-11-01,2016,11,"Mining and logging",31.9
+2016-12-01,2016,12,"Mining and logging",32.04
+2017-01-01,2017,1,"Mining and logging",32.87
+2017-02-01,2017,2,"Mining and logging",32.19
+2017-03-01,2017,3,"Mining and logging",32.05
+2017-04-01,2017,4,"Mining and logging",31.83
+2017-05-01,2017,5,"Mining and logging",31.83
+2017-06-01,2017,6,"Mining and logging",31.88
+2017-07-01,2017,7,"Mining and logging",32.18
+2017-08-01,2017,8,"Mining and logging",32.02
+2017-09-01,2017,9,"Mining and logging",31.94
+2017-10-01,2017,10,"Mining and logging",32.02
+2017-11-01,2017,11,"Mining and logging",32.11
+2017-12-01,2017,12,"Mining and logging",32.16
+2018-01-01,2018,1,"Mining and logging",32.32
+2018-02-01,2018,2,"Mining and logging",32.26
+2018-03-01,2018,3,"Mining and logging",32.47
+2018-04-01,2018,4,"Mining and logging",32.38
+2018-05-01,2018,5,"Mining and logging",32.27
+2018-06-01,2018,6,"Mining and logging",32.47
+2018-07-01,2018,7,"Mining and logging",32.41
+2018-08-01,2018,8,"Mining and logging",32.57
+2018-09-01,2018,9,"Mining and logging",32.83
+2018-10-01,2018,10,"Mining and logging",32.59
+2018-11-01,2018,11,"Mining and logging",32.73
+2018-12-01,2018,12,"Mining and logging",32.67
+2019-01-01,2019,1,"Mining and logging",32.76
+2019-02-01,2019,2,"Mining and logging",32.99
+2019-03-01,2019,3,"Mining and logging",32.99
+2019-04-01,2019,4,"Mining and logging",33.3
+2019-05-01,2019,5,"Mining and logging",33.4
+2019-06-01,2019,6,"Mining and logging",33.57
+2019-07-01,2019,7,"Mining and logging",33.97
+2019-08-01,2019,8,"Mining and logging",34
+2019-09-01,2019,9,"Mining and logging",34.25
+2019-10-01,2019,10,"Mining and logging",34.53
+2019-11-01,2019,11,"Mining and logging",34.36
+2019-12-01,2019,12,"Mining and logging",34.38
+2020-01-01,2020,1,"Mining and logging",34.24
+2020-02-01,2020,2,"Mining and logging",34.41
+2020-03-01,2020,3,"Mining and logging",34.43
+2020-04-01,2020,4,"Mining and logging",34.74
+2020-05-01,2020,5,"Mining and logging",34.87
+2020-06-01,2020,6,"Mining and logging",34.94
+2020-07-01,2020,7,"Mining and logging",34.84
+2020-08-01,2020,8,"Mining and logging",34.8
+2020-09-01,2020,9,"Mining and logging",34.89
+2020-10-01,2020,10,"Mining and logging",34.89
+2020-11-01,2020,11,"Mining and logging",34.47
+2020-12-01,2020,12,"Mining and logging",34.67
+2021-01-01,2021,1,"Mining and logging",34.58
+2021-02-01,2021,2,"Mining and logging",34.78
+2021-03-01,2021,3,"Mining and logging",34.55
+2021-04-01,2021,4,"Mining and logging",35
+2021-05-01,2021,5,"Mining and logging",34.99
+2021-06-01,2021,6,"Mining and logging",35.06
+2006-03-01,2006,3,"Other services",17.46
+2006-04-01,2006,4,"Other services",17.49
+2006-05-01,2006,5,"Other services",17.6
+2006-06-01,2006,6,"Other services",17.59
+2006-07-01,2006,7,"Other services",17.58
+2006-08-01,2006,8,"Other services",17.63
+2006-09-01,2006,9,"Other services",17.73
+2006-10-01,2006,10,"Other services",17.76
+2006-11-01,2006,11,"Other services",17.82
+2006-12-01,2006,12,"Other services",17.88
+2007-01-01,2007,1,"Other services",17.93
+2007-02-01,2007,2,"Other services",17.94
+2007-03-01,2007,3,"Other services",18.02
+2007-04-01,2007,4,"Other services",18.11
+2007-05-01,2007,5,"Other services",18.13
+2007-06-01,2007,6,"Other services",18.24
+2007-07-01,2007,7,"Other services",18.34
+2007-08-01,2007,8,"Other services",18.39
+2007-09-01,2007,9,"Other services",18.4
+2007-10-01,2007,10,"Other services",18.45
+2007-11-01,2007,11,"Other services",18.47
+2007-12-01,2007,12,"Other services",18.48
+2008-01-01,2008,1,"Other services",18.54
+2008-02-01,2008,2,"Other services",18.61
+2008-03-01,2008,3,"Other services",18.69
+2008-04-01,2008,4,"Other services",18.77
+2008-05-01,2008,5,"Other services",18.83
+2008-06-01,2008,6,"Other services",18.9
+2008-07-01,2008,7,"Other services",19.03
+2008-08-01,2008,8,"Other services",19.03
+2008-09-01,2008,9,"Other services",19.08
+2008-10-01,2008,10,"Other services",19.12
+2008-11-01,2008,11,"Other services",19.19
+2008-12-01,2008,12,"Other services",19.26
+2009-01-01,2009,1,"Other services",19.42
+2009-02-01,2009,2,"Other services",19.35
+2009-03-01,2009,3,"Other services",19.47
+2009-04-01,2009,4,"Other services",19.52
+2009-05-01,2009,5,"Other services",19.59
+2009-06-01,2009,6,"Other services",19.59
+2009-07-01,2009,7,"Other services",19.65
+2009-08-01,2009,8,"Other services",19.74
+2009-09-01,2009,9,"Other services",19.84
+2009-10-01,2009,10,"Other services",19.89
+2009-11-01,2009,11,"Other services",19.96
+2009-12-01,2009,12,"Other services",20.03
+2010-01-01,2010,1,"Other services",20.04
+2010-02-01,2010,2,"Other services",20.1
+2010-03-01,2010,3,"Other services",20.12
+2010-04-01,2010,4,"Other services",20.13
+2010-05-01,2010,5,"Other services",20.14
+2010-06-01,2010,6,"Other services",20.19
+2010-07-01,2010,7,"Other services",20.13
+2010-08-01,2010,8,"Other services",20.15
+2010-09-01,2010,9,"Other services",20.17
+2010-10-01,2010,10,"Other services",20.25
+2010-11-01,2010,11,"Other services",20.38
+2010-12-01,2010,12,"Other services",20.32
+2011-01-01,2011,1,"Other services",20.4
+2011-02-01,2011,2,"Other services",20.38
+2011-03-01,2011,3,"Other services",20.33
+2011-04-01,2011,4,"Other services",20.41
+2011-05-01,2011,5,"Other services",20.46
+2011-06-01,2011,6,"Other services",20.5
+2011-07-01,2011,7,"Other services",20.56
+2011-08-01,2011,8,"Other services",20.56
+2011-09-01,2011,9,"Other services",20.57
+2011-10-01,2011,10,"Other services",20.59
+2011-11-01,2011,11,"Other services",20.61
+2011-12-01,2011,12,"Other services",20.62
+2012-01-01,2012,1,"Other services",20.62
+2012-02-01,2012,2,"Other services",20.64
+2012-03-01,2012,3,"Other services",20.7
+2012-04-01,2012,4,"Other services",20.72
+2012-05-01,2012,5,"Other services",20.79
+2012-06-01,2012,6,"Other services",20.81
+2012-07-01,2012,7,"Other services",20.86
+2012-08-01,2012,8,"Other services",20.92
+2012-09-01,2012,9,"Other services",20.96
+2012-10-01,2012,10,"Other services",20.99
+2012-11-01,2012,11,"Other services",21.01
+2012-12-01,2012,12,"Other services",21.08
+2013-01-01,2013,1,"Other services",21.11
+2013-02-01,2013,2,"Other services",21.17
+2013-03-01,2013,3,"Other services",21.2
+2013-04-01,2013,4,"Other services",21.28
+2013-05-01,2013,5,"Other services",21.33
+2013-06-01,2013,6,"Other services",21.39
+2013-07-01,2013,7,"Other services",21.43
+2013-08-01,2013,8,"Other services",21.46
+2013-09-01,2013,9,"Other services",21.54
+2013-10-01,2013,10,"Other services",21.61
+2013-11-01,2013,11,"Other services",21.64
+2013-12-01,2013,12,"Other services",21.68
+2014-01-01,2014,1,"Other services",21.75
+2014-02-01,2014,2,"Other services",21.8
+2014-03-01,2014,3,"Other services",21.73
+2014-04-01,2014,4,"Other services",21.85
+2014-05-01,2014,5,"Other services",21.87
+2014-06-01,2014,6,"Other services",21.96
+2014-07-01,2014,7,"Other services",22.01
+2014-08-01,2014,8,"Other services",22.07
+2014-09-01,2014,9,"Other services",22.08
+2014-10-01,2014,10,"Other services",22.1
+2014-11-01,2014,11,"Other services",22.17
+2014-12-01,2014,12,"Other services",22.19
+2015-01-01,2015,1,"Other services",22.18
+2015-02-01,2015,2,"Other services",22.25
+2015-03-01,2015,3,"Other services",22.35
+2015-04-01,2015,4,"Other services",22.32
+2015-05-01,2015,5,"Other services",22.42
+2015-06-01,2015,6,"Other services",22.54
+2015-07-01,2015,7,"Other services",22.48
+2015-08-01,2015,8,"Other services",22.56
+2015-09-01,2015,9,"Other services",22.6
+2015-10-01,2015,10,"Other services",22.64
+2015-11-01,2015,11,"Other services",22.66
+2015-12-01,2015,12,"Other services",22.72
+2016-01-01,2016,1,"Other services",22.78
+2016-02-01,2016,2,"Other services",22.81
+2016-03-01,2016,3,"Other services",22.86
+2016-04-01,2016,4,"Other services",22.91
+2016-05-01,2016,5,"Other services",22.97
+2016-06-01,2016,6,"Other services",23.04
+2016-07-01,2016,7,"Other services",23.1
+2016-08-01,2016,8,"Other services",23.16
+2016-09-01,2016,9,"Other services",23.16
+2016-10-01,2016,10,"Other services",23.32
+2016-11-01,2016,11,"Other services",23.33
+2016-12-01,2016,12,"Other services",23.38
+2017-01-01,2017,1,"Other services",23.46
+2017-02-01,2017,2,"Other services",23.65
+2017-03-01,2017,3,"Other services",23.61
+2017-04-01,2017,4,"Other services",23.66
+2017-05-01,2017,5,"Other services",23.69
+2017-06-01,2017,6,"Other services",23.77
+2017-07-01,2017,7,"Other services",23.87
+2017-08-01,2017,8,"Other services",23.93
+2017-09-01,2017,9,"Other services",24.05
+2017-10-01,2017,10,"Other services",24.1
+2017-11-01,2017,11,"Other services",24.17
+2017-12-01,2017,12,"Other services",24.21
+2018-01-01,2018,1,"Other services",24.26
+2018-02-01,2018,2,"Other services",24.27
+2018-03-01,2018,3,"Other services",24.4
+2018-04-01,2018,4,"Other services",24.46
+2018-05-01,2018,5,"Other services",24.5
+2018-06-01,2018,6,"Other services",24.54
+2018-07-01,2018,7,"Other services",24.58
+2018-08-01,2018,8,"Other services",24.6
+2018-09-01,2018,9,"Other services",24.7
+2018-10-01,2018,10,"Other services",24.76
+2018-11-01,2018,11,"Other services",24.79
+2018-12-01,2018,12,"Other services",24.87
+2019-01-01,2019,1,"Other services",25
+2019-02-01,2019,2,"Other services",25.02
+2019-03-01,2019,3,"Other services",25.04
+2019-04-01,2019,4,"Other services",25.08
+2019-05-01,2019,5,"Other services",25.15
+2019-06-01,2019,6,"Other services",25.16
+2019-07-01,2019,7,"Other services",25.19
+2019-08-01,2019,8,"Other services",25.28
+2019-09-01,2019,9,"Other services",25.3
+2019-10-01,2019,10,"Other services",25.37
+2019-11-01,2019,11,"Other services",25.46
+2019-12-01,2019,12,"Other services",25.53
+2020-01-01,2020,1,"Other services",25.54
+2020-02-01,2020,2,"Other services",25.59
+2020-03-01,2020,3,"Other services",25.78
+2020-04-01,2020,4,"Other services",27.79
+2020-05-01,2020,5,"Other services",27.5
+2020-06-01,2020,6,"Other services",26.91
+2020-07-01,2020,7,"Other services",26.72
+2020-08-01,2020,8,"Other services",26.59
+2020-09-01,2020,9,"Other services",26.58
+2020-10-01,2020,10,"Other services",26.51
+2020-11-01,2020,11,"Other services",26.69
+2020-12-01,2020,12,"Other services",26.85
+2021-01-01,2021,1,"Other services",26.91
+2021-02-01,2021,2,"Other services",27.11
+2021-03-01,2021,3,"Other services",26.8
+2021-04-01,2021,4,"Other services",26.99
+2021-05-01,2021,5,"Other services",27.21
+2021-06-01,2021,6,"Other services",27.29
+2006-03-01,2006,3,"Professional and business services",23.36
+2006-04-01,2006,4,"Professional and business services",23.51
+2006-05-01,2006,5,"Professional and business services",23.4
+2006-06-01,2006,6,"Professional and business services",23.48
+2006-07-01,2006,7,"Professional and business services",23.59
+2006-08-01,2006,8,"Professional and business services",23.69
+2006-09-01,2006,9,"Professional and business services",23.89
+2006-10-01,2006,10,"Professional and business services",23.89
+2006-11-01,2006,11,"Professional and business services",23.99
+2006-12-01,2006,12,"Professional and business services",24.15
+2007-01-01,2007,1,"Professional and business services",24.25
+2007-02-01,2007,2,"Professional and business services",24.31
+2007-03-01,2007,3,"Professional and business services",24.42
+2007-04-01,2007,4,"Professional and business services",24.48
+2007-05-01,2007,5,"Professional and business services",24.63
+2007-06-01,2007,6,"Professional and business services",24.78
+2007-07-01,2007,7,"Professional and business services",24.76
+2007-08-01,2007,8,"Professional and business services",24.82
+2007-09-01,2007,9,"Professional and business services",24.85
+2007-10-01,2007,10,"Professional and business services",24.92
+2007-11-01,2007,11,"Professional and business services",24.99
+2007-12-01,2007,12,"Professional and business services",25.03
+2008-01-01,2008,1,"Professional and business services",25.15
+2008-02-01,2008,2,"Professional and business services",25.23
+2008-03-01,2008,3,"Professional and business services",25.35
+2008-04-01,2008,4,"Professional and business services",25.49
+2008-05-01,2008,5,"Professional and business services",25.64
+2008-06-01,2008,6,"Professional and business services",25.71
+2008-07-01,2008,7,"Professional and business services",25.84
+2008-08-01,2008,8,"Professional and business services",26.03
+2008-09-01,2008,9,"Professional and business services",26.14
+2008-10-01,2008,10,"Professional and business services",26.32
+2008-11-01,2008,11,"Professional and business services",26.55
+2008-12-01,2008,12,"Professional and business services",26.67
+2009-01-01,2009,1,"Professional and business services",26.73
+2009-02-01,2009,2,"Professional and business services",26.83
+2009-03-01,2009,3,"Professional and business services",26.95
+2009-04-01,2009,4,"Professional and business services",27.05
+2009-05-01,2009,5,"Professional and business services",27.01
+2009-06-01,2009,6,"Professional and business services",27.06
+2009-07-01,2009,7,"Professional and business services",27.09
+2009-08-01,2009,8,"Professional and business services",27.06
+2009-09-01,2009,9,"Professional and business services",27.23
+2009-10-01,2009,10,"Professional and business services",27.14
+2009-11-01,2009,11,"Professional and business services",27.1
+2009-12-01,2009,12,"Professional and business services",27.13
+2010-01-01,2010,1,"Professional and business services",27.16
+2010-02-01,2010,2,"Professional and business services",27.24
+2010-03-01,2010,3,"Professional and business services",27.2
+2010-04-01,2010,4,"Professional and business services",27.19
+2010-05-01,2010,5,"Professional and business services",27.26
+2010-06-01,2010,6,"Professional and business services",27.28
+2010-07-01,2010,7,"Professional and business services",27.3
+2010-08-01,2010,8,"Professional and business services",27.4
+2010-09-01,2010,9,"Professional and business services",27.43
+2010-10-01,2010,10,"Professional and business services",27.47
+2010-11-01,2010,11,"Professional and business services",27.41
+2010-12-01,2010,12,"Professional and business services",27.34
+2011-01-01,2011,1,"Professional and business services",27.51
+2011-02-01,2011,2,"Professional and business services",27.56
+2011-03-01,2011,3,"Professional and business services",27.55
+2011-04-01,2011,4,"Professional and business services",27.64
+2011-05-01,2011,5,"Professional and business services",27.67
+2011-06-01,2011,6,"Professional and business services",27.78
+2011-07-01,2011,7,"Professional and business services",27.98
+2011-08-01,2011,8,"Professional and business services",27.88
+2011-09-01,2011,9,"Professional and business services",27.91
+2011-10-01,2011,10,"Professional and business services",27.98
+2011-11-01,2011,11,"Professional and business services",27.98
+2011-12-01,2011,12,"Professional and business services",27.92
+2012-01-01,2012,1,"Professional and business services",27.87
+2012-02-01,2012,2,"Professional and business services",27.92
+2012-03-01,2012,3,"Professional and business services",28.03
+2012-04-01,2012,4,"Professional and business services",27.99
+2012-05-01,2012,5,"Professional and business services",28.06
+2012-06-01,2012,6,"Professional and business services",28.09
+2012-07-01,2012,7,"Professional and business services",28.17
+2012-08-01,2012,8,"Professional and business services",28.09
+2012-09-01,2012,9,"Professional and business services",28.23
+2012-10-01,2012,10,"Professional and business services",28.2
+2012-11-01,2012,11,"Professional and business services",28.26
+2012-12-01,2012,12,"Professional and business services",28.36
+2013-01-01,2013,1,"Professional and business services",28.45
+2013-02-01,2013,2,"Professional and business services",28.43
+2013-03-01,2013,3,"Professional and business services",28.49
+2013-04-01,2013,4,"Professional and business services",28.52
+2013-05-01,2013,5,"Professional and business services",28.53
+2013-06-01,2013,6,"Professional and business services",28.57
+2013-07-01,2013,7,"Professional and business services",28.56
+2013-08-01,2013,8,"Professional and business services",28.64
+2013-09-01,2013,9,"Professional and business services",28.66
+2013-10-01,2013,10,"Professional and business services",28.7
+2013-11-01,2013,11,"Professional and business services",28.81
+2013-12-01,2013,12,"Professional and business services",28.87
+2014-01-01,2014,1,"Professional and business services",28.92
+2014-02-01,2014,2,"Professional and business services",29.08
+2014-03-01,2014,3,"Professional and business services",29.06
+2014-04-01,2014,4,"Professional and business services",29.12
+2014-05-01,2014,5,"Professional and business services",29.23
+2014-06-01,2014,6,"Professional and business services",29.27
+2014-07-01,2014,7,"Professional and business services",29.34
+2014-08-01,2014,8,"Professional and business services",29.45
+2014-09-01,2014,9,"Professional and business services",29.42
+2014-10-01,2014,10,"Professional and business services",29.47
+2014-11-01,2014,11,"Professional and business services",29.56
+2014-12-01,2014,12,"Professional and business services",29.61
+2015-01-01,2015,1,"Professional and business services",29.74
+2015-02-01,2015,2,"Professional and business services",29.77
+2015-03-01,2015,3,"Professional and business services",29.88
+2015-04-01,2015,4,"Professional and business services",29.98
+2015-05-01,2015,5,"Professional and business services",30.04
+2015-06-01,2015,6,"Professional and business services",30.07
+2015-07-01,2015,7,"Professional and business services",30.1
+2015-08-01,2015,8,"Professional and business services",30.18
+2015-09-01,2015,9,"Professional and business services",30.28
+2015-10-01,2015,10,"Professional and business services",30.33
+2015-11-01,2015,11,"Professional and business services",30.39
+2015-12-01,2015,12,"Professional and business services",30.35
+2016-01-01,2016,1,"Professional and business services",30.54
+2016-02-01,2016,2,"Professional and business services",30.57
+2016-03-01,2016,3,"Professional and business services",30.56
+2016-04-01,2016,4,"Professional and business services",30.69
+2016-05-01,2016,5,"Professional and business services",30.8
+2016-06-01,2016,6,"Professional and business services",30.88
+2016-07-01,2016,7,"Professional and business services",30.93
+2016-08-01,2016,8,"Professional and business services",30.92
+2016-09-01,2016,9,"Professional and business services",30.99
+2016-10-01,2016,10,"Professional and business services",31.09
+2016-11-01,2016,11,"Professional and business services",31.14
+2016-12-01,2016,12,"Professional and business services",31.21
+2017-01-01,2017,1,"Professional and business services",31.32
+2017-02-01,2017,2,"Professional and business services",31.37
+2017-03-01,2017,3,"Professional and business services",31.51
+2017-04-01,2017,4,"Professional and business services",31.6
+2017-05-01,2017,5,"Professional and business services",31.52
+2017-06-01,2017,6,"Professional and business services",31.54
+2017-07-01,2017,7,"Professional and business services",31.62
+2017-08-01,2017,8,"Professional and business services",31.66
+2017-09-01,2017,9,"Professional and business services",31.88
+2017-10-01,2017,10,"Professional and business services",31.8
+2017-11-01,2017,11,"Professional and business services",31.91
+2017-12-01,2017,12,"Professional and business services",32.02
+2018-01-01,2018,1,"Professional and business services",32.15
+2018-02-01,2018,2,"Professional and business services",32.11
+2018-03-01,2018,3,"Professional and business services",32.24
+2018-04-01,2018,4,"Professional and business services",32.31
+2018-05-01,2018,5,"Professional and business services",32.4
+2018-06-01,2018,6,"Professional and business services",32.49
+2018-07-01,2018,7,"Professional and business services",32.6
+2018-08-01,2018,8,"Professional and business services",32.78
+2018-09-01,2018,9,"Professional and business services",32.84
+2018-10-01,2018,10,"Professional and business services",32.88
+2018-11-01,2018,11,"Professional and business services",32.94
+2018-12-01,2018,12,"Professional and business services",33.04
+2019-01-01,2019,1,"Professional and business services",33.09
+2019-02-01,2019,2,"Professional and business services",33.23
+2019-03-01,2019,3,"Professional and business services",33.32
+2019-04-01,2019,4,"Professional and business services",33.42
+2019-05-01,2019,5,"Professional and business services",33.52
+2019-06-01,2019,6,"Professional and business services",33.64
+2019-07-01,2019,7,"Professional and business services",33.76
+2019-08-01,2019,8,"Professional and business services",33.86
+2019-09-01,2019,9,"Professional and business services",33.96
+2019-10-01,2019,10,"Professional and business services",34.07
+2019-11-01,2019,11,"Professional and business services",34.18
+2019-12-01,2019,12,"Professional and business services",34.24
+2020-01-01,2020,1,"Professional and business services",34.31
+2020-02-01,2020,2,"Professional and business services",34.43
+2020-03-01,2020,3,"Professional and business services",34.52
+2020-04-01,2020,4,"Professional and business services",35.83
+2020-05-01,2020,5,"Professional and business services",35.51
+2020-06-01,2020,6,"Professional and business services",35.22
+2020-07-01,2020,7,"Professional and business services",35.13
+2020-08-01,2020,8,"Professional and business services",35.29
+2020-09-01,2020,9,"Professional and business services",35.35
+2020-10-01,2020,10,"Professional and business services",35.38
+2020-11-01,2020,11,"Professional and business services",35.44
+2020-12-01,2020,12,"Professional and business services",35.59
+2021-01-01,2021,1,"Professional and business services",35.67
+2021-02-01,2021,2,"Professional and business services",35.83
+2021-03-01,2021,3,"Professional and business services",35.9
+2021-04-01,2021,4,"Professional and business services",36.16
+2021-05-01,2021,5,"Professional and business services",36.46
+2021-06-01,2021,6,"Professional and business services",36.62
+2006-03-01,2006,3,"Trade, transportation, and utilities",18.21
+2006-04-01,2006,4,"Trade, transportation, and utilities",18.23
+2006-05-01,2006,5,"Trade, transportation, and utilities",18.21
+2006-06-01,2006,6,"Trade, transportation, and utilities",18.29
+2006-07-01,2006,7,"Trade, transportation, and utilities",18.3
+2006-08-01,2006,8,"Trade, transportation, and utilities",18.27
+2006-09-01,2006,9,"Trade, transportation, and utilities",18.29
+2006-10-01,2006,10,"Trade, transportation, and utilities",18.29
+2006-11-01,2006,11,"Trade, transportation, and utilities",18.28
+2006-12-01,2006,12,"Trade, transportation, and utilities",18.41
+2007-01-01,2007,1,"Trade, transportation, and utilities",18.35
+2007-02-01,2007,2,"Trade, transportation, and utilities",18.41
+2007-03-01,2007,3,"Trade, transportation, and utilities",18.43
+2007-04-01,2007,4,"Trade, transportation, and utilities",18.45
+2007-05-01,2007,5,"Trade, transportation, and utilities",18.46
+2007-06-01,2007,6,"Trade, transportation, and utilities",18.57
+2007-07-01,2007,7,"Trade, transportation, and utilities",18.49
+2007-08-01,2007,8,"Trade, transportation, and utilities",18.57
+2007-09-01,2007,9,"Trade, transportation, and utilities",18.61
+2007-10-01,2007,10,"Trade, transportation, and utilities",18.69
+2007-11-01,2007,11,"Trade, transportation, and utilities",18.67
+2007-12-01,2007,12,"Trade, transportation, and utilities",18.74
+2008-01-01,2008,1,"Trade, transportation, and utilities",18.67
+2008-02-01,2008,2,"Trade, transportation, and utilities",18.74
+2008-03-01,2008,3,"Trade, transportation, and utilities",18.74
+2008-04-01,2008,4,"Trade, transportation, and utilities",18.79
+2008-05-01,2008,5,"Trade, transportation, and utilities",18.88
+2008-06-01,2008,6,"Trade, transportation, and utilities",18.91
+2008-07-01,2008,7,"Trade, transportation, and utilities",18.95
+2008-08-01,2008,8,"Trade, transportation, and utilities",19.03
+2008-09-01,2008,9,"Trade, transportation, and utilities",18.98
+2008-10-01,2008,10,"Trade, transportation, and utilities",18.97
+2008-11-01,2008,11,"Trade, transportation, and utilities",19.05
+2008-12-01,2008,12,"Trade, transportation, and utilities",19.11
+2009-01-01,2009,1,"Trade, transportation, and utilities",19.1
+2009-02-01,2009,2,"Trade, transportation, and utilities",19.14
+2009-03-01,2009,3,"Trade, transportation, and utilities",19.17
+2009-04-01,2009,4,"Trade, transportation, and utilities",19.17
+2009-05-01,2009,5,"Trade, transportation, and utilities",19.24
+2009-06-01,2009,6,"Trade, transportation, and utilities",19.2
+2009-07-01,2009,7,"Trade, transportation, and utilities",19.24
+2009-08-01,2009,8,"Trade, transportation, and utilities",19.4
+2009-09-01,2009,9,"Trade, transportation, and utilities",19.36
+2009-10-01,2009,10,"Trade, transportation, and utilities",19.38
+2009-11-01,2009,11,"Trade, transportation, and utilities",19.44
+2009-12-01,2009,12,"Trade, transportation, and utilities",19.47
+2010-01-01,2010,1,"Trade, transportation, and utilities",19.54
+2010-02-01,2010,2,"Trade, transportation, and utilities",19.54
+2010-03-01,2010,3,"Trade, transportation, and utilities",19.56
+2010-04-01,2010,4,"Trade, transportation, and utilities",19.58
+2010-05-01,2010,5,"Trade, transportation, and utilities",19.56
+2010-06-01,2010,6,"Trade, transportation, and utilities",19.56
+2010-07-01,2010,7,"Trade, transportation, and utilities",19.61
+2010-08-01,2010,8,"Trade, transportation, and utilities",19.56
+2010-09-01,2010,9,"Trade, transportation, and utilities",19.67
+2010-10-01,2010,10,"Trade, transportation, and utilities",19.73
+2010-11-01,2010,11,"Trade, transportation, and utilities",19.71
+2010-12-01,2010,12,"Trade, transportation, and utilities",19.74
+2011-01-01,2011,1,"Trade, transportation, and utilities",19.81
+2011-02-01,2011,2,"Trade, transportation, and utilities",19.84
+2011-03-01,2011,3,"Trade, transportation, and utilities",19.84
+2011-04-01,2011,4,"Trade, transportation, and utilities",19.89
+2011-05-01,2011,5,"Trade, transportation, and utilities",19.94
+2011-06-01,2011,6,"Trade, transportation, and utilities",19.98
+2011-07-01,2011,7,"Trade, transportation, and utilities",20.08
+2011-08-01,2011,8,"Trade, transportation, and utilities",20.02
+2011-09-01,2011,9,"Trade, transportation, and utilities",19.99
+2011-10-01,2011,10,"Trade, transportation, and utilities",20.13
+2011-11-01,2011,11,"Trade, transportation, and utilities",20.16
+2011-12-01,2011,12,"Trade, transportation, and utilities",20.16
+2012-01-01,2012,1,"Trade, transportation, and utilities",20.16
+2012-02-01,2012,2,"Trade, transportation, and utilities",20.17
+2012-03-01,2012,3,"Trade, transportation, and utilities",20.25
+2012-04-01,2012,4,"Trade, transportation, and utilities",20.33
+2012-05-01,2012,5,"Trade, transportation, and utilities",20.37
+2012-06-01,2012,6,"Trade, transportation, and utilities",20.45
+2012-07-01,2012,7,"Trade, transportation, and utilities",20.49
+2012-08-01,2012,8,"Trade, transportation, and utilities",20.49
+2012-09-01,2012,9,"Trade, transportation, and utilities",20.54
+2012-10-01,2012,10,"Trade, transportation, and utilities",20.54
+2012-11-01,2012,11,"Trade, transportation, and utilities",20.58
+2012-12-01,2012,12,"Trade, transportation, and utilities",20.73
+2013-01-01,2013,1,"Trade, transportation, and utilities",20.73
+2013-02-01,2013,2,"Trade, transportation, and utilities",20.71
+2013-03-01,2013,3,"Trade, transportation, and utilities",20.81
+2013-04-01,2013,4,"Trade, transportation, and utilities",20.86
+2013-05-01,2013,5,"Trade, transportation, and utilities",20.85
+2013-06-01,2013,6,"Trade, transportation, and utilities",20.94
+2013-07-01,2013,7,"Trade, transportation, and utilities",20.94
+2013-08-01,2013,8,"Trade, transportation, and utilities",20.99
+2013-09-01,2013,9,"Trade, transportation, and utilities",21.02
+2013-10-01,2013,10,"Trade, transportation, and utilities",21.03
+2013-11-01,2013,11,"Trade, transportation, and utilities",21.1
+2013-12-01,2013,12,"Trade, transportation, and utilities",21.06
+2014-01-01,2014,1,"Trade, transportation, and utilities",21.14
+2014-02-01,2014,2,"Trade, transportation, and utilities",21.22
+2014-03-01,2014,3,"Trade, transportation, and utilities",21.26
+2014-04-01,2014,4,"Trade, transportation, and utilities",21.31
+2014-05-01,2014,5,"Trade, transportation, and utilities",21.35
+2014-06-01,2014,6,"Trade, transportation, and utilities",21.33
+2014-07-01,2014,7,"Trade, transportation, and utilities",21.34
+2014-08-01,2014,8,"Trade, transportation, and utilities",21.43
+2014-09-01,2014,9,"Trade, transportation, and utilities",21.4
+2014-10-01,2014,10,"Trade, transportation, and utilities",21.38
+2014-11-01,2014,11,"Trade, transportation, and utilities",21.49
+2014-12-01,2014,12,"Trade, transportation, and utilities",21.41
+2015-01-01,2015,1,"Trade, transportation, and utilities",21.54
+2015-02-01,2015,2,"Trade, transportation, and utilities",21.62
+2015-03-01,2015,3,"Trade, transportation, and utilities",21.6
+2015-04-01,2015,4,"Trade, transportation, and utilities",21.65
+2015-05-01,2015,5,"Trade, transportation, and utilities",21.72
+2015-06-01,2015,6,"Trade, transportation, and utilities",21.7
+2015-07-01,2015,7,"Trade, transportation, and utilities",21.77
+2015-08-01,2015,8,"Trade, transportation, and utilities",21.86
+2015-09-01,2015,9,"Trade, transportation, and utilities",21.83
+2015-10-01,2015,10,"Trade, transportation, and utilities",21.94
+2015-11-01,2015,11,"Trade, transportation, and utilities",21.95
+2015-12-01,2015,12,"Trade, transportation, and utilities",21.98
+2016-01-01,2016,1,"Trade, transportation, and utilities",22.01
+2016-02-01,2016,2,"Trade, transportation, and utilities",22.03
+2016-03-01,2016,3,"Trade, transportation, and utilities",22.14
+2016-04-01,2016,4,"Trade, transportation, and utilities",22.18
+2016-05-01,2016,5,"Trade, transportation, and utilities",22.22
+2016-06-01,2016,6,"Trade, transportation, and utilities",22.29
+2016-07-01,2016,7,"Trade, transportation, and utilities",22.31
+2016-08-01,2016,8,"Trade, transportation, and utilities",22.34
+2016-09-01,2016,9,"Trade, transportation, and utilities",22.37
+2016-10-01,2016,10,"Trade, transportation, and utilities",22.49
+2016-11-01,2016,11,"Trade, transportation, and utilities",22.52
+2016-12-01,2016,12,"Trade, transportation, and utilities",22.44
+2017-01-01,2017,1,"Trade, transportation, and utilities",22.55
+2017-02-01,2017,2,"Trade, transportation, and utilities",22.55
+2017-03-01,2017,3,"Trade, transportation, and utilities",22.56
+2017-04-01,2017,4,"Trade, transportation, and utilities",22.59
+2017-05-01,2017,5,"Trade, transportation, and utilities",22.66
+2017-06-01,2017,6,"Trade, transportation, and utilities",22.7
+2017-07-01,2017,7,"Trade, transportation, and utilities",22.77
+2017-08-01,2017,8,"Trade, transportation, and utilities",22.77
+2017-09-01,2017,9,"Trade, transportation, and utilities",22.84
+2017-10-01,2017,10,"Trade, transportation, and utilities",22.82
+2017-11-01,2017,11,"Trade, transportation, and utilities",22.87
+2017-12-01,2017,12,"Trade, transportation, and utilities",22.95
+2018-01-01,2018,1,"Trade, transportation, and utilities",22.97
+2018-02-01,2018,2,"Trade, transportation, and utilities",23.01
+2018-03-01,2018,3,"Trade, transportation, and utilities",23.05
+2018-04-01,2018,4,"Trade, transportation, and utilities",23.12
+2018-05-01,2018,5,"Trade, transportation, and utilities",23.22
+2018-06-01,2018,6,"Trade, transportation, and utilities",23.23
+2018-07-01,2018,7,"Trade, transportation, and utilities",23.3
+2018-08-01,2018,8,"Trade, transportation, and utilities",23.41
+2018-09-01,2018,9,"Trade, transportation, and utilities",23.5
+2018-10-01,2018,10,"Trade, transportation, and utilities",23.56
+2018-11-01,2018,11,"Trade, transportation, and utilities",23.61
+2018-12-01,2018,12,"Trade, transportation, and utilities",23.8
+2019-01-01,2019,1,"Trade, transportation, and utilities",23.8
+2019-02-01,2019,2,"Trade, transportation, and utilities",23.93
+2019-03-01,2019,3,"Trade, transportation, and utilities",24.03
+2019-04-01,2019,4,"Trade, transportation, and utilities",24.01
+2019-05-01,2019,5,"Trade, transportation, and utilities",24.12
+2019-06-01,2019,6,"Trade, transportation, and utilities",24.2
+2019-07-01,2019,7,"Trade, transportation, and utilities",24.26
+2019-08-01,2019,8,"Trade, transportation, and utilities",24.37
+2019-09-01,2019,9,"Trade, transportation, and utilities",24.37
+2019-10-01,2019,10,"Trade, transportation, and utilities",24.41
+2019-11-01,2019,11,"Trade, transportation, and utilities",24.5
+2019-12-01,2019,12,"Trade, transportation, and utilities",24.47
+2020-01-01,2020,1,"Trade, transportation, and utilities",24.6
+2020-02-01,2020,2,"Trade, transportation, and utilities",24.65
+2020-03-01,2020,3,"Trade, transportation, and utilities",24.76
+2020-04-01,2020,4,"Trade, transportation, and utilities",25.62
+2020-05-01,2020,5,"Trade, transportation, and utilities",25.34
+2020-06-01,2020,6,"Trade, transportation, and utilities",25.02
+2020-07-01,2020,7,"Trade, transportation, and utilities",25.3
+2020-08-01,2020,8,"Trade, transportation, and utilities",25.41
+2020-09-01,2020,9,"Trade, transportation, and utilities",25.55
+2020-10-01,2020,10,"Trade, transportation, and utilities",25.41
+2020-11-01,2020,11,"Trade, transportation, and utilities",25.47
+2020-12-01,2020,12,"Trade, transportation, and utilities",25.67
+2021-01-01,2021,1,"Trade, transportation, and utilities",25.7
+2021-02-01,2021,2,"Trade, transportation, and utilities",25.68
+2021-03-01,2021,3,"Trade, transportation, and utilities",25.79
+2021-04-01,2021,4,"Trade, transportation, and utilities",26.02
+2021-05-01,2021,5,"Trade, transportation, and utilities",26.16
+2021-06-01,2021,6,"Trade, transportation, and utilities",26.35
