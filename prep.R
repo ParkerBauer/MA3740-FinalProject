@@ -58,15 +58,14 @@ earn = read.csv("data/bq_earnings.csv") |>
   select(Date, Year, Month, Supersector, HourlyEarnings = value) |>
   arrange(Supersector, Date)
 
-# checks
-# Every series should have one row per month.
-# Expect 354 months per unemployment series and 184 per earnings series.
+
+# Every series should have one row per month. Expect 354 months per unemployment series and 184 per earnings series.
 count(unemp, Level) |> print()
 count(earn, Supersector) |> print()
 stopifnot(n_distinct(unemp$Level) == 7, n_distinct(earn$Supersector) == 10)
 stopifnot(!anyNA(unemp$UnempRate), !anyNA(earn$HourlyEarnings))
 
-# write
+
 # write.csv puts quotes around every text value, as the instructions ask.
 write.csv(unemp, "data/unemployment.csv", row.names = FALSE)
 write.csv(earn, "data/earnings.csv", row.names = FALSE)

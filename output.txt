@@ -1,0 +1,230 @@
+── Attaching core tidyverse packages ──────────────────────── tidyverse 2.0.0 ──
+✔ dplyr     1.2.0     ✔ readr     2.1.6
+✔ forcats   1.0.1     ✔ stringr   1.6.0
+✔ ggplot2   4.0.2     ✔ tibble    3.3.1
+✔ lubridate 1.9.5     ✔ tidyr     1.3.2
+✔ purrr     1.2.2     
+── Conflicts ────────────────────────────────────────── tidyverse_conflicts() ──
+✖ dplyr::filter() masks stats::filter()
+✖ dplyr::lag()    masks stats::lag()
+ℹ Use the conflicted package (<http://conflicted.r-lib.org/>) to force all conflicts to become errors
+Loading required package: carData
+
+Attaching package: ‘car’
+
+The following object is masked from ‘package:dplyr’:
+
+    recode
+
+The following object is masked from ‘package:purrr’:
+
+    some
+
+# A tibble: 4 × 4
+  Education                            n  mean    sd
+  <fct>                            <int> <dbl> <dbl>
+1 Less than high school              354  9.05 2.75 
+2 High school graduate               354  5.72 2.10 
+3 Some college or associate degree   354  4.74 1.82 
+4 Bachelor's degree or higher        354  2.83 0.995
+              Df Sum Sq Mean Sq F value Pr(>F)    
+Education      3   7197  2398.9   589.7 <2e-16 ***
+Residuals   1412   5744     4.1                   
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+Levene's Test for Homogeneity of Variance (center = median)
+        Df F value    Pr(>F)    
+group    3  47.802 < 2.2e-16 ***
+      1412                      
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+	One-way analysis of means (not assuming equal variances)
+
+data:  UnempRate and Education
+F = 658.31, num df = 3.00, denom df = 728.62, p-value < 2.2e-16
+
+# A tibble: 6 × 5
+  Comparison                                          Diff Lower  Upper     PAdj
+  <chr>                                              <dbl> <dbl>  <dbl>    <dbl>
+1 High school graduate-Less than high school        -3.33  -3.72 -2.94  0       
+2 Some college or associate degree-Less than high … -4.31  -4.70 -3.92  0       
+3 Bachelor's degree or higher-Less than high school -6.22  -6.61 -5.83  0       
+4 Some college or associate degree-High school gra… -0.980 -1.37 -0.590 8.38e-10
+5 Bachelor's degree or higher-High school graduate  -2.90  -3.29 -2.51  0       
+6 Bachelor's degree or higher-Some college or asso… -1.92  -2.31 -1.53  0       
+# A tibble: 2 × 4
+  Period        n  mean    sd
+  <fct>     <int> <dbl> <dbl>
+1 Expansion   323  9.89  2.64
+2 Recession    31 10.7   3.58
+
+Call:
+lm(formula = UnempRate ~ Time, data = youth)
+
+Residuals:
+    Min      1Q  Median      3Q     Max 
+-4.6941 -1.8313 -0.4235  1.2224 14.9644 
+
+Coefficients:
+             Estimate Std. Error t value Pr(>|t|)   
+(Intercept) -89.91720   33.90905  -2.652  0.00837 **
+Time          0.04977    0.01690   2.946  0.00344 **
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 2.707 on 352 degrees of freedom
+Multiple R-squared:  0.02406,	Adjusted R-squared:  0.02128 
+F-statistic: 8.676 on 1 and 352 DF,  p-value: 0.003439
+
+                    2.5 %       97.5 %
+(Intercept) -156.60701035 -23.22738461
+Time           0.01653931   0.08300558
+
+	Welch Two Sample t-test
+
+data:  UnempRate by Period
+t = -1.2472, df = 33.19, p-value = 0.2211
+alternative hypothesis: true difference in means between group Expansion and group Recession is not equal to 0
+95 percent confidence interval:
+ -2.166398  0.519539
+sample estimates:
+mean in group Expansion mean in group Recession 
+               9.889474               10.712903 
+
+# A tibble: 10 × 4
+   Supersector                              n  mean    sd
+   <fct>                                <int> <dbl> <dbl>
+ 1 Leisure and hospitality                168  14.3  1.47
+ 2 Trade, transportation, and utilities   168  21.3  1.98
+ 3 Other services                         168  22.0  2.40
+ 4 Education and health services          168  24.6  2.26
+ 5 Manufacturing                          168  24.9  2.07
+ 6 Construction                           168  27.0  2.51
+ 7 Professional and business services     168  29.5  2.94
+ 8 Financial activities                   168  30.7  3.71
+ 9 Mining and logging                     168  29.9  2.86
+10 Information                            168  34.5  4.90
+# A tibble: 14 × 4
+   YearF     n  mean    sd
+   <fct> <int> <dbl> <dbl>
+ 1 2007    120  21.8  4.34
+ 2 2008    120  22.5  4.51
+ 3 2009    120  23.2  4.69
+ 4 2010    120  23.7  4.84
+ 5 2011    120  24.2  5.03
+ 6 2012    120  24.6  5.14
+ 7 2013    120  25.2  5.39
+ 8 2014    120  25.8  5.58
+ 9 2015    120  26.4  5.73
+10 2016    120  27.2  5.95
+11 2017    120  27.9  6.12
+12 2018    120  28.8  6.44
+13 2019    120  29.8  6.82
+14 2020    120  30.9  7.10
+# A tibble: 140 × 5
+   Supersector             YearF     n  mean     sd
+   <fct>                   <fct> <int> <dbl>  <dbl>
+ 1 Leisure and hospitality 2007     12  12.4 0.196 
+ 2 Leisure and hospitality 2008     12  12.8 0.0656
+ 3 Leisure and hospitality 2009     12  13.0 0.112 
+ 4 Leisure and hospitality 2010     12  13.1 0.0173
+ 5 Leisure and hospitality 2011     12  13.2 0.0558
+ 6 Leisure and hospitality 2012     12  13.4 0.0270
+ 7 Leisure and hospitality 2013     12  13.5 0.0815
+ 8 Leisure and hospitality 2014     12  13.9 0.157 
+ 9 Leisure and hospitality 2015     12  14.3 0.113 
+10 Leisure and hospitality 2016     12  14.9 0.197 
+# ℹ 130 more rows
+                    Df Sum Sq Mean Sq F value Pr(>F)    
+Supersector          9  50717    5635 70911.7 <2e-16 ***
+YearF               13  12026     925 11640.3 <2e-16 ***
+Supersector:YearF  117   1551      13   166.8 <2e-16 ***
+Residuals         1540    122       0                   
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+Levene's Test for Homogeneity of Variance (center = median)
+        Df F value    Pr(>F)    
+group  139  6.7667 < 2.2e-16 ***
+      1540                      
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+# A tibble: 45 × 5
+   Comparison                                           Diff  Lower  Upper  PAdj
+   <chr>                                               <dbl>  <dbl>  <dbl> <dbl>
+ 1 Trade, transportation, and utilities-Leisure and …  7.06   6.97   7.16      0
+ 2 Other services-Leisure and hospitality              7.71   7.61   7.80      0
+ 3 Education and health services-Leisure and hospita… 10.3   10.2   10.4       0
+ 4 Manufacturing-Leisure and hospitality              10.6   10.5   10.7       0
+ 5 Construction-Leisure and hospitality               12.7   12.6   12.8       0
+ 6 Professional and business services-Leisure and ho… 15.2   15.1   15.3       0
+ 7 Financial activities-Leisure and hospitality       16.4   16.3   16.5       0
+ 8 Mining and logging-Leisure and hospitality         15.7   15.6   15.8       0
+ 9 Information-Leisure and hospitality                20.3   20.2   20.4       0
+10 Other services-Trade, transportation, and utiliti…  0.640  0.543  0.738     0
+11 Education and health services-Trade, transportati…  3.26   3.16   3.36      0
+12 Manufacturing-Trade, transportation, and utilities  3.55   3.45   3.64      0
+13 Construction-Trade, transportation, and utilities   5.65   5.55   5.75      0
+14 Professional and business services-Trade, transpo…  8.15   8.06   8.25      0
+15 Financial activities-Trade, transportation, and u…  9.33   9.23   9.43      0
+16 Mining and logging-Trade, transportation, and uti…  8.62   8.52   8.72      0
+17 Information-Trade, transportation, and utilities   13.2   13.1   13.3       0
+18 Education and health services-Other services        2.62   2.52   2.72      0
+19 Manufacturing-Other services                        2.91   2.81   3.00      0
+20 Construction-Other services                         5.01   4.91   5.11      0
+21 Professional and business services-Other services   7.51   7.42   7.61      0
+22 Financial activities-Other services                 8.69   8.59   8.79      0
+23 Mining and logging-Other services                   7.98   7.88   8.08      0
+24 Information-Other services                         12.6   12.5   12.6       0
+25 Manufacturing-Education and health services         0.283  0.186  0.381     0
+26 Construction-Education and health services          2.39   2.29   2.49      0
+27 Professional and business services-Education and …  4.89   4.79   4.99      0
+28 Financial activities-Education and health services  6.07   5.97   6.17      0
+29 Mining and logging-Education and health services    5.36   5.26   5.46      0
+30 Information-Education and health services           9.93   9.83  10.0       0
+31 Construction-Manufacturing                          2.11   2.01   2.20      0
+32 Professional and business services-Manufacturing    4.61   4.51   4.71      0
+33 Financial activities-Manufacturing                  5.79   5.69   5.88      0
+34 Mining and logging-Manufacturing                    5.08   4.98   5.17      0
+35 Information-Manufacturing                           9.65   9.55   9.74      0
+36 Professional and business services-Construction     2.50   2.40   2.60      0
+37 Financial activities-Construction                   3.68   3.58   3.78      0
+38 Mining and logging-Construction                     2.97   2.87   3.07      0
+39 Information-Construction                            7.54   7.44   7.64      0
+40 Financial activities-Professional and business se…  1.18   1.08   1.28      0
+41 Mining and logging-Professional and business serv…  0.467  0.370  0.564     0
+42 Information-Professional and business services      5.04   4.94   5.14      0
+43 Mining and logging-Financial activities            -0.711 -0.808 -0.613     0
+44 Information-Financial activities                    3.86   3.76   3.96      0
+45 Information-Mining and logging                      4.57   4.47   4.67      0
+                    Df Sum Sq Mean Sq   F value Pr(>F)    
+Supersector          9  94.88  10.542 104446.58 <2e-16 ***
+YearF               13  17.11   1.316  13037.80 <2e-16 ***
+Supersector:YearF  117   0.58   0.005     48.75 <2e-16 ***
+Residuals         1540   0.16   0.000                     
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+Levene's Test for Homogeneity of Variance (center = median)
+        Df F value    Pr(>F)    
+group  139  4.7797 < 2.2e-16 ***
+      1540                      
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+# A tibble: 3 × 4
+  Group     n  mean    sd
+  <chr> <int> <dbl> <dbl>
+1 Diff    354 0.312 0.634
+2 Men     354 6.04  1.94 
+3 Women   354 5.73  1.62 
+
+	Paired t-test
+
+data:  sex$Men and sex$Women
+t = 9.2697, df = 353, p-value < 2.2e-16
+alternative hypothesis: true mean difference is not equal to 0
+95 percent confidence interval:
+ 0.2459203 0.3783735
+sample estimates:
+mean difference 
+      0.3121469 
+
